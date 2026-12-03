@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""构建 GitHub Pages 站点：归档页 + 速查表 HTML + 日报页（统一导航）。
+"""构建 GitHub Pages 站点：归档页 + 速查表（分节多页）+ 日报页（统一导航）。
 
 目录约定
-  site/YYYY-MM-DD.html  日报的唯一存放位置（ASCII 文件名，可直接分享）
-  免费API速查表.md       速查表源文件
-  index.html / api.html  生成物，不要手改
+  site/YYYY-MM-DD.html        日报的唯一存放位置（ASCII 文件名）
+  免费API速查表.md             速查表源文件（按 ## 分节）
+  index.html                  归档页（生成物）
+  api.html                    速查表首页（生成物）
+  api/N-slug.html             速查表分节页（生成物）
+  build_site.py               本脚本
 
 如果根目录出现 AI日报-YYYY-MM-DD.html（每日自动化的产出），本脚本会把它
 搬进 site/ 并删除根目录副本，保持仓库里只有一套 ASCII 文件名。
@@ -15,6 +18,7 @@ import re, glob, os, html, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "site")
+API = os.path.join(ROOT, "api")
 MD = os.path.join(ROOT, "免费API速查表.md")
 
 BASE_CSS = """
@@ -25,8 +29,8 @@ main{max-width:880px;margin:24px auto 80px;background:#fffdf9;padding:52px 56px 
 .kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
 h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
 .sub{font-size:17px;color:#4d5b68;margin:0 0 26px}
-h2{font-size:21px;margin:46px 0 16px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800;scroll-margin-top:16px}
-h3{font-size:18px;margin:30px 0 12px;font-weight:800}
+h2{font-size:20px;margin:42px 0 14px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800;scroll-margin-top:16px}
+h3{font-size:17px;margin:28px 0 10px;font-weight:800}
 p{margin:14px 0}
 b{font-weight:700;color:#0f1a26}
 a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
@@ -52,7 +56,24 @@ tbody tr:last-child td{border-bottom:0}
 .sitebar a:hover{color:#136a7a}
 .sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}
 .foot{font-size:13px;color:#6a7783;margin-top:36px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
-@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.sitebar{margin:14px 16px 0;gap:14px}}
+.secnav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;margin:0 0 8px}
+.secnav a{border-bottom:0;padding:3px 10px;background:#eff4f4;border-radius:3px;color:#26606d;font-weight:600}
+.secnav a:hover{background:#e2eded}
+.secnav .on{background:#1f6f7e;color:#fff}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;padding-top:16px;border-top:1px solid #e3e7e8;font-size:15px}
+.pager a{border-bottom:0;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.cards{display:grid;gap:12px;margin:22px 0 0}
+.card{display:block;border:1px solid #e4e8e9;border-left:3px solid #1f6f7e;background:#fff;padding:16px 20px;border-radius:0 4px 4px 0}
+.card:hover{background:#f8fbfb}
+.card b{display:block;font-size:17px;margin-bottom:4px}
+.card span{color:#4d5b68;font-size:14.5px;line-height:1.7}
+.card em{display:block;margin-top:6px;font-style:normal;font-size:12.5px;color:#93a0ab}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:22px 0}
+.stats div{background:#fff;padding:14px 16px}
+.stats b{display:block;font-size:22px;font-weight:800;color:#0f1a26;line-height:1.3}
+.stats span{font-size:12.5px;color:#6a7783}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.sitebar{margin:14px 16px 0;gap:14px}.stats{grid-template-columns:1fr 1fr}.pager{flex-direction:column}.pager a{max-width:100%}}
 """
 
 NAV = ('<div class="sitebar"><a href="{p}index.html">日报归档</a>'
@@ -64,6 +85,18 @@ NAV_CSS = (".sitebar{max-width:880px;margin:18px auto 0;display:flex;gap:18px;al
            ".sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}.sitebar a:hover{color:#136a7a}"
            ".sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}"
            "@media(max-width:760px){.sitebar{margin:14px 16px 0;gap:14px}}")
+
+UPDATED = "2026-12-03"
+
+# 分节页的副标题与 slug，顺序与 md 的 ## 顺序一致
+SECTION_META = [
+    ("providers", "免卡提供方主表", "43 家提供方的 base_url、免费额度、限流与门槛，一张表查完。"),
+    ("top-models", "免费池里的高分模型", "当前得分最高的模型、上下文与周用量。"),
+    ("credits", "签到 / 赠额与到期时间", "新客券、学生额度、科研计划与截止日期。"),
+    ("pitfalls", "坑与边界", "看起来免费、实际要卡要充值，或随时会消失的条目。"),
+    ("tts", "TTS 免费 / 低成本清单", "支持中文音色的免费 / 低成本方案，含可本地部署的权重。"),
+    ("changelog", "变更日志", "每一版改了什么，按日期倒序。"),
+]
 
 
 # ---------- Markdown → HTML ----------
@@ -138,43 +171,106 @@ def md_to_html(md):
     return "\n".join(out)
 
 
-def build_api():
-    body = md_to_html(open(MD, encoding="utf-8").read())
-    body = re.sub(r"<h1>.*?</h1>\s*", "", body, count=1)
-    page = f"""<!doctype html>
+def label_for(i, sec):
+    return SECTION_META[i][1] if i < len(SECTION_META) else short_title(sec["title"])
+
+
+def short_title(t):
+    t = re.sub(r"<[^>]+>", "", t)
+    t = t.split("、", 1)[1] if "、" in t else t
+    return t.split("（")[0].strip()
+
+
+def split_sections(md):
+    pre, secs, cur = [], [], None
+    for ln in md.split("\n"):
+        if ln.startswith("## "):
+            if cur:
+                secs.append(cur)
+            cur = {"title": ln[3:].strip(), "lines": []}
+        elif cur is None:
+            pre.append(ln)
+        else:
+            cur["lines"].append(ln)
+    if cur:
+        secs.append(cur)
+    return "\n".join(pre), secs
+
+
+def page_shell(title, desc, kicker, body, nav, tag, extra_css=""):
+    return f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>免费 / 免卡 OpenAI 兼容 API 速查表 · 2026-12-03</title>
-<meta name="description" content="免信用卡、免充值、OpenAI 兼容的免费模型 API 清单：base_url、免费额度、限流、门槛与到期时间，附中文 TTS 免费选项。">
-<style>{BASE_CSS}</style></head><body>
-{NAV.format(p="", tag="更新于 2026-12-03")}
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<style>{BASE_CSS}{extra_css}</style></head><body>
+{NAV.format(p="{p}", tag=tag)}
 <main>
-<div class="kicker">Cheat sheet · 43 providers</div>
-<h1>免费 / 免卡 OpenAI 兼容 API 速查表</h1>
-<p class="sub">筛选口径：<b>免信用卡、免充值、当前可调用</b>。每条给出 base_url、额度、限流、门槛与到期时间；索引站数字只作对照，不作承诺。厂商自测分数与第三方榜不混排。</p>
-<p class="tocline">目录：</p>
+<div class="kicker">{kicker}</div>
+<h1>{title}</h1>
+<p class="sub">{desc}</p>
 {body}
 <div class="foot">
-<p>本页由 <code>免费API速查表.md</code> 自动生成，与每日日报同源。所有额度以官方页面或官方 API 直查为准；标 ⛔ 的条目已停止接入，标 ⚠️ 的条目缺少第三方交叉验证。</p>
-<p>最后更新：2026-12-03 · 主表 43 条 · 数据来源见各条目内链接</p>
+<p>本页由 <code>免费API速查表.md</code> 自动生成，与每日日报同源。额度以官方页面或官方 API 直查为准；⛔ 表示已停止接入，⚠️ 表示缺少第三方交叉验证。</p>
+<p>最后更新：{UPDATED} · 主表 43 条</p>
 </div>
 </main>
 </body></html>"""
-    heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', page, re.S)
-    links = " · ".join(f'<a href="#{i}">{re.sub(r"<[^>]+>", "", t).split("（")[0]}</a>' for i, t in heads)
-    page = page.replace('<p class="tocline">目录：</p>', f'<p class="tocline">目录：{links}</p>')
-    page = page.replace("</style>", ".tocline{font-size:14px;color:#4d5b68;border-top:1px solid #e3e7e8;"
-                        "border-bottom:1px solid #e3e7e8;padding:12px 0;margin:0 0 8px;line-height:2}\n</style>", 1)
-    m = re.search(r"<blockquote>.*?</blockquote>", page, re.S)
+
+
+def build_api_pages():
+    md = open(MD, encoding="utf-8").read()
+    pre, secs = split_sections(md)
+    os.makedirs(API, exist_ok=True)
+
+    # 首页：折叠摘要 + 数字 + 分节入口
+    pre_html = md_to_html(pre)
+    pre_html = re.sub(r"<h1>.*?</h1>\s*", "", pre_html, count=1)
+    m = re.search(r"<blockquote>.*?</blockquote>", pre_html, re.S)
+    upd = ""
     if m:
-        page = (page[:m.start()] + '<details class="upd"><summary>2026-12-03 更新摘要（口径变更、新增与排除项）</summary>'
-                + m.group(0) + "</details>" + page[m.end():])
-        page = page.replace("</style>", ".upd{margin:18px 0;border:1px solid #dfe6e6;border-left:3px solid #1f6f7e;"
-                            "background:#f6f9f9;border-radius:0 4px 4px 0}.upd summary{cursor:pointer;padding:12px 18px;"
-                            "font-size:14px;font-weight:700;color:#1f6f7e;list-style:none}"
-                            ".upd summary::-webkit-details-marker{display:none}.upd summary::before{content:'＋ ';font-weight:700}"
-                            ".upd[open] summary::before{content:'－ '}.upd blockquote{margin:0;border-left:0;"
-                            "background:transparent;border-top:1px solid #dfe6e6}\n</style>", 1)
+        upd = ('<details class="upd"><summary>' + UPDATED +
+               ' 更新摘要（口径变更、新增与排除项）</summary>' + m.group(0) + "</details>")
+        pre_html = pre_html[:m.start()] + pre_html[m.end():]
+    upd_css = (".upd{margin:18px 0;border:1px solid #dfe6e6;border-left:3px solid #1f6f7e;background:#f6f9f9;"
+               "border-radius:0 4px 4px 0}.upd summary{cursor:pointer;padding:12px 18px;font-size:14px;"
+               "font-weight:700;color:#1f6f7e;list-style:none}.upd summary::-webkit-details-marker{display:none}"
+               ".upd summary::before{content:'＋ ';font-weight:700}.upd[open] summary::before{content:'－ '}"
+               ".upd blockquote{margin:0;border-left:0;background:transparent;border-top:1px solid #dfe6e6}")
+
+    cards = []
+    for i, s in enumerate(secs):
+        slug, label, desc = SECTION_META[i] if i < len(SECTION_META) else (f"s{i+1}", "", "")
+        cards.append(f'<a class="card" href="api/{i+1}-{slug}.html"><b>{html.escape(label)}</b>'
+                     f'<span>{html.escape(desc)}</span><em>第 {i+1} / {len(secs)} 节</em></a>')
+    body = (f'<div class="stats"><div><b>43</b><span>免卡提供方</span></div>'
+            f'<div><b>{len(secs)}</b><span>分节</span></div>'
+            f'<div><b>{UPDATED}</b><span>最后更新</span></div></div>'
+            + upd + f'<div class="cards">{"".join(cards)}</div>')
+    page = page_shell("免费 / 免卡 OpenAI 兼容 API 速查表",
+                      "免信用卡、免充值、当前可调用。43 家提供方的 base_url、额度、限流与门槛，拆成六节，按需查看。",
+                      "Cheat sheet · index", body, "", f"更新于 {UPDATED}", upd_css).replace("{p}", "")
     open(os.path.join(ROOT, "api.html"), "w", encoding="utf-8").write(page)
+
+    # 分节页
+    nav_tpl = '<div class="secnav"><a href="../api.html">速查表首页</a>{links}</div>'
+    for i, s in enumerate(secs):
+        slug, label, desc = SECTION_META[i] if i < len(SECTION_META) else (f"s{i+1}", "", "")
+        body_md = "## " + s["title"] + "\n" + "\n".join(s["lines"])
+        body_html = md_to_html(body_md)
+        body_html = re.sub(r"<h2[^>]*>.*?</h2>\s*", "", body_html, count=1)
+        links = "".join(
+            f'<a class="{"on" if j == i else ""}" href="{j+1}-{SECTION_META[j][0]}.html">'
+            f'{label_for(j, t)}</a>'
+            for j, t in enumerate(secs))
+        prev_l = (f'<a href="{i}-{SECTION_META[i-1][0]}.html">← {label_for(i-1, secs[i-1])}</a>'
+                  if i > 0 else "")
+        next_l = (f'<a class="r" href="{i+2}-{SECTION_META[i+1][0]}.html">{label_for(i+1, secs[i+1])} →</a>'
+                  if i + 1 < len(secs) else "")
+        body = nav_tpl.format(links=links) + body_html + f'<div class="pager">{prev_l}{next_l}</div>'
+        p = page_shell(label, desc, f"Cheat sheet · {i+1}/{len(secs)}", body,
+                       "", f"速查表 · {UPDATED}")
+        p = p.replace('href="{p}index.html"', 'href="../index.html"').replace('href="{p}api.html"', 'href="../api.html"')
+        open(os.path.join(API, f"{i+1}-{slug}.html"), "w", encoding="utf-8").write(p)
 
 
 # ---------- 日报：搬运 + 注入导航 ----------
@@ -190,7 +286,6 @@ def daily_title(s):
 
 
 def sync_dailies():
-    """根目录的中文名文件优先（每日自动化产出），搬进 site/ 后删除。"""
     os.makedirs(SITE, exist_ok=True)
     moved = 0
     for f in glob.glob(os.path.join(ROOT, "AI日报-*.html")):
@@ -263,7 +358,7 @@ def build_index(items):
 <h1>AI 日报归档</h1>
 <p class="sub">每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流；同时跟踪免卡、免充值、OpenAI 兼容的免费模型 API 与支持中文音色的 TTS。每条都标注一手来源与口径边界。</p>
 <a class="hero" href="site/{latest_d}.html"><span class="lab">最新一期</span><strong>{html.escape(latest_t)}</strong><span class="dt">{latest_d}</span></a>
-<p class="meta">配套速查表：<a href="api.html">免费 API 速查表</a> · 收录 43 家免卡提供方的 base_url、额度、限流与到期时间。</p>
+<p class="meta">配套速查表：<a href="api.html">免费 API 速查表</a> · 43 家免卡提供方，分六节，按需查看。</p>
 {''.join(months)}
 <div class="foot">
 <p>纯静态站点，GitHub Pages 托管；页面均为自包含 HTML，无外部脚本与字体依赖。</p>
@@ -275,13 +370,13 @@ def build_index(items):
 
 
 def main():
-    build_api()
+    build_api_pages()
     items, moved = sync_dailies()
     if not items:
         sys.exit("site/ 下没有日报")
     build_index(items)
     open(os.path.join(ROOT, ".nojekyll"), "w").close()
-    print(f"api.html 生成 · 搬运 {moved} 个根目录文件 · index.html {len(items)} 期 · site/ 同步完成")
+    print(f"api.html + api/ 分节页生成 · 搬运 {moved} 个 · index.html {len(items)} 期")
 
 
 if __name__ == "__main__":

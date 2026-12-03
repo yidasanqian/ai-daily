@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费池里的高分模型</title>
+<meta name="description" content="当前得分最高的模型、上下文与周用量。">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:24px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 26px}
+h2{font-size:20px;margin:42px 0 14px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800;scroll-margin-top:16px}
+h3{font-size:17px;margin:28px 0 10px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:12.5px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+blockquote{margin:18px 0;background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 18px;font-size:15.5px;line-height:1.8;color:#243442}
+blockquote p{margin:8px 0}
+blockquote p:first-child{margin-top:0}
+blockquote p:last-child{margin-bottom:0}
+ul{padding-left:22px;margin:12px 0}
+li{margin:9px 0;line-height:1.8}
+.tbl{overflow-x:auto;margin:18px 0;border:1px solid #e6eaeb}
+table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.72;background:#fff}
+th,td{border-bottom:1px solid #e6eaeb;padding:10px 11px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.03em;color:#35505c;white-space:nowrap;font-weight:700}
+tbody tr:nth-child(even){background:#fbfcfc}
+tbody tr:last-child td{border-bottom:0}
+.tbl td:first-child,.tbl th:first-child{min-width:104px}
+.tbl td:nth-child(2){min-width:142px}
+.tbl code{white-space:normal}
+.sitebar{max-width:880px;margin:18px auto 0;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:0 2px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}
+.sitebar a:hover{color:#136a7a}
+.sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}
+.foot{font-size:13px;color:#6a7783;margin-top:36px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+.secnav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;margin:0 0 8px}
+.secnav a{border-bottom:0;padding:3px 10px;background:#eff4f4;border-radius:3px;color:#26606d;font-weight:600}
+.secnav a:hover{background:#e2eded}
+.secnav .on{background:#1f6f7e;color:#fff}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;padding-top:16px;border-top:1px solid #e3e7e8;font-size:15px}
+.pager a{border-bottom:0;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.cards{display:grid;gap:12px;margin:22px 0 0}
+.card{display:block;border:1px solid #e4e8e9;border-left:3px solid #1f6f7e;background:#fff;padding:16px 20px;border-radius:0 4px 4px 0}
+.card:hover{background:#f8fbfb}
+.card b{display:block;font-size:17px;margin-bottom:4px}
+.card span{color:#4d5b68;font-size:14.5px;line-height:1.7}
+.card em{display:block;margin-top:6px;font-style:normal;font-size:12.5px;color:#93a0ab}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:22px 0}
+.stats div{background:#fff;padding:14px 16px}
+.stats b{display:block;font-size:22px;font-weight:800;color:#0f1a26;line-height:1.3}
+.stats span{font-size:12.5px;color:#6a7783}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.sitebar{margin:14px 16px 0;gap:14px}.stats{grid-template-columns:1fr 1fr}.pager{flex-direction:column}.pager a{max-width:100%}}
+</style></head><body>
+<div class="sitebar"><a href="../index.html">日报归档</a><a href="../api.html">免费 API 速查表</a><a href="https://github.com/yidasanqian/ai-daily">GitHub</a><span class="sp">速查表 · 2026-12-03</span></div>
+<main>
+<div class="kicker">Cheat sheet · 2/6</div>
+<h1>免费池里的高分模型</h1>
+<p class="sub">当前得分最高的模型、上下文与周用量。</p>
+<div class="secnav"><a href="../api.html">速查表首页</a><a class="" href="1-providers.html">免卡提供方主表</a><a class="on" href="2-top-models.html">免费池里的高分模型</a><a class="" href="3-credits.html">签到 / 赠额与到期时间</a><a class="" href="4-pitfalls.html">坑与边界</a><a class="" href="5-tts.html">TTS 免费 / 低成本清单</a><a class="" href="6-changelog.html">变更日志</a></div><blockquote><p><b>12/01 首页快照（freellm checked 2026-11-30，catalog 未刷新到 12/01）</b>：<code>Gemini 4 Hydrogen</code> <b>92 分 / 1.0M / 输出 66K</b>；<code>moonshotai/kimi-k3.1-pro</code>（NVIDIA NIM）<b>89 分 / 1.0M / 输出 944K / 40 RPM</b>；<code>z-ai/glm-5.3-flash</code>（NVIDIA NIM）<b>88 分 / 1.0M / 输出 131K / 40 RPM</b>；<code>Gemini 3.8 Flash</code> <b>84 分 / 1.0M / 输出 65K</b>。与 11-30 相比，Kimi 90→89、GLM 89→88，属首页重算，不是模型变化。下表为 11/23 口径，未逐行重刷，引用具体分数前以首页当日为准。<b>12/02 复核：四榜数字已更新，但首页高分表未重新排序——今天没有新模型进高分榜。</b></p></blockquote>
+<div class="tbl"><table><thead><tr><th>模型</th><th>提供方</th><th>评分</th><th>上下文</th><th>限流</th><th>周用量</th></tr></thead><tbody><tr><td><b>Gemini 4 Hydrogen</b>（11/13 进免费目录）</td><td>Google AI Studio</td><td><b>91（freellm 目录分）</b></td><td><b>1.0M（目录标输出 66K）</b></td><td><b>按模型与账号变化，Hydrogen 固定 RPM/RPD/TPM 未公布</b></td><td>—</td></tr><tr><td>z-ai/glm-5.3-flash</td><td>NVIDIA NIM</td><td>90</td><td>1.0M（输出 131K）</td><td>40 RPM</td><td><b>130.4B</b>（11/23 首页快照；11/14 为 58.2B）</td></tr><tr><td>DeepSeek-V4-Flash-0731</td><td>LLM7.io（⚠️ 黑名单，见坑）</td><td>84</td><td>400K（输出 131K）</td><td>60 RPM / 250 req/h</td><td>—</td></tr><tr><td>Gemini 3.8 Flash</td><td>Google AI Studio</td><td>83</td><td>1.0M（输出 65K）</td><td>按模型限额</td><td>—</td></tr><tr><td>zai-org/GLM-5.3-Flash</td><td>Gonka Broker</td><td>83</td><td>400K（输出 16K）</td><td>约 100 万 token/月</td><td>—</td></tr><tr><td>GLM-5.3-Flash</td><td>LLM7.io（⚠️ 黑名单，见坑）</td><td>82</td><td>1.0M（输出 131K）</td><td>免费档 10 万 token/天</td><td>—</td></tr><tr><td>qwen/qwen3.8-27b</td><td>Groq</td><td>82</td><td>131K（输出 16K）</td><td><b>30 RPM / 1,000 RPD / 8,000 TPM / 200,000 TPD</b>（11/12 补全）</td><td>—</td></tr><tr><td>Gemini 3.7 Flash</td><td>Google AI Studio</td><td>82</td><td>1.0M（输出 65K）</td><td>按模型限额</td><td>—</td></tr><tr><td>agnes-2.0-flash</td><td>Agnes AI</td><td>83</td><td>256K（输出 64K）</td><td>30 RPM</td><td>—</td></tr><tr><td>Qwen/Qwen3.8-Flash-Next</td><td>魔搭 ModelScope</td><td>83</td><td>8K（输出 4K）</td><td>每日免费调用</td><td>—</td></tr><tr><td>Qwen3.8-27B</td><td>OVHcloud</td><td>81</td><td>262K（输出 131K）</td><td>2 RPM（匿名）</td><td>—</td></tr><tr><td>deepseek-v4.1-flash</td><td>NVIDIA NIM</td><td>—</td><td>1.0M</td><td>40 RPM</td><td>—</td></tr><tr><td>deepseek-v4-pro</td><td>Ollama Cloud</td><td>—</td><td>1.0M</td><td>会话/周限额</td><td>—</td></tr><tr><td>minimax-m3.1-flash</td><td>NVIDIA NIM</td><td>—</td><td>1.0M / 524K 输出</td><td>40 RPM</td><td>—</td></tr><tr><td>step-5-preview</td><td>NVIDIA NIM</td><td>—</td><td>1.0M（输出 64K）</td><td>40 RPM</td><td>—</td></tr><tr><td><b>Inkling 2 Small (free)</b></td><td>OpenRouter</td><td><b>82（11/13 目录分）</b></td><td><b>1.0M（输出 131K）</b></td><td><b>200 req/day</b>（免费层）</td><td><b>506.9B</b>（11/12 为 320.2B；目录周窗口滚动）</td></tr><tr><td><code>@cf/thinkingmachines/inkling-2-small</code>（11/13 收录，<b>11/15 纠正为付费门槛</b>）</td><td>Cloudflare Workers AI</td><td>45（freellm 目录分，<b>不同托管口径</b>）</td><td><b>8K</b></td><td>10K Neurons/日，账号共享</td><td><b>官方定价页明示需 Workers Paid 或预付 AI Gateway credits，不属免充值免费池；此前「免费托管」表述作废</b></td></tr><tr><td><b>ERNIE-5.5-Flash-Preview</b> 🆕</td><td>OpenRouter <code>:free</code></td><td>—</td><td><b>1.0M</b></td><td>按次限流、不扣费</td><td>—</td></tr><tr><td><b>LongCat 2.5</b> ⛔ 已下架</td><td>OpenCode Zen</td><td>—</td><td><b>1.0M</b></td><td><b>未公布</b></td><td>—</td></tr><tr><td><b>Ling 3.2 Flash (free)</b>（11/17 确认上架，11/13 已发布）</td><td>OpenRouter</td><td>—</td><td><b>1.0M</b></td><td><b>账号总限 20 RPM / 50 RPD（未充值）</b></td><td>仅 Ant Digital 单上游；不保证持续供应</td></tr><tr><td><b>Hy4 flash Free</b>（11/17 确认 Zen 模型目录）</td><td>OpenCode Zen</td><td>—</td><td>以控制台为准</td><td><b>未公布；限时、仅 OpenCode 客户端</b></td><td>非通用免费 API</td></tr></tbody></table></div>
+<blockquote><p><b>11/13 变动</b>：Hydrogen 模型 11/12 正式发布、11/13 才被 freellm 标为免费 API；Cloudflare 的 Inkling 是同一旧权重的<b>新托管端点</b>，且只有 8K 上下文。ERNIE-5.5-Flash-Preview 与 LongCat 2.5 属上期新增，继续保留但<b>不是今日新发布</b>。评分列是 freellm 的目录分，下面 llmperks 的 AA Index 为另一指标，<b>不可直接比较</b>。</p></blockquote>
+<h3>llmperks 11/13 分类第一（AA Index 口径）</h3>
+<ul><li>综合：GLM 5.3（44.8，1M，开放权重，Together AI）</li><li>编程：GLM 5.3 Flash（41.8，1M，4 家提供方）</li><li>Agent：Step 5 Preview（43.7，1M，支持工具调用，2 家）</li><li>视觉：Gemini 3.8 Flash（40.9，1M，GPQA 95%）</li><li>长上下文：Llama 4 Scout（<b>8.1</b>，10.5M，3 家，11/12 补评分）</li><li>快速且强：DeepSeek V4.1 Flash（39.5，1M，4 家提供方）</li></ul>
+<blockquote><p><b>11/13 续核口径</b>：freellm 11/13 将 Gemini 4 Hydrogen 列入 Google AI Studio 免费 API，并把 Cloudflare 托管的 Inkling 2 Small 标记为今日新条目；前者是<b>新模型进入目录</b>，后者是<b>旧权重增加新端点</b>。llmperks 目前 262/356、近 7 天 +26；它没有提供 Hydrogen 的固定免费 RPM/RPD/TPM。<b>以下为上期 11/12 的历史对照，非今天的新发现</b>：</p><p><b>11 月新增免费模型 · 两榜口径已分叉（11/12 核实）</b>：<b>freellm 口径仍是 3 条</b>——<b>LFM3-1.7B</b>（OpenRouter，11/06）、<b>Inkling 2 Small</b>（OpenRouter，11/05）、<b>Crouton Alpha</b>（OpenRouter，11/03），全部为 OpenRouter 挂载；首页标注的 "Latest update 2026-11-12" 是<b>检查日期</b>而非新增日期，<b>11/07–11/12 freellm 侧无新模型进池</b>。<b>llmperks 口径的「本周新增」已含 10 条</b>，可交叉验证的只有 <b>ERNIE-5.5-Flash-Preview</b>（OpenRouter <code>:free</code>，11/11 发布、11/12 进池）、<b>LongCat 2.5</b>（OpenCode Zen，单源、配额未公布）、<b>Inkling 2 Small</b>（OpenRouter + OpenCode Zen）三条，其余 8 条由 <b>UnoRouter 单源</b>提供（已判不可信）。<b>两组数字不可相加</b>，更不代表「今日新增 5 个模型」——这是两个站不同收录时点与统计口径的结果。</p></blockquote>
+<blockquote><p><b>截至 11/13 的更正</b>：11/12 的「本周新增 10 条、8 条 UnoRouter」只作为当时历史快照；今日 llmperks 首页仅公布「近 7 天 +26」，本次没有逐条重算 UnoRouter 占比，不应继续把 8/10 写作今日实时比例。以下保留 11/12 原始观察作历史参考。</p><p><b>榜单口径警告（11/12 历史快照）</b>：llmperks 11/12「本周新增」10 条里 <b>8 条由 UnoRouter 单源提供</b>（Nemotron SEA-LION V4.8 120B、Syn Pro、GLM 4 1v Thinking Flash、Mindshub Air、Claude Haiku 4.5、Solar Pro4、Solar Mini4 等）；前十名中 UnoRouter 条目仍高频出现（GLM 5.3 Flash、DeepSeek V4.1 Flash、Step 5 Preview、GLM 5.3 Flash Thinking、Gemini 3.6 Flash、MiniMax M3 等）。该站页面混入占位数据，base_url / 限流 / 绑卡政策均未公开，<b>已判定不可信</b>。<b>榜单收录 ≠ 可用性背书</b>：上表第一组只保留可交叉验证的提供方，本周真实可确认的新增只有三条；官方直连免费端点仍只有 <b>Gemini 3.8 Flash</b> 一例。</p></blockquote>
+<blockquote><p><b>11/11 新增三站仍全部不在榜单内（11/12 复核）</b>：xKiro / AnyAPI / Routeway 在 freellm 的 <code>/models/?q=</code> 搜索与 <code>/providers/</code> 路径下<b>仍为零命中</b>（404），llmperks 也未收录；三家额度数字均来自各自官网定价页或官方文档，属<b>「官方自述、第三方未验证」</b>，与 AI Hub 同级处理。另：<b>TaoToken 不入主表</b>——11/12 推广稿把「Gemini 2.5 Pro 免费层」「注册送额度」与第三方中转混写，未给公开 base_url、模型清单与限流，且与 Google AI Studio 官方免费额度不是同一通道；本期只记入「坑与边界」。</p></blockquote><div class="pager"><a href="1-providers.html">← 免卡提供方主表</a><a class="r" href="3-credits.html">签到 / 赠额与到期时间 →</a></div>
+<div class="foot">
+<p>本页由 <code>免费API速查表.md</code> 自动生成，与每日日报同源。额度以官方页面或官方 API 直查为准；⛔ 表示已停止接入，⚠️ 表示缺少第三方交叉验证。</p>
+<p>最后更新：2026-12-03 · 主表 43 条</p>
+</div>
+</main>
+</body></html>
