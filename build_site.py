@@ -9,8 +9,8 @@
   api/N-slug.html             速查表分节页（生成物）
   build_site.py               本脚本
 
-如果根目录出现 AI日报-YYYY-MM-DD.html（每日自动化的产出），本脚本会把它
-搬进 site/ 并删除根目录副本，保持仓库里只有一套 ASCII 文件名。
+日报直接写到 site/YYYY-MM-DD.html 即可，不需要中转。若根目录仍出现
+AI日报-YYYY-MM-DD.html（旧习惯或手滑），本脚本会把它搬进 site/ 并删除原件。
 
 用法：python3 build_site.py
 """
