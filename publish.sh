@@ -6,6 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 python3 build_site.py
+python3 check_site.py || { echo "CHECK_FAILED"; exit 1; }
 
 git add -A
 if git diff --cached --quiet; then

@@ -19,7 +19,7 @@ import re, glob, os, html, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "site")
 API = os.path.join(ROOT, "api")
-MD = os.path.join(ROOT, "免费API速查表.md")
+MD = os.path.join(ROOT, "_source", "免费API速查表.md")
 
 BASE_CSS = """
 :root{color-scheme:light}
@@ -363,7 +363,8 @@ def strip_nav(s):
     s = re.sub(r"/\*mnav\*/.*?/\*/mnav\*/", "", s, flags=re.S)
     s = re.sub(r'<!--totop-->.*?<!--/totop-->\s*', "", s, flags=re.S)
     s = re.sub(r"/\*totop\*/.*?/\*/totop\*/", "", s, flags=re.S)
-    return re.sub(r"\.sitebar\{[^\n]*\n?", "", s)
+    s = re.sub(r"\.sitebar\{[^\n]*\n?", "", s)
+    return re.sub(r"\n{3,}", "\n\n", s)
 
 
 def daily_title(s):
@@ -498,12 +499,17 @@ main{{max-width:1120px}}
 
 def main():
     items, moved = sync_dailies()
-    build_api_pages(items)
+    # 速查表以 api/*.html 为源，日常不再从 md 重建；--from-md 用于整体重排版
+    if "--from-md" in sys.argv or not os.path.exists(os.path.join(ROOT, "api.html")):
+        if "--from-md" in sys.argv:
+            print("警告：--from-md 会用模板覆盖 api*.html 的手工改动")
+        build_api_pages(items)
+        print("已从 _source/免费API速查表.md 重建速查表页面")
     if not items:
         sys.exit("site/ 下没有日报")
     build_index(items)
     open(os.path.join(ROOT, ".nojekyll"), "w").close()
-    print(f"api.html + api/ 分节页生成 · 搬运 {moved} 个 · index.html {len(items)} 期")
+    print(f"搬运 {moved} 个 · index.html {len(items)} 期 · 速查表页面保持不变")
 
 
 if __name__ == "__main__":

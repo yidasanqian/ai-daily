@@ -24,15 +24,17 @@ api/4-pitfalls.html        分节页：坑与边界
 api/5-tts.html             分节页：TTS 免费 / 低成本清单
 api/6-changelog.html       分节页：变更日志
 site/YYYY-MM-DD.html       每期日报（唯一存放位置，ASCII 文件名）
-免费API速查表.md           速查表源文件（按 ## 分节，一节一页）
-build_site.py              一键构建：md 转 HTML、切分节、生成归档、注入导航
+api.html + api/N-*.html    速查表，HTML 即源文件，日常直接改这里
+_source/免费API速查表.md    历史模板，只在整体重排版时用 --from-md 重建
+build_site.py              重建归档页、注入导航；默认不动速查表
+check_site.py              发布前校验速查表标签闭合
 ```
 
 日报只有一套文件：`site/` 下的 ASCII 名。仓库里不再保留中文名副本。
 
-速查表按 `##` 分节：主表放在 `api.html` 首屏（打开就能查），其余五节各自成页，
-单页最大约 55KB，不会一次把 128KB 全塞进上下文。新增或改名分节时，同步改
-`build_site.py` 里的 `SECTION_META`（slug、短标题、一句话说明）。
+速查表以 HTML 为源：主表在 `api.html` 首屏，其余五节各自成页，单页最大约 55KB，
+改哪节读哪节，不必加载全量。`_source/免费API速查表.md` 只是当初的排版模板，
+`python3 build_site.py --from-md` 会用它整体重建（会覆盖手工改动，慎用）。
 
 归档页 `index.html` 左侧是 month/day 导航：按月分组、日期做成芯片，当前一期高亮；
 窄屏折叠成月份胶囊。
