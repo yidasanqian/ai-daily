@@ -46,6 +46,13 @@ build_site.py              一键构建：md 转 HTML、切分节、生成归档
 ## 发布
 
 ```bash
+./publish.sh
+```
+
+`publish.sh` 做三件事：跑 `build_site.py` 重建站点、`git add -A` 并提交（消息用当期日期）、推送到 GitHub。
+没有变更时自动跳过提交。手动分步等价于：
+
+```bash
 python3 build_site.py
 git add -A && git commit -m "日报 YYYY-MM-DD"
 git push
