@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报｜2026-11-19</title><style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:32px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 28px;max-width:760px}
+h2{font-size:21px;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800}
+h3{font-size:21px;line-height:1.45;margin:6px 0 14px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:13px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+
+.toc{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid #e3e7e8}
+.toc li{display:flex;gap:14px;padding:13px 2px;border-bottom:1px solid #eef1f1;font-size:16px;line-height:1.6}
+.toc .n{color:#9aa7b1;font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.toc strong{display:block;font-weight:700}
+.toc span.d{color:#63707c;font-size:14px}
+
+.card{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:28px 30px 24px;margin:22px 0}
+.card .no{font-size:12px;letter-spacing:.14em;color:#1f6f7e;font-weight:700}
+.tags{margin:10px 0 0}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:3px;background:#e8eff0;color:#26606d;margin:0 6px 0 0;font-weight:600}
+.tag.warn{background:#fbebd9;color:#8d4f1a}
+.summary{background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 16px;margin:16px 0 18px;font-size:16px;line-height:1.75;color:#243442}
+.summary b{color:#0f1a26}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:0 0 20px}
+.facts div{background:#fff;padding:13px 14px}
+.facts .v{display:block;font-size:21px;font-weight:800;line-height:1.3;font-variant-numeric:tabular-nums;color:#0f1a26}
+.facts .k{display:block;font-size:12px;color:#6a7783;margin-top:2px;line-height:1.4}
+
+.why{border-top:1px dashed #d8dee0;margin-top:18px;padding-top:13px;font-size:16px;color:#2c3b49}
+.why b{color:#8d4f1a}
+.src{font-size:13px;color:#6a7783;margin-top:14px;line-height:1.7}
+
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.brief{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:16px 18px;font-size:15px;line-height:1.75}
+.brief h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1a26}
+.brief p{margin:0;color:#3c4a57;font-size:14.5px}
+.brief.single{grid-column:span 2}
+
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7}
+th,td{border-bottom:1px solid #e6eaeb;padding:12px 10px;vertical-align:top;text-align:left}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.04em;color:#35505c;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcfc}
+
+.note{background:#f1f5f5;border-radius:4px;padding:16px 20px;font-size:15px}
+.note ul{margin:6px 0}
+.alert{background:#fdf3e8;border-left:3px solid #c0703a;padding:16px 20px;border-radius:0 4px 4px 0;font-size:14.5px;color:#3a3027}
+.alert p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.foot{font-size:13px;color:#6a7783;margin-top:34px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.briefs{grid-template-columns:1fr}.brief.single{grid-column:span 1}.facts{grid-template-columns:1fr 1fr}.toc li{font-size:15px}}
+</style></head><body><main>
+
+<div class="kicker">AI 日报 · 第 67 期 · 2026 年 11 月 19 日</div>
+<h1>Gemini 4 Neon 发布：编码代理榜第一<br>单任务成本比 Carbon 低 32%</h1>
+<p class="sub">谷歌八天里发了三款 Gemini 4，今天这款不是最强，但最划算。同一天，腾讯把 Hy4 flash 的权重放了出来，Anthropic 以 1.52 万亿美元估值挂牌，三个主流编程 CLI 集中修权限问题，免费池只多了一个不肯说自己是谁的模型。</p>
+
+<ol class="toc">
+  <li><span class="n">01</span><div><strong>Gemini 4 Neon：比 Carbon 便宜 32%，编码代理榜第一</strong><span class="d">AA 智能 61 分，输掉 Terminal-Bench 与 FrontierCode 两项</span></div></li>
+  <li><span class="n">02</span><div><strong>腾讯开源 Hy4 flash：220B 参数，但许可证是自家的</strong><span class="d">12B 激活、1M 上下文、8 卡部署，官方说它干不了长程工程</span></div></li>
+  <li><span class="n">03</span><div><strong>Claude Code 改了默认权限：无设置时直接进 auto 模式</strong><span class="d">Gemini CLI、Codex 同步发稳定版，全在修权限、恢复、超时</span></div></li>
+  <li><span class="n">04</span><div><strong>Anthropic 上市：83 美元定价，1.52 万亿估值</strong><span class="d">背后是 8,954 亿美元的算力承诺，最远履约到 2045 年</span></div></li>
+  <li><span class="n">05</span><div><strong>免费池今天只多了一个模型，而且没有名字</strong><span class="d">OpenCode Zen 的 tidepool-alpha-free，无厂商、无许可证</span></div></li>
+</ol>
+
+<section class="card">
+  <div class="no">01 · 新模型</div>
+  <div class="tags"><span class="tag">Google DeepMind</span><span class="tag warn">没有免费层</span></div>
+  <h3>Gemini 4 Neon：拿 Carbon 当底座，放开最强思考档，价格砍到中间</h3>
+
+  <div class="summary"><b>一句话：</b>它不是 Carbon 的替代品，而是把 Carbon 的智力和 Hydrogen 的速度缝在一起，专门接“高频、复杂、还要算成本”的活。官方定价 $3 / $15，缓存输入只要 $0.15。</div>
+
+  <div class="facts">
+    <div><span class="v">61</span><span class="k">AA 智能指数（第 3）</span></div>
+    <div><span class="v">58.6</span><span class="k">AA 编码代理指数（第 1）</span></div>
+    <div><span class="v">$3 / $15</span><span class="k">每百万输入 / 输出</span></div>
+    <div><span class="v">1M</span><span class="k">上下文窗口</span></div>
+  </div>
+
+  <p><b>怎么来的：</b>模型卡写明它以 Carbon 为底座继续训练，保留 1M 上下文，并把 Carbon 不允许使用的第四档思考 <code>xhigh</code> 放开了。四档可选：low、medium、high（默认）、xhigh。官方定位是“平衡深度与效率”，填的是 Carbon 与 Hydrogen 之间的空档。</p>
+
+  <p><b>成绩单：</b>Artificial Analysis 的综合智能指数给 <b>61 分（xhigh），总榜第 3</b>，高于 Opus 5.5 的 59 和 Carbon 的 60。更关键的是编码代理指数——Antigravity 配 Neon <b>排到第一</b>，把 Claude Code 里的 Opus 5.5 和 Fable 5.2 压到后面。跨仓库修 bug 的 SWE-sweep 拿到 <b>39.0%</b>，同题 Opus 5.5 是 10.1%，GPT-6.2 Sol 是 8.3%。</p>
+
+  <p><b>钱的差距比标价大：</b>AA 实测单题成本，Neon 开 xhigh 是 <b>$6.44</b>、默认 high 是 <b>$3.74</b>，同题 Opus 5.5 要 <b>$10.04</b>。单价只差 25%，单任务差 60%，差额来自输出 token 数：Carbon 在一道排障题里 83% 的输出都在“想”，烧掉近 3 万 token，Neon 总输出只有 1.4 万。</p>
+
+  <p><b>两项没赢，而且正好是关键项：</b>Terminal-Bench 4.1 是 <b>65.2% 对 Opus 5.5 的 65.8%</b>；FrontierCode 2.0 是 <b>46.2% 对 47.3%</b>。差得不多，但方向没变——长程终端任务和“从零造一个工程”，它还不是第一。另外官方那个“快 3 倍”是客户 Glean 的证言，不是自家基准。</p>
+
+  <p><b>怎么用：</b>Gemini API 付费层、AI Studio 与 Android Studio 付费层、Gemini for business、Antigravity（Pro / Ultra）、Gemini App（Pro / Ultra）。网络安全团队走 Fairwind 申请。<b>没有免费层</b>，想白嫖额度还是只能用 Hydrogen（付费价 $1.5 / $7.5）。Vertex AI 官方稿里没点名，别默认已经上了。</p>
+
+  <div class="why"><b>所以呢：</b>今天起日常硬仗可以从 Carbon 切到 Neon，省的是账单不是单价；但 CI 自动修、跨仓库大改先跑影子流量，等 AA 复现 Terminal-Bench 和 FrontierCode 再说。</div>
+
+  <div class="src">来源：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Google 官方发布</a> · <a href="https://ai.google.dev/gemini-api/docs/models/gemini-4-neon">Gemini API 文档</a> · <a href="https://openrouter.ai/api/v1/models">OpenRouter 价格直查</a> · Artificial Analysis 11/19 榜单（第三方口径）</div>
+</section>
+
+<section class="card">
+  <div class="no">02 · 开源模型</div>
+  <div class="tags"><span class="tag">腾讯混元</span><span class="tag warn">Tencent Hy License</span></div>
+  <h3>腾讯开源 Hy4 flash：权重放出来了，但不是 Apache 2.0</h3>
+
+  <div class="summary"><b>一句话：</b>11 月 18 日腾讯放出三个版本的权重，参数 220B、激活 12B、1M 上下文。许可证是自家写的 Tencent Hy License，商用前必须读条款，不能按“开源就随便用”处理。</div>
+
+  <div class="facts">
+    <div><span class="v">220B / 12B</span><span class="k">总参数 / 每 token 激活</span></div>
+    <div><span class="v">1M</span><span class="k">上下文，支持图像输入</span></div>
+    <div><span class="v">8 卡</span><span class="k">官方部署示例（TP8 + FP8）</span></div>
+    <div><span class="v">0.26 元</span><span class="k">内部盲评单任务成本</span></div>
+  </div>
+
+  <p><b>放了什么：</b>三个版本——<code>Hy4 flash</code>（指令模型）、<code>Hy4 flash-FP8</code>（生产部署用）、<code>Hy4 flash-base</code>（预训练基座，不是对话模型）。渠道是 Hugging Face、ModelScope、GitCode，GitHub 也有仓库。</p>
+
+  <p><b>参数有个口径差：</b>腾讯官方稿写 <b>224B（含 64B Engram）</b>，Hugging Face 模型卡写 <b>220B（Engram 63.5B）</b>。主干 155.5B、视觉编码器 0.43B、投机解码草稿 0.85B，每 token 激活约 12B。架构是 42 层、其中 41 层 MoE，每层 512 个路由专家加 1 个共享专家，每 token 激活 16 个；KV cache 只有 Hy4 的六分之一。</p>
+
+  <p><b>能力边界是官方自己划的：</b>内部 WorkIndex 得分 <b>42.1</b>，Hy4 是 51.4，但成本是后者的二十分之一。85 名内部用户、259 个任务的盲评满意度 <b>2.79/4</b>，Claude Haiku 5.5 是 2.81/4，中位完成时间 6.7 分钟。官方写得很直白：文档处理、PPT、简单前端、Computer Use 可以；<b>长程软件工程不推荐，请改用 Hy4</b>。</p>
+
+  <p><b>部署不轻松：</b>官方 vLLM 镜像和 SGLang 镜像都要求 <b>8 卡 TP8 + FP8</b>，还要带特定的投机解码参数和稀疏注意力后端。本地 Transformers 还没并入主分支，得装 PR #50903。所以它真正的用户是要私有化和零留存的企业，不是“今天下载就能跑”的个人开发者。</p>
+
+  <p><b>“首日 50 万亿 token”要打折看：</b>央广网、东方财富等引述“腾讯混元官方披露”，称上线首日调用量突破 50 万亿、登顶 OpenRouter 日榜、WorkBuddy 首日调用是 Hy4 preview 的 10 倍。但虎嗅同日指出，<b>腾讯公开公告并未明确确认这个数字，第三方页面显示的用量明显更低</b>。本期按“厂商披露、第三方存疑”记录。</p>
+
+  <div class="why"><b>所以呢：</b>这是今天唯一能下载、能复测的一手权重，但别拿它替换云端主力。先看 Hy License 的商用条款，再看你那 8 张卡能不能跑起来。</div>
+
+  <div class="src">来源：<a href="https://huggingface.co/tencent/Hy4-flash">Hugging Face 模型卡</a> · <a href="https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/">腾讯官方发布</a> · <a href="https://www.cnr.cn/tech/techgd/20261118/t20261118_527876778.shtml">央广网（50 万亿口径）</a> · 虎嗅（质疑口径）</div>
+</section>
+
+<section class="card">
+  <div class="no">03 · AI 编程</div>
+  <div class="tags"><span class="tag">Claude Code</span><span class="tag">Gemini CLI</span><span class="tag">Codex</span></div>
+  <h3>三个编程 CLI 同日更新，重点全在权限、恢复和超时</h3>
+
+  <div class="summary"><b>一句话：</b>今天没有一家发新能力。Claude Code 把默认权限模式改成了 auto，Gemini CLI 补了网络卡死和配额重试，Codex 修了 MCP 登录的凭据竞争。升级前先看自己的 deny 规则。</div>
+
+  <div class="facts">
+    <div><span class="v">v2.1.328</span><span class="k">Claude Code（11/19 09:14）</span></div>
+    <div><span class="v">v0.69.0</span><span class="k">Gemini CLI 稳定版（09:45）</span></div>
+    <div><span class="v">0.170.0</span><span class="k">Codex 稳定版（11/18 11:40）</span></div>
+    <div><span class="v">10+</span><span class="k">Code Mode 修复项</span></div>
+  </div>
+
+  <p><b>最需要留意的一条：</b>Claude Code 给 Opus 4.6 和 Sonnet 4.6 在 Bedrock、Google Cloud Agent Platform、Microsoft Foundry 和 Claude apps gateway 上加了 auto mode，而且<b>没有指定权限模式的交互会话会直接以它启动</b>。这是默认行为的改变，不是一个新开关。配套加了 <code>mcp_tool</code> hooks 的 <code>"onFailure": "block"</code>，以及一个能阻止延迟工具调用被恢复执行的环境变量。</p>
+
+  <p><b>Code Mode 修了一批真问题：</b>权限弹窗挂起 10 分钟会把脚本掐掉；resume 之后丢掉已加载的 skill、hook 上下文；脚本被截断但模型不知道；顶层变量在上一个脚本失败后静默变成 <code>undefined</code>；以 <code>{</code> 开头的合法脚本被误拒。还修了 zsh 里 <code>echo ====</code> 被当成命令、token 计数把重试回复算两遍。</p>
+
+  <p><b>Gemini CLI：</b>0.69.0 稳定版把上一轮预览的东西收了——<code>/stats heatmap</code> 看每日 token 用量、<code>theme.json</code> 自定义主题、可以用 <code>model.requestTimeoutMs</code> 覆盖 60 秒请求头超时。修的东西更实在：网络失败导致静默卡死数分钟、resume 时 JSONL 冻结、多小时配额重试、macOS 上的 PTY 文件描述符泄漏。</p>
+
+  <p><b>Codex：</b>0.170.0 加了 TUI 内的 WebRTC 实时语音、OpenTelemetry 认证头自动刷新、跨环境同名 MCP server 的实验支持。修 MCP OAuth 在取消 / 登录 / 登出时的凭据竞争、Windows 原子写、子线程丢失既有沙箱限制。qwen-code 最新是 <code>v0.28.1-preview.0</code> 与 11 月 18 日的 nightly。</p>
+
+  <div class="why"><b>所以呢：</b>auto 默认化等于默认放权。升级前检查两件事：项目级 deny 规则有没有覆盖 <code>cp</code> / <code>mv</code> 和出网命令；CI 里的非交互会话会不会被自动放开写权限。</div>
+
+  <div class="src">来源：<a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.328">Claude Code v2.1.328</a> · <a href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0">Gemini CLI v0.69.0</a> · <a href="https://github.com/openai/codex/releases/tag/rust-v0.170.0">Codex 0.170.0</a>（均为官方仓库）</div>
+</section>
+
+<section class="card">
+  <div class="no">04 · 资本市场</div>
+  <div class="tags"><span class="tag">Anthropic</span><span class="tag warn">今日挂牌</span></div>
+  <h3>Anthropic 上市：83 美元定价，1.52 万亿估值，背后是 8,954 亿算力承诺</h3>
+
+  <div class="summary"><b>一句话：</b>发行价定在区间上限之上，认购需求据称达到发行量的 6 倍。从今天起，Claude 的定价、限流和企业条款会被季度财报约束，API 价格只会更不稳。</div>
+
+  <div class="facts">
+    <div><span class="v">$83</span><span class="k">每股发行价（区间 70–78）</span></div>
+    <div><span class="v">1.52 万亿</span><span class="k">完全稀释估值（美元）</span></div>
+    <div><span class="v">~813 亿</span><span class="k">发行规模（美元）</span></div>
+    <div><span class="v">8,954 亿</span><span class="k">算力承诺，最远到 2045 年</span></div>
+  </div>
+
+  <p><b>交易结构：</b>发行 9.8 亿股 A 类普通股，其中公司卖 956,351,354 股，老股东卖 23,648,646 股，公司不从老股部分拿钱。按 83 美元算是约 813 亿美元，加 260 亿美元同步私募，总筹资超过 1,000 亿。今天在纳斯达克全球精选市场挂牌，代码 <b>ANT</b>。</p>
+
+  <p><b>为什么这事和写代码的人有关：</b>这是第一家由纯前沿模型开发商完成的大型 IPO。上市之后，补贴换增长的空间被财报压缩，模型定价、限流阈值、企业合同都会被公开市场盯着。一个侧面证据是，Claude Code 最近几版一直在收紧权限与用量核算，今天甚至专门修了“额度耗尽却提示成限流”的错误文案。</p>
+
+  <p><b>口径提醒：</b>1.52 万亿是完全稀释口径，813 亿只是发行规模，两个数不能混。“6 倍超额认购”来自 The Information 的单一信源，不是承销商公告。</p>
+
+  <div class="src">来源：<a href="https://www.nfnews.com/content/n614vLOW3P.html">界面新闻（定价与股数）</a> · 招股书披露（算力承诺）· The Information（认购倍数，未具名信源）</div>
+</section>
+
+<section class="card">
+  <div class="no">05 · 免费额度</div>
+  <div class="tags"><span class="tag">OpenCode Zen</span><span class="tag warn">匿名模型</span></div>
+  <h3>免费池今天只多了一个模型，而且它不肯说自己是谁</h3>
+
+  <div class="summary"><b>一句话：</b>OpenCode Zen 上了一个叫 Tidepool Alpha 的匿名推理模型，1M 上下文、限时免费。没有厂商、没有许可证、没有数据政策——别把私有仓库喂进去。</div>
+
+  <div class="facts">
+    <div><span class="v">13</span><span class="k">Zen 免费区模型数（原 12）</span></div>
+    <div><span class="v">480 / 17</span><span class="k">OpenRouter 模型 / 零价</span></div>
+    <div><span class="v">228</span><span class="k">llmperks 免费模型（7 天 +17）</span></div>
+    <div><span class="v">5 天</span><span class="k">freellm 已停更</span></div>
+  </div>
+
+  <p><b>新增的是什么：</b><code>tidepool-alpha-free</code>，官方 API 元数据写 11 月 18 日上架、1,048,576 上下文、131,072 输出，描述只有一句“Stealth reasoning model, free for a limited time”。厂商字段为空、不开源、没有数据政策声明。同时 <code>hy4-flash-free</code> 还在，<code>GLM-5.3-Flash Free</code> 已按 11 月 18 日的弃用日下架。</p>
+
+  <p><b>其余三处口径都没有增量：</b>OpenRouter 官方 API 直查 <b>480 个模型 / 17 个零价</b>，比昨天多 2 个模型，零价数量没变，最近一次零价上架仍是 11 月 13 日的 Ling 3.2 Flash。llmperks 是 <b>228 模型 / 317 端点 / 16 家全在线 / 7 天新增 17</b>。freellm 首页还停在 <b>11 月 14 日</b>，连续 5 天没刷新，它的“每日更新”实际上已经停摆。</p>
+
+  <p><b>一个容易误读的上榜：</b>llmperks 把 Kimi K3.1 Pro 标成 New，提供方写 NVIDIA Build 和 UnoRouter。但 NVIDIA 那边是“Free Endpoint 却没有任何 API key 能授权”，只能 playground 手点；UnoRouter 本来就在黑名单。<b>出现在免费目录，不等于你能拿到 key 调。</b></p>
+
+  <p><b>Google 这一侧没变：</b>Neon 明确不进免费层，免费档还是 Hydrogen、3.8 Flash、Gemma 4 这一档。别把 Gemini App 订阅可用当成 API 免费。</p>
+
+  <div class="why"><b>所以呢：</b>匿名模型只适合跑公开代码、格式转换、样板生成。到期节点压过来了——Ling 3.2 限免明天（11/20）结束，IteraCompute 11/24，七牛云 11/30。</div>
+
+  <div class="src">来源：<a href="https://opencode.ai/zen/v1/models">OpenCode Zen 模型 API 直查</a> · <a href="https://openrouter.ai/api/v1/models">OpenRouter 模型 API 直查</a> · <a href="https://llmperks.com/">llmperks</a> · <a href="https://freellm.net/">freellm</a></div>
+</section>
+
+<h2>免费额度对照（免卡、免充值）</h2>
+<div class="scroll"><table><thead><tr><th>提供方</th><th>免费额度与限流</th><th>今日变化</th></tr></thead><tbody>
+<tr><td><b>OpenCode Zen</b></td><td>免费区 13 个模型，全部限时；仅 OpenCode 客户端可用；LongCat 2.5 为 100 请求/天</td><td>新增 tidepool-alpha-free（1M，匿名）；GLM-5.3-Flash Free 已下架</td></tr>
+<tr><td><b>OpenRouter</b></td><td>未充值 20 RPM / 50 RPD；480 模型 / 17 零价</td><td>零价无新增，最近仍是 11/13 的 Ling 3.2</td></tr>
+<tr><td><b>Google AI Studio</b></td><td>Hydrogen 免费层按账号动态限流；付费 $1.5 / $7.5</td><td>Neon 不进免费层，仅付费与 Pro/Ultra 订阅</td></tr>
+<tr><td><b>Groq</b></td><td>gpt-oss-120b、qwen3.8-27b 各 30 RPM / 1,000 RPD / 8,000 TPM</td><td>无变化</td></tr>
+<tr><td><b>NVIDIA NIM</b></td><td>40 RPM，无日上限；GLM-5.3-Flash、DeepSeek V4.1 Flash</td><td>Kimi K3.1 Pro 仍只能 playground，无 key</td></tr>
+<tr><td><b>IteraCompute</b></td><td>3,000 万 token/月，1 并发，128K</td><td>免充值档 11/24 截止</td></tr>
+<tr><td><b>蚂蚁百灵</b></td><td>Ling-3.2-flash 前两周限免</td><td>明天（11/20）到期</td></tr>
+<tr><td><b>七牛云</b></td><td>实名后每日 1 亿 token，用尽即停</td><td>11/30 活动结束</td></tr>
+<tr><td><b>FreeTheAI</b></td><td>11/10 起对多数账号关闭免费层</td><td>继续排除，签到不救新账号</td></tr>
+</tbody></table></div>
+<p class="src">完整 41 条在册记录与坑位说明见 <code>免费API速查表.md</code>，已同步更新至 2026-11-19。</p>
+
+<h2>其他值得知道的</h2>
+<div class="briefs">
+  <div class="brief"><h4>微软把办公 Agent 算给你看</h4><p>Ignite 上 Copilot Home、Office in Copilot 正式可用，Autopilot 向 Frontier 客户推送。官方举例：雪佛龙做一份事故趋势报告花 11 美元，同样分析请咨询团队要一个月、约 20 万美元。Copilot 同时从席位订阅扩到按量计费。</p></div>
+  <div class="brief"><h4>GPT-6.2 上了 Amazon Bedrock</h4><p>Astra 与 Sol 多了一条分发通道，对已押 Bedrock 的团队是当天就能迁移的理由。单一来源，未见 AWS 页面确认。</p></div>
+  <div class="brief"><h4>英伟达 Q3 营收 1,158 亿美元</h4><p>数据中心业务同比翻倍。同期报道称停止在华销售 H200。两个数字均为单一来源，未与财报电话会逐字核对。</p></div>
+  <div class="brief"><h4>OVHcloud 今天正式发布 Olala mini</h4><p>7B 总参 / 1B 激活、Apache 2.0、8GB 显存可跑、GPU 160 tok/s。11/17 官宣，今天 AI Summit 正式亮相，本期不重复评测。</p></div>
+  <div class="brief"><h4>腾讯云 Q3 收入同比 +35%</h4><p>和 Hy4 flash 首日冲量放在一起看，更能解释腾讯为什么愿意把权重放开。单一来源。</p></div>
+  <div class="brief"><h4>中国电信招标智算超节点</h4><p>最高投标限价 257.9 亿元。运营商侧的超节点采购从试点转集采，国产算力订单开始上量。单一来源。</p></div>
+  <div class="brief"><h4>Replit 桌面版开放本地文件</h4><p>浏览器 IDE 的 Agent 终于能碰本地目录，和 Cursor、Claude Code 的边界进一步重叠。单一来源。</p></div>
+  <div class="brief"><h4>qwen-code 更新到 0.28 线</h4><p><code>v0.28.1-preview.0</code> 与 11/18 nightly。0.28 把 headless、Ink TUI 与 subagent 统一到共享 agent loop，并加了钉钉、GitHub 两个 managed channel。</p></div>
+  <div class="brief single"><h4>榜单污染还在继续</h4><p>llmperks 本周三个 New 里，Kimi K3.1 Pro 的 UnoRouter 来源、Qwen 3.5 Plus 的单源供给都不可信。今天能程序化调用的官方免费端点，仍然只有 Gemini 3.8 Flash 与 Hydrogen 这一侧。</p></div>
+</div>
+
+<h2>速查表改了什么</h2>
+<div class="note"><ul>
+  <li><b>OpenCode Zen 行重写：</b>免费区由 12 个回到 13 个，新增 <code>tidepool-alpha-free</code>，标注 GLM-5.3-Flash Free 已于 11/18 下架，并把“三缺、禁止投私有代码”写进门槛列。</li>
+  <li><b>Google AI Studio 行补明：</b>Gemini 4 Neon 不在免费层，只有付费层与 Pro/Ultra 订阅可用，免费档仍是 Hydrogen。</li>
+  <li><b>快照刷新：</b>OpenRouter 480 模型 / 17 零价；llmperks 228 / 317 / 16 全在线 / 7 天 +17；freellm 停在 11/14，连续 5 天未刷新，改标“停更”。</li>
+  <li><b>新增 3 条坑：</b>匿名 stealth 模型三缺；免费目录 ≠ 可调用（NVIDIA 的 Kimi K3.1 Pro 没有 key 授权）；freellm 日更停摆，引用前先看 checked 日期。</li>
+  <li><b>没有新增提供方：</b>主表仍 41 条。黑名单维持 LLM7.io、AgentRouter、Zylo AI、UnoRouter、TokenAPI。</li>
+</ul></div>
+
+<h2>核验与去重</h2>
+<div class="alert">
+<p><b>一手核验过：</b>Neon 的 1M 上下文、$3 / $0.15 / $15、Batch 五折、四档思考、渠道与“无免费层”（Google 官方 + API 文档）；缓存与 batch 价格（OpenRouter API 直查）；Hy4 flash 的三个版本、Tencent Hy License、220B / 12B、1M、42 层 / 512 专家、KV cache 1/6、8 卡部署、WorkIndex 42.1 / 2.79 分 / 0.26 元（Hugging Face 模型卡）；三个 CLI 的全部条目（官方仓库发行说明）；Zen 13 个免费模型与 Tidepool 元数据、OpenRouter 480 / 17、llmperks 228 / 317 / +17（各自 API 或站内实时数字）；Anthropic 83 美元、9.8 亿股、股数结构（公司公告）。</p>
+<p><b>第三方口径：</b>Neon 的 AA 智能 61、单题 $6.44 / $3.74 对 $10.04、编码代理 58.6 / 59 第一、不幻觉 86% 对 50%（Artificial Analysis，非 Google 自测）；“快 3 倍”是客户 Glean 的证言；Hy4 flash “50 万亿 token”为厂商披露、虎嗅存疑；Anthropic “6 倍认购”来自单一信源；Bedrock、英伟达、腾讯云、中国电信、Replit 均为单一来源速览，未做二次核验。</p>
+<p><b>和前几天不重复：</b>GPT-6.2 首发与 MAI Code 2 见 11/18 第 66 期，本期只写 Bedrock 分发；Loop-9B、哈佛论文、Zen 两笔下架也已在 66 期；Hy4 flash 本体发布见 11/16 第 64 期，本期写的是 11/18 权重开放与许可证；Carbon、Hydrogen、Argon 分别在前几期覆盖，本期只写 Neon；Olala mini 官宣见 11/17 第 65 期，本期只记“今日正式发布”。</p>
+</div>
+
+<p class="foot">本期 5 条主讯息、9 条速览、9 行免费额度对照。模型性能与成本数字除注明外均为厂商自报，未经独立复现；AA 数据为第三方口径；免费额度以提供方控制台与官方文档为准，活动条款可能随时调整。</p>
+
+</main></body></html>

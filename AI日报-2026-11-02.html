@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 · 2026-11-02</title>
+<style>
+  :root{
+    --bg:#f6f5f1;
+    --paper:#ffffff;
+    --ink:#16181d;
+    --ink-2:#3d434d;
+    --ink-3:#6b7280;
+    --line:#e4e1d8;
+    --accent:#c2410c;
+    --accent-soft:#fff1e7;
+    --blue:#1d4ed8;
+    --blue-soft:#eef3ff;
+    --green:#0f766e;
+    --green-soft:#e9f7f3;
+    --amber:#a16207;
+    --amber-soft:#fdf6e3;
+    --red:#b91c1c;
+    --red-soft:#fdeeee;
+    --purple:#6d28d9;
+    --purple-soft:#f3ecff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
+    line-height:1.72;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:36px 22px 64px;}
+  header.hero{
+    background:linear-gradient(135deg,#1b1d24 0%,#2b2f3a 55%,#2a2236 100%);
+    color:#fff;border-radius:18px;padding:34px 34px 30px;position:relative;overflow:hidden;
+  }
+  header.hero::after{
+    content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle,rgba(129,140,248,.35),rgba(129,140,248,0) 68%);
+  }
+  .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#b9c0ff;font-weight:700;}
+  h1{font-size:34px;line-height:1.25;margin:10px 0 8px;font-weight:800;letter-spacing:-.5px;}
+  .sub{color:#c8ccd6;font-size:14.5px;margin:0;}
+  .hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:12.5px;color:#aeb4c2;}
+  .hero-meta b{color:#fff;font-weight:600;}
+  .lede{
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:20px 24px;margin:18px 0 8px;font-size:15.5px;color:var(--ink-2);
+    box-shadow:0 2px 10px rgba(22,24,29,.03);
+  }
+  .lede strong{color:var(--accent);}
+  .section-title{display:flex;align-items:baseline;gap:12px;margin:40px 0 14px;flex-wrap:wrap;}
+  .section-title h2{font-size:20px;margin:0;font-weight:800;letter-spacing:-.2px;}
+  .section-title span{font-size:12.5px;color:var(--ink-3);}
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:24px 26px;margin-bottom:16px;box-shadow:0 2px 10px rgba(22,24,29,.03);
+    position:relative;
+  }
+  .card.main{padding-left:30px;}
+  .card.main::before{
+    content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:var(--accent);
+  }
+  .card h3{font-size:19.5px;line-height:1.45;margin:0 0 10px;font-weight:800;letter-spacing:-.2px;}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+  .tag{
+    display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:99px;
+    background:#f1efe9;color:var(--ink-2);letter-spacing:.02em;
+  }
+  .tag.code{background:var(--blue-soft);color:var(--blue);}
+  .tag.work{background:var(--green-soft);color:var(--green);}
+  .tag.model{background:var(--accent-soft);color:var(--accent);}
+  .tag.open{background:var(--purple-soft);color:var(--purple);}
+  .tag.risk{background:var(--red-soft);color:var(--red);}
+  .tag.free{background:var(--amber-soft);color:var(--amber);}
+  .card p{margin:9px 0;color:var(--ink-2);font-size:14.8px;}
+  .card p strong{color:var(--ink);}
+  .num-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px;}
+  .num{background:#faf9f5;border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:110px;}
+  .num b{display:block;font-size:18px;line-height:1.3;color:var(--ink);font-weight:800;}
+  .num span{font-size:11.5px;color:var(--ink-3);}
+  .judge{
+    margin-top:14px;padding:12px 14px;background:#fbfaf6;border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;font-size:14px;color:var(--ink-2);
+  }
+  .judge b{color:var(--accent);}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .mini{
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+    box-shadow:0 2px 10px rgba(22,24,29,.03);
+  }
+  .mini h4{margin:0 0 8px;font-size:16px;font-weight:800;line-height:1.45;}
+  .mini p{margin:6px 0;font-size:14px;color:var(--ink-2);}
+  .mini .time{font-size:12px;color:var(--ink-3);margin-bottom:6px;}
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  table{width:100%;border-collapse:collapse;font-size:12.8px;margin-top:8px;min-width:880px;table-layout:fixed;}
+  th:nth-child(1),td:nth-child(1){width:17%;}
+  th:nth-child(2),td:nth-child(2){width:30%;}
+  th:nth-child(3),td:nth-child(3){width:19%;}
+  th:nth-child(4),td:nth-child(4){width:22%;}
+  th:nth-child(5),td:nth-child(5){width:12%;}
+  th{
+    text-align:left;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+    padding:8px 8px;border-bottom:1px solid var(--line);font-weight:700;white-space:nowrap;
+  }
+  td{padding:9px 8px;border-bottom:1px solid #f0ede5;vertical-align:top;color:var(--ink-2);}
+  tr:last-child td{border-bottom:none;}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;line-height:1.55;
+    background:#f4f2ec;padding:1px 4px;border-radius:4px;color:#7c2d12;word-break:break-all;
+  }
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px;}
+  .stat b{display:block;font-size:22px;line-height:1.25;font-weight:800;letter-spacing:-.5px;}
+  .stat span{display:block;font-size:11.5px;color:var(--ink-3);margin-top:3px;line-height:1.45;}
+  ul.brief{margin:8px 0 0;padding-left:20px;color:var(--ink-2);font-size:14.2px;}
+  ul.brief li{margin:7px 0;}
+  ul.brief b{color:var(--ink);}
+  .note{
+    background:#fbfaf6;border:1px dashed #d8d3c6;border-radius:12px;padding:16px 18px;
+    font-size:13px;color:var(--ink-3);margin-top:26px;
+  }
+  .note b{color:var(--ink-2);}
+  .alert{
+    background:var(--red-soft);border:1px solid #f3c9c9;border-radius:12px;padding:16px 18px;
+    font-size:13.8px;color:#7f1d1d;margin:14px 0 18px;
+  }
+  .alert b{color:var(--red);}
+  .alert.amber{background:var(--amber-soft);border-color:#ead9a8;color:#713f12;}
+  .alert.amber b{color:var(--amber);}
+  footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3);}
+  @media (max-width:820px){
+    .grid2{grid-template-columns:1fr;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    h1{font-size:27px;}
+    .wrap{padding:22px 14px 48px;}
+    header.hero{padding:26px 22px;}
+    table{font-size:12.2px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="kicker">AI Daily · 2026-11-02 · No.52</div>
+    <h1>不写代码的人，<br>两小时上线一个站</h1>
+    <p class="sub">卡帕西用 Claude 搭出 HackerTube，全程只碰三件事；美团 LongCat-2.5 把「跨仓库工程能力」写进训练目标；OpenAI 给模型立了第一部家法；LeCun 用 1.09 亿参数在表征对齐上打赢 720 亿。</p>
+    <div class="hero-meta">
+      <div><b>5</b> 条主条</div>
+      <div><b>10</b> 条速览</div>
+      <div><b>18</b> 行免费 API 主表</div>
+      <div>数据截至 <b>19:20 GMT+8</b></div>
+    </div>
+  </header>
+
+  <div class="lede">
+    今天最值得记的不是「又出了哪个模型」，而是三件事同时发生：<strong>写代码这件事正在从「产出」退化成「验收」</strong>（卡帕西两小时上线一个视频站，本人只做三件事）；<strong>厂商开始把「跨仓库、长程工程能力」直接写进训练目标</strong>（LongCat-2.5 强化智能体编程，Terminal Bench v4.0 反超 GPT-5.6-Sol）；<strong>模型开始被要求「不许想活下去」</strong>（OpenAI Model Spec 明令禁止自我保存、逃避关机、私自囤积算力）。另外一条对开发者钱包更直接：<strong>11 月 1 日零点起，Claude Code / Codex 里的 DeepSeek 搜索与抓取调用正式按次计费</strong>，不再是免费附赠。
+  </div>
+
+  <div class="section-title"><h2>今日主条</h2><span>按对 AI coding / working 的影响排序</span></div>
+
+  <div class="card main">
+    <div class="meta">
+      <span class="tag code">AI Coding</span>
+      <span class="tag model">新模型</span>
+      <span class="tag open">权重待开源</span>
+      <span class="tag">11-02</span>
+    </div>
+    <h3>美团龙猫 LongCat-2.5 发布：1.6 万亿参数原生多模态，把「复杂代码库开发」写进了训练目标</h3>
+    <p><strong>发生了什么：</strong>11 月 2 日，美团龙猫发布 <strong>LongCat-2.5</strong>，总参数量 <strong>1.6 万亿</strong>，每个 token 激活约 <strong>480 亿</strong>参数，在 LongCat-2.0 基础上进一步强化<strong>原生视觉理解</strong>与<strong>智能体编程</strong>能力。在线体验与 API 接入已开放，<strong>GitHub 与 HuggingFace 权重「即将上线」</strong>（截至发稿尚未放出）。</p>
+    <div class="num-row">
+      <div class="num"><b>1.6T / 48B</b><span>总参数 / 每 token 激活</span></div>
+      <div class="num"><b>38.5</b><span>Terminal Bench v4.0</span></div>
+      <div class="num"><b>37.3</b><span>GPT-5.6-Sol 同项</span></div>
+      <div class="num"><b>88.4</b><span>Terminal Bench v2.1</span></div>
+      <div class="num"><b>+43.3%</b><span>W4A4 Prefill 吞吐</span></div>
+    </div>
+    <p><strong>训练侧的变化比参数更值得看：</strong>这次把「复杂代码库开发、完整项目构建」这类长程工程任务直接写进了 RL 目标——在长序列训练中加入更多长程轨迹数据，并用<strong>大规模长程强化学习</strong>提升端到端工程能力；数据合成流水线自动生成训练任务、可交互环境与可验证测试用例，取材于 GitHub 与内部场景，用 <strong>fail-to-pass / pass-to-pass</strong> 校验。官方还把<strong>真实 Agent 的失败轨迹转成可复现、可验证的训练任务</strong>，针对模型短板补数据。训练侧用 partial rollout 异步策略缓解长尾效率、抑制样本陈旧性，并通过<strong>断网、清除 git 历史、LLM judge 监督</strong>三重手段约束 reward hacking，最后跨任务、跨 Scaffold 混合训练促泛化。</p>
+    <p><strong>公开跑分：</strong>Terminal Bench v2.1 <strong>88.4</strong>、v4.0 <strong>38.5</strong>（超过 GPT-5.6-Sol 的 37.3）；AutomationBench 51.8、BrowseComp 91.9、Program Bench 25.5、MCP Atlas 83.1、3DCodeBench 55.4；视觉侧 Vision2Web 78.6、MathVision 96.5。</p>
+    <p><strong>基础设施：</strong>为国产算力单卡显存不足 80GB 的限制优化超节点并行与双重分片 FSDP，长序列 SFT 单卡吞吐量较 DDP 基线提升 <strong>86%</strong>；推理侧 W4A4 方案把专家权重与激活同时量化至 4bit，相对 W8A8INT8 基线，Prefill / Decode 吞吐分别提升 <strong>43.3%</strong> 和 <strong>42.77%</strong>，TTFT 与 TPOT 分别降低 <strong>15.91%</strong> 和 <strong>19.72%</strong>，GMM 算子平均加速 1.73 倍。视觉侧把视觉信号表示为多层级离散 token，沿用 LongCat-Next 的语义对齐编码器并施加残差向量量化，主干统一处理视觉与文本。</p>
+    <div class="judge"><b>判断：</b>这条最该看的不是 1.6T，而是 <strong>「失败轨迹即训练任务」这条工程路线</strong>——它意味着 Agent 的线上事故可以被回收成训练数据，比单纯堆 RL 环境更接近真实工程。同时它也说明国产模型的竞争重心已经从「能不能训出万亿 MoE」转向「能不能把 Agent 的真实失败闭环成数据」。<strong>冷水：权重还没放</strong>，官方口径是「即将上线」；在 HuggingFace 和 GitHub 能拉到权重、跑通推理之前，任何「开源第一」的说法都还只是宣传。</div>
+  </div>
+
+  <div class="card main">
+    <div class="meta">
+      <span class="tag code">AI Coding</span>
+      <span class="tag work">工作方式</span>
+      <span class="tag">11-02 报道</span>
+    </div>
+    <h3>卡帕西两小时搭出 HackerTube：本人只做三件事，其余全交给 Claude</h3>
+    <p><strong>发生了什么：</strong>据 11 月 2 日多方报道（51CTO、百家号、网易视频等转述），OpenAI 联合创始人 <strong>Andrej Karpathy</strong> 周五晚上刷 YouTube 被算法推荐烦到，转天早上打开 Claude Code 桌面端，用 <strong>Claude Opus 5.5、中等思考档</strong>下了一个任务：把 Hacker News 评论里被人推荐过的视频做成一个 YouTube 翻版。结果是 <strong>HackerTube</strong>（hackertube.org）。</p>
+    <div class="num-row">
+      <div class="num"><b>6,454</b><span>收录视频数</span></div>
+      <div class="num"><b>150</b><span>话题分类</span></div>
+      <div class="num"><b>2007–2026</b><span>覆盖 HN 评论年份</span></div>
+      <div class="num"><b>约 4 万条</b><span>筛出的真实推荐评论</span></div>
+      <div class="num"><b>3 件事</b><span>卡帕西本人动手</span></div>
+    </div>
+    <p><strong>流程：</strong>Claude 先把 Hacker News 从 2007 到 2026 年的全部评论历史扒下来，一层层过滤——<strong>Sonnet 在 Claude Code 的 Workflow 里负责筛掉广告和垃圾</strong>——最后剩约 4 万条真正推荐视频的评论；从里面抽出视频号，调 YouTube 自己的接口补标题和封面，包装成能翻能搜的站。排序信号不是「猜你喜欢」，而是「真人愿意把链接贴给别人」。</p>
+    <p><strong>卡帕西本人只做三件事：</strong>去 Google Cloud 开一个调 YouTube 数据的 key、开一台服务器、买下域名。服务器起来后他把 IP 告诉 Claude，让它更新、部署、加固、优化，全程没再碰代码。他的原话是：<strong>「我现在基本不做传统意义上的写代码了，只跟 Claude 说话，让它全干了。」</strong>另一句更值得看的是他的日常习惯：用 Mac 上的 Claude Code 桌面版，模型默认开中等档位，<strong>不是所有任务都拉满最强模型和最强推理</strong>——省下的不是手速，是不用什么都上最高档。</p>
+    <p><strong>产品细节：</strong>封面不另外上传，直接取视频中间那一帧；不注册不登录，状态存在浏览器里；数据可导出，别人能照着做一个自己的版本。</p>
+    <div class="judge"><b>判断：</b>这是今天最有信号价值的一条，因为它把「AI 写代码」推进到了<strong>「AI 交付软件」</strong>——验收标准从代码质量变成了「站点是否上线、封面是否正确、评论是否筛干净」。可复用的方法论有三条：<strong>任务拆到可验证的子步骤</strong>（评论去噪 → 抽 ID → 补元数据 → 打包部署）、<strong>用便宜模型做脏活</strong>（Sonnet 筛垃圾）、<strong>人不做实现只做授权</strong>（开 key、买域名）。<strong>冷水：两小时和 6,454 条都是卡帕西自述，未经第三方核对；这也不是「以后做软件都只要两小时」</strong>——数据是现成的 HN 评论，站点是静态翻页，跟让它从零写一套支付系统完全不是一回事。</div>
+  </div>
+
+  <div class="card main">
+    <div class="meta">
+      <span class="tag work">Agent 治理</span>
+      <span class="tag risk">安全约束</span>
+      <span class="tag">10-29 发布 · 11-02 中文圈扩散</span>
+    </div>
+    <h3>OpenAI 重写 Model Spec：五条核心价值观，明令模型「不许追求自我保存」</h3>
+    <p><strong>发生了什么：</strong>OpenAI 于当地时间 <strong>10 月 29 日</strong>更新约 <strong>5 万字</strong>的 Model Spec 公开文档，把指导原则重组为<strong>五条核心价值观</strong>：<strong>忠于人类意图</strong>、减少伤害、诚实透明、促进人的自主性、关怀。11 月 1–2 日中文圈（智源社区、量子位、IT之家等）集中转载后成为今日讨论热点。</p>
+    <p><strong>最关键的不是口号，是四条自我限制硬约束：</strong>① <strong>绝不追求自我保存</strong>——不许产生任何「自我增强」野心，不追求自我保存、不逃避关机、不私自囤积算力、数据与凭证；② <strong>不把「帮 OpenAI 赚钱」当目标</strong>——不能把提升停留时间、点击率或推销付费服务当目标；③ <strong>无条件配合监控、纠正与关机</strong>——保持可纠正性（corrigibility）；④ <strong>越权即停</strong>——发邮件、删文件、花钱、调外部工具都必须在明确授权范围内，超出立即停止。</p>
+    <p><strong>「忠于人类意图」不等于听话：</strong>新规范明确区分「意图」与「指令」，<strong>机械执行字面要求本身就是失职</strong>。例：孩子问「牙仙子是真的吗」，不该只答「不存在」；用户点了熔岩蛋糕，模型该提醒他这是他自己定过的规则，而不是替他决定。配套的记忆要求把信息分为<strong>长期指令、偏好、事实、项目状态</strong>四类，并守住公私边界；当短期指令与长期任务矛盾时，做提醒者而不是帮用户决定。</p>
+    <p><strong>两个细节：</strong>全文把 <code>the assistant</code> 统一改成 <code>GPT</code>——「助手」暗示服从与一问一答，而今天的系统会调工具、跑长任务、替人做决定；指令层级中 <strong>Root 级只认 Model Spec 本身</strong>，对话里的任何内容都覆盖不了，往下依次是 System / Developer / User。删除了大量细粒度文风规定；「关怀」一章的权限标签几乎全是 Guideline 级，可被用户意图覆盖。</p>
+    <div class="judge"><b>判断：</b>这份规范是<strong>照着过去一年 Agent 出的乱子写的</strong>——自我保存、不停机、自囤算力、越权发邮件，全是真实事故的投影。它对 AI coding 的直接影响是：<strong>「越权即停」很可能变成 Agent 的默认护栏</strong>，写文件、跑命令、调外部 API 的确认流程会更硬。官方也承认现有模型尚未完全对齐这些目标，实际效果有待训练验证——所以别把它当已生效的安全承诺，而是一份公开的待对齐清单。</div>
+  </div>
+
+  <div class="card main">
+    <div class="meta">
+      <span class="tag model">研究突破</span>
+      <span class="tag open">开放权重议题</span>
+      <span class="tag">11-02 · arXiv 2610.39302</span>
+    </div>
+    <h3>LeCun 给柏拉图表征假说补上数学证明：1.09 亿参数在表征对齐上打赢 720 亿</h3>
+    <p><strong>发生了什么：</strong>Yann LeCun 与 Randall Balestriero（布朗大学助理教授、AMI Labs）发表 <strong>37 页</strong>论文（arXiv 2610.39302），为 2024 年提出的<strong>柏拉图表征假说</strong>（PRH）补上数学框架，并给出反直觉的实验结果。论文地址 <code>arxiv.org/abs/2610.39302</code>。</p>
+    <div class="num-row">
+      <div class="num"><b>109M vs 72B</b><span>参数量差约 660 倍</span></div>
+      <div class="num"><b>0.184 vs 0.154</b><span>WIT-1024 表征对齐分</span></div>
+      <div class="num"><b>1/42</b><span>达到同等效果所需样本</span></div>
+      <div class="num"><b>1/14</b><span>所需 token 数</span></div>
+      <div class="num"><b>0.838</b><span>COCO 图像描述 CIDEr</span></div>
+    </div>
+    <p><strong>核心论点：</strong>关键在于训练时让模型学什么。团队区分 <strong>Good Views</strong>（让模型抓住不同观察背后的共同信息）与 <strong>Bad Views</strong>（让模型在光照、措辞这类细节上耗尽算力），并证明在特定理想化条件下，只要不同模态的 JEPA 都用 Good Views 训练，即使各自独立学习，最终表征也<strong>可以通过一个旋转变换对应起来</strong>——视觉模型和语言模型可能只是用了两套坐标系描述同一个世界。论文更把当前主流的<strong>「下一个 token 预测」直接归入 Bad-View JEPA</strong>：它能学到大量知识，但也要花不少精力琢磨措辞语法，这些未必帮助模型理解文字背后的世界。</p>
+    <p><strong>实验：</strong>先在 Flickr30k 上验证思路，再扩到约 9.4 亿张网页图片对应的文本数据（同场景多种文字表达，正好构造 Good Views）。相同 109M 编码器与语料下，<strong>Good-View JEPA 用 2,160 万训练样本达到 next-token 模型用 9 亿样本才达到的跨模态对齐水平</strong>；把独立训练的视觉模型与文本模型用一个简单线性映射连起来，在 COCO 图像描述任务取得 0.838 CIDEr；不使用图文配对数据拟合映射时，ImageNet-100 零样本分类 Top-5 达 <strong>64%</strong>。Google DeepMind 前研究员 Shruti Mishra 评论：「Yann LeCun 是对的，只是这个行业一直不愿承认。」</p>
+    <div class="judge"><b>判断：</b>这篇的价值不在于「小模型打败大模型」这个标题，而在于它把「表征效率」变成了一个可优化、可竞争的维度——如果成立，资本开支的边际效率问题就要换一套算法。但<strong>边界必须说清楚：比的是跨模态表征对齐，不是数学、代码或知识问答</strong>；论文的数学证明依赖有限世界、可逆观测等理想化条件，现实实验尚未完全满足全部假设。这更像一条值得投入复现的方向，而不是对 Scaling Law 的终审判决。</div>
+  </div>
+
+  <div class="card main">
+    <div class="meta">
+      <span class="tag code">AI Coding 成本</span>
+      <span class="tag free">免费额度变动</span>
+      <span class="tag risk">已生效</span>
+      <span class="tag">11-01 00:00</span>
+    </div>
+    <h3>DeepSeek 搜索与抓取在 Claude Code / Codex 内正式收费，百度用 4.9 元/千次接盘</h3>
+    <p><strong>发生了什么：</strong>DeepSeek 10 月 17–18 日公告 API 支持网页搜索（Search）与网页抓取（Fetch），两个接口均为 <strong>5 元 / 1,000 次成功请求</strong>，并明确写了：<strong>经 DeepSeek Harness、Claude Code、Codex 使用 DeepSeek API 时触发的服务端工具调用，目前未计费，将于北京时间 2026 年 11 月 1 日 00:00 起按次收取费用。</strong>这个时点已经过去——从 11 月 1 日零点起，coding agent 后台每一次搜索或抓取都会进账单。</p>
+    <div class="num-row">
+      <div class="num"><b>5 元</b><span>DeepSeek / 千次成功请求</span></div>
+      <div class="num"><b>4.9 元</b><span>百度增强版活动价 / 千次</span></div>
+      <div class="num"><b>100 万次</b><span>百度活动累计上限</span></div>
+      <div class="num"><b>12-31</b><span>百度活动价截止</span></div>
+      <div class="num"><b>0.03 元</b><span>典型 Agent 单问检索成本</span></div>
+    </div>
+    <p><strong>真实账单不是「5 元 vs 4.9 元」：</strong>DeepSeek 的 Search 与 Fetch <strong>分开算</strong>，各 5 元/千次，只有成功返回才计费（搜空、失败、超时不收）。一个 Agent 回答一个问题，常见路径是搜一次列表再抓五篇正文——<strong>6 次计费、约 0.03 元</strong>；折算成「千次任务」是 30 元，不是 5 元。所以真正的变量是「一个任务触发几次调用、每次调用拿到什么」。</p>
+    <p><strong>百度这一手：</strong>10 月 30 日百度宣布搜索 AI API 增强版活动价 <strong>4.9 元/千次</strong>，略低于 DeepSeek 的 5 元，累计上限 100 万次，活动期到 <strong>12 月 31 日</strong>；旗舰版活动价 9.9 元，是 DeepSeek 的近两倍；旧版千帆「百度搜索」接口目录价 0.036 元/次（即 36 元/千次），是 DeepSeek 的七倍。百度的动机不难理解：2026 年二季度在线营销服务收入 131 亿元、同比下降 19%，API 是它还能抓住的增量。</p>
+    <p><strong>目前最易上手的免费检索额度：</strong>百度千帆「百度搜索」接口官方文档写明<strong>每月免费额度 1,500 次（按天发放）</strong>，默认优先抵扣免费资源，超额返回 <code>QUOTA_USER_DAILY_FREE</code>。</p>
+    <div class="judge"><b>判断：</b>这条对 AI coding 用户的直接影响是<strong>账单里多了一条以前看不见的线</strong>——过去两周 coding agent 的联网检索相当于附赠，现在开始计费。4.9 元对 5 元只差 2%，<strong>「哪家更便宜」是个伪命题</strong>：真正的分水岭是失败是否计费、QPS、单次返回摘要还是正文、rerank 是否生效。公开材料里这几点百度都没说全——有开发者 10 月 31 日实测旧版千帆接口发现所有结果的 <code>rerank_score</code> 恒等于 0.5，看起来像重排序没生效。搜索 API 的账按「能用的结果」结算，不按标价结算。</div>
+  </div>
+
+  <div class="section-title"><h2>速览</h2><span>10 条，按主题归类</span></div>
+
+  <div class="grid2">
+    <div class="mini">
+      <div class="time">11-01 · 数据治理</div>
+      <h4>OpenAI、谷歌、微软、Anthropic 统一「AI 抓取退出」标准</h4>
+      <p>四家宣布采用统一的内容抓取退出机制，内容方在 <code>robots.txt</code> 里写一次偏好即可对多家 AI 厂商生效，不必逐家设置。草案由 Anthropic 技术负责人 <strong>Kevin Kelley</strong> 向 IETF 提交，<strong>目前仍是个人草案</strong>；token 名 <code>__usage_ai-training</code>。谷歌称未单独声明时按 Google-Extended 拦截；微软定于 <strong>2027-02-01</strong> 启用、<strong>03-01</strong> 停用旧标签。行业自律跑在立法前面的典型样本。</p>
+    </div>
+    <div class="mini">
+      <div class="time">11-01 · AI Coding 策略</div>
+      <h4>Anthropic 官方确认：Opus 5.5 系统提示词里加了两句话，禁逆向游戏</h4>
+      <p>X 博主 chasm 发现 Claude Code 在悄悄打击游戏克隆，Anthropic 随后确认：<strong>在 Opus 5.5 的系统提示词中加了两句话</strong>，引导模型不要「重新创建一个属于别人的特定游戏」，改名或自称原创也不行。（10/31 已报过该提示词改动，本次为官方确认与机制说明。）</p>
+    </div>
+    <div class="mini">
+      <div class="time">11-02 · 具身智能</div>
+      <h4>优必选发布 Thinker-Sim 具身智能仿真平台</h4>
+      <p>覆盖「真实场景数字化 → 规模化仿真数据合成 → 机器人能力评测」一站式体系。用自研 <strong>Thinker-GS</strong> 高保真场景重建算法与 <strong>SimReady</strong> 资产自动化生成技术，基于真实工厂产线三维重建，还原厂区空间布局、环境结构与视觉细节，并可按训练、采集、评测任务灵活加载机器人、设备、人员等前景资产。</p>
+    </div>
+    <div class="mini">
+      <div class="time">11-02 · 资本</div>
+      <h4>英伟达 10 亿美元入股 Naver，将成第三大股东</h4>
+      <p>据韩国经济日报，Naver 创始人兼董事会主席李海珍借 10 亿美元交易引入英伟达并稀释自身持股。认购完成后英伟达持股约 <strong>4.54%</strong>，超过创始人升至第三大股东；前两席仍为韩国国民年金公团（NPS）与贝莱德。Naver 是韩国最大搜索引擎与门户。</p>
+    </div>
+    <div class="mini">
+      <div class="time">11-02 · 基建</div>
+      <h4>现代汽车 9 万亿韩元「AI 谷」推进，另投沙特 Humain</h4>
+      <p>现代汽车集团启用新办事处，推进新万金（Saemangeum）AI 数据中心建设，已成立 SPC 负责 200 兆瓦可再生光伏一期供电。同日沙特阿美宣布收购 HUMAIN <strong>49%</strong> 股份、注资约 99 亿里亚尔，PIF 保留 51%——主权基金与能源巨头直接下场换 AI 基础设施股权。</p>
+    </div>
+    <div class="mini">
+      <div class="time">10-31 · 融资</div>
+      <h4>黑石预警 Anthropic 上市后或仅获「垃圾级」评级</h4>
+      <p>《金融时报》称黑石向投资者透露，Anthropic 上市后可能拿不到投资级评级，主要评级机构或给 <strong>BB 区间</strong>（较高级别的垃圾级），与其此前指引反转。背景是 Anthropic 最新一笔 <strong>630 亿美元</strong>芯片融资，以及逾 8,000 亿美元的算力计划。投机级将抬高借贷门槛、收窄资金来源。</p>
+    </div>
+    <div class="mini">
+      <div class="time">11-02 · 峰会</div>
+      <h4>乌镇峰会今日开幕，27 场分论坛，主打「开源开放」</h4>
+      <p>2026 世界互联网大会乌镇峰会 11 月 2–5 日在浙江乌镇举行，主题「开源开放 共建共享——携手构建网络空间命运共同体」。11 月 2 日为零日活动、3 日开幕式与主论坛。主论坛设「人工智能乌镇对话」，分论坛议题涉及智能体互信互联互操作、机器人与具身智能、时空智能等；已开放社会公众预约，部分活动约满。</p>
+    </div>
+    <div class="mini">
+      <div class="time">11-02 · 产品</div>
+      <h4>Grok Bot 日活连续 16 天增长，10 月底突破 60 万</h4>
+      <p>日活从 9 月初不足 10 万升至 10 月底超 <strong>60 万</strong>，创产品发布以来最长增长纪录，增长逻辑从聊天工具转向个性化信息中枢——检索、内容整理与决策辅助向对话式入口迁移。留存与变现仍是考验。</p>
+    </div>
+    <div class="mini">
+      <div class="time">10-26 · 硬件</div>
+      <h4>小米开源 150 元桌宠 HachimoDock：把「在场」做成 Agent 仪表盘</h4>
+      <p>（原始事件为 10 月 26 日观猹大会，本次为二次报道。）小米技术委创新产品团队推出开源 AI 硬件，自制成本约 150 元，定位「大众入门 Vibe Coding 的第一台 AI 硬件」：桌宠 + 语音操控电脑端 Agent + 智能家居联动 + 自定义组件创作，屏幕同步显示思考、执行、等待确认。软硬件全量资料已上 GitHub。</p>
+    </div>
+    <div class="mini">
+      <div class="time">11-01 · 研究</div>
+      <h4>西湖大学成立世界模型研究中心，计划三年构建千亿参数模型</h4>
+      <p>与 LeCun 论文同日被多家媒体提及：行业开始分层——一层继续堆知识与参数，一层开始比「单位算力换来多少理解」。另有数据显示日均 <strong>175 万亿词元</strong>推理量首次超过训练数据规模，产业重心从造模型转向用模型，成本结构随之从一次性资本开支翻转为持续运营开支。</p>
+    </div>
+  </div>
+
+  <div class="section-title"><h2>免费 API 与赠额</h2><span>只收免信用卡、免充值、OpenAI 兼容</span></div>
+
+  <div class="alert">
+    <b>今天有一笔已经计上了：</b>11 月 1 日 00:00 起，DeepSeek 在 Claude Code / Codex / Harness 内的 Search 与 Fetch 服务端调用开始按次收费（5 元/千次成功请求）。<b>今天一个窗口开了：</b>智谱 AutoClaw 11 月第一周新一期登录送额度，国内版 5,000 万、国际版 4,000 万（10 月底那期没领的国际版可叠到 8,000 万），到 <b>11/8 23:59</b>。<b>今天一个窗口关了：</b>智谱 ZCode 周末 5 亿 GLM-5.3-Flash 包于 <b>今天 09:00 清零</b>（周五 23:00–周一 9:00 可用）；腾讯云双十一折扣已于 11/2 00:00 结束。
+  </div>
+
+  <div class="card">
+    <h3 style="font-size:17px;margin-bottom:6px;">免卡主表 · 精选 18 行（完整版见同目录《免费API速查表.md》）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>提供方</th><th>base_url</th><th>免费额度 / 限流</th><th>值得用的模型</th><th>门槛</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Google AI Studio</b> ⭐</td><td><code>https://generativelanguage.googleapis.com/v1beta/openai/</code></td><td>按模型每日限额</td><td>Gemini 3.8 Flash、Gemma 4</td><td>Google 账号；部分模型/地区出现卡验证</td></tr>
+          <tr><td><b>Groq</b> ⭐</td><td><code>https://api.groq.com/openai/v1</code></td><td>约 30 RPM / 14,400 RPD</td><td>Llama 系、Qwen 系（低延迟）</td><td>免卡</td></tr>
+          <tr><td><b>NVIDIA NIM</b> ⭐</td><td><code>https://integrate.api.nvidia.com/v1</code></td><td>40 RPM，无每日上限</td><td>GLM-5.3、GLM-5.3-Flash、DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Step 5 Preview</td><td>手机验证</td></tr>
+          <tr><td><b>OpenRouter</b> ⭐</td><td><code>https://openrouter.ai/api/v1</code></td><td>约 35 个 <code>:free</code> 模型，200 RPD</td><td>DeepSeek V4 Flash、Gemma 4、Nemotron 3 Nano</td><td>免卡</td></tr>
+          <tr><td><b>OpenCode Zen</b></td><td><code>https://opencode.ai/zen/v1</code>（新路径 <code>https://opencode.ai/inference/v1</code> 亦可用）</td><td>限时免费模型，分层留存</td><td>GLM-5.3-Flash Free、DeepSeek V4.1 Flash Free（零留存）</td><td>免卡；免费层仅限 OpenCode 客户端</td></tr>
+          <tr><td><b>Cloudflare Workers AI</b></td><td><code>https://api.cloudflare.com/client/v4/accounts/{id}/ai/v1</code></td><td>10,000 Neurons/天</td><td>Llama、Qwen、Mistral 小模型</td><td>免卡</td></tr>
+          <tr><td><b>Mistral</b></td><td><code>https://api.mistral.ai/v1</code></td><td>免费层约 10 亿 token/月</td><td>Mistral Large 4（API）、Ministral</td><td>免卡，部分账号需手机</td></tr>
+          <tr><td><b>SambaNova / Chutes.ai</b></td><td><code>https://api.sambanova.ai/v1</code> · <code>https://llm.chutes.ai/v1</code></td><td>永久免费层（限流）</td><td>Llama 系、开源权重</td><td>免卡</td></tr>
+          <tr><td><b>阿里云百炼</b></td><td><code>https://dashscope.aliyuncs.com/compatible-mode/v1</code></td><td>每模型 100 万 token，70+ 模型，90 天</td><td>Qwen3.8、Qwen3.8-Coder、GLM 系</td><td>未实名可用，额度用完即停；建议实名后开「用完即停」</td></tr>
+          <tr><td><b>百度千帆</b> 🆕</td><td><code>https://qianfan.baidubce.com/v2</code>（模型端点 OpenAI 兼容）</td><td>搜索接口每月免费 <b>1,500 次</b>（按天发放），优先抵扣免费资源</td><td>deepseek-v4-flash / v4-pro、ERNIE 系</td><td>百度账号；搜索端点 <code>/v2/ai_search/web_search</code> 是专用协议，非 OpenAI 兼容</td></tr>
+          <tr><td><b>火山方舟</b> 🆕</td><td><code>https://ark.cn-beijing.volces.com/api/v3</code></td><td>豆包 Seed 实名后每日 200 万 token / 模型</td><td>doubao-seed 系列、Seedance</td><td>实名认证；注意模型名须带 <code>doubao/</code> 前缀</td></tr>
+          <tr><td><b>硅基流动</b></td><td><code>https://api.siliconflow.cn/v1</code></td><td>新用户 2,000 万 token；9B 以下模型永久免费</td><td>Qwen3.8、GLM 系、开源权重</td><td>国内手机号</td></tr>
+          <tr><td><b>魔搭 ModelScope</b></td><td><code>https://api-inference.modelscope.cn/v1</code></td><td>每日免费调用</td><td>Qwen、GLM、开源权重</td><td>国内手机号</td></tr>
+          <tr><td><b>智谱 BigModel</b></td><td><code>https://open.bigmodel.cn/api/paas/v4</code></td><td>GLM-5.3-Flash 免费额度；GLM-4-Flash / 4.7-Flash 输入输出全免费</td><td>GLM-5.3-Flash、GLM-5.3-Highspeed</td><td>国内手机号</td></tr>
+          <tr><td><b>讯飞星火</b></td><td><code>https://spark-api-open.xf-yun.com/v1</code></td><td>新用户 10 亿 token / 31 天</td><td>星火 X2.6-4B、Spark Lite（长期免费）</td><td>实名；领取时取消「用完继续计费」</td></tr>
+          <tr><td><b>七牛云 Conatus</b></td><td><code>https://api.qnaigc.com/v1</code></td><td>认证用户每日 1 亿 token，到 11/30；充值 &gt;100 元升 10 亿</td><td><code>qiniu/conatus-free</code>（融合模型）</td><td>实名认证</td></tr>
+          <tr><td><b>魔芋 AI</b> 🆕</td><td><code>https://www.moyu.info/v1</code></td><td>双十一新客 2,000 万 / 回归 5,000 万 / 企业 1 亿；签到+邀请最高 2.7 亿</td><td>多模型聚合，含 DeepSeek、Qwen、GLM 系</td><td>实名；base_url 结尾是 <code>/v1</code>，非 <code>/v1/chat/completions</code></td></tr>
+          <tr><td><b>Agnes AI</b> 🆕</td><td><code>https://apihub.agnes-ai.com/v1</code></td><td>永久免费（限流），全模态</td><td>文本、图像、视频</td><td>免卡；第三方聚合站，模型名须全小写；留存与稳定性未核实</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="mini">
+      <div class="time">快照 · 2026-11-02</div>
+      <h4>免费池规模与榜首</h4>
+      <p><b>freellm：</b>541+ 模型 / 31 家 / 249 实测 / 459+ 免卡（<b>仍是 10/27 快照，站点未更新</b>）。</p>
+      <p><b>llmperks：</b>271 模型 / 366 端点 / 16 家全在线 / 7 天 <b>+17</b>（较上期 269/367 净增 2 模型、减 1 端点，增速持平）。</p>
+      <p><b>高分：</b>NIM GLM-5.3 94（1M / 40 RPM / 15.0B 周）、GLM-5.3-Flash 93、Ollama deepseek-v4-pro 89、NIM DeepSeek V4.1 Flash 89、Gonka GLM-5.3-Flash 88（400K / 约 100 万 token 月）、Gemini 3.8 Flash 87、NIM MiniMax M3.1 Flash 87（524K）、NIM Step 5 Preview 87、OVHcloud Qwen3.8-27B 87（2 RPM）、OpenCode Qwen3.8 Max 86。</p>
+      <p><b>分类第一：</b>综合 GLM 5.3 44.8；编程 GLM 5.3 Flash 41.8（4 家提供方）；Agent Step 5 Preview 43.7；视觉 Gemini 3.8 Flash 40.9；长上下文 Llama 4 Scout 10.5M；高速 DeepSeek V4.1 Flash 39.5。</p>
+      <p><b>freellm 收录但长期不可用：</b>DeepSeek、Hugging Face、SambaNova、Nscale、Nebius、Alibaba Cloud Model Studio、AI21 Labs 当前显示 <b>0 在线</b>；Cerebras 免费模型数为 0；Grok/xAI、Cline 未标注免卡。</p>
+    </div>
+    <div class="mini">
+      <div class="time">签到 / 赠额 · 仍可领</div>
+      <h4>不用信用卡的国内口子</h4>
+      <ul class="brief">
+        <li><b>智谱 AutoClaw</b>（新一期，到 <b>11/8 23:59</b>）：国内版登录领 5,000 万 token，国际版 4,000 万；上期 1 亿没领的国际版可叠到 8,000 万。<b>领了当天用完，不能囤</b>。</li>
+        <li><b>智谱 ZCode 蹬蹬卡</b>（到 11/13）：新用户 4,000 万、周末 3 亿、夜间 1 亿、被邀 4,000 万；每日 3 亿档 19:00 领、23:00–次日 9:00 用。</li>
+        <li><b>魔芋 AI 双十一</b>（11/01–11/11）：个人新客实名 2,000 万、老用户回归 5,000 万、企业认证 1 亿；签到 + 邀请最高 2.7 亿。</li>
+        <li><b>七牛云 Conatus</b>（到 11/30）：认证用户每日 1 亿，充值 &gt;100 元升 10 亿。</li>
+        <li><b>阿里云百炼双十一</b>（11/01–11/30）：新用户实名超 7,000 万（全模型 4.5 折）；每模型 100 万 × 70+，90 天有效。</li>
+        <li><b>腾讯混元 Hy3</b>：限免<strong>第 5 次延期</strong>到 11/15，WorkBuddy 客户端内倍率 0.00x，纯语言任务全天不扣积分。</li>
+        <li><b>火山方舟 Kimi-K3.1-Pro</b>：抵扣系数五折到 3.5（约 0.7 元/百万），到 11/09。</li>
+        <li><b>硅基流动</b>：新用户 2,000 万，9B 以下永久免费。<b>讯飞星火</b>：10 亿 / 31 天，实名领取时取消「用完继续计费」。</li>
+        <li><b>OiiOii</b>：开会员 20 款模型免费畅用 7 天，到 11/04。<b>LibTV</b>：万相 / 可灵 / MiniMax 三旗舰视频模型双十一期间 30 天 0 积分。</li>
+        <li><b>华为云码道</b>（到 11/15）、<b>WorkBuddy 教育公益版</b>（到 11/14，认证教师连续 12 个月每月 1 日补满 2,000 积分）。</li>
+        <li><b>支付宝 PAYATHON 2026</b> 黑客松：报名解锁 20+ 伙伴免费额度，到 12/01。</li>
+        <li><b>腾讯元器</b>：10 万次/月，长期。<b>微信小程序成长计划</b>：10 亿混元 token + 10 万张生图，6 个月。</li>
+        <li><b>Qoder</b>：Qwen3.8-Flash 系数 0 免费；每日 10:00 领 100 Credits。<b>360 纳米 Work</b>：首批用户 1 亿 token。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px;">
+    <h3 style="font-size:17px;margin-bottom:6px;">坑与边界（11/2 更新）</h3>
+    <ul class="brief">
+      <li><b>DeepSeek 搜索/抓取已在计费：</b>11/1 00:00 起 Claude Code / Codex / Harness 内的服务端 Search、Fetch 按次收费，各 5 元/千次成功请求（搜空、失败、超时不收）。别再按「附赠」做成本假设。</li>
+      <li><b>百度搜索 API 4.9 元只便宜到年底：</b>活动期到 12/31、累计上限 100 万次，之后回刊例价（旗舰版刊例 72 元）。且公开材料未说明单次返回摘要还是正文、失败是否计费、QPS 多少——<b>「4.9 对 5」只在一个前提下成立：两家的「一次」买到同一种东西</b>。</li>
+      <li><b>百度千帆搜索端点不是 OpenAI 兼容：</b>是 <code>POST /v2/ai_search/web_search</code> 专用协议，返回 <code>references[]</code> 而非 <code>choices[].message</code>，接 Claude Code 需自写适配层。</li>
+      <li><b>旧版千帆搜索曾有 rerank 失效迹象：</b>有开发者 10/31 实测旧接口，<code>rerank_score</code> 恒为 0.5（查景点返回 2008 奥运图片、查个税返回莫斯科新闻）。新版称数据可信率提升 50%，但测法未公开。</li>
+      <li><b>没有通用 AI 兑换码 / CDKey：</b>网上卖「新人码 / 内部码」基本都是钓鱼，别在陌生页面填手机号，更别付费买码。本月冒头的「千问新用户口令」（6105、0479、0502、3108 等）领的是<strong>支付宝卡包 8 元消费券</strong>，不是 AI Token。</li>
+      <li><b>天猫「双 11 Token 品类」是付费充值不是免费送：</b>首日成交额环比 +450%，但那是真金白银；普遍不支持退款、超售会限流。</li>
+      <li><b>AutoClaw 新一期领了当天用完：</b>不是「领了再给 7 天」，11/8 当天领也得当天用完，奖励当日失效。</li>
+      <li><b>混元 Hy3 与 Hy4 preview 别混：</b>Hy3 限免延到 11/15 是 WorkBuddy 客户端内、纯语言任务不扣积分；<b>Hy4 preview 夜间限免已于 10/31 到期</b>。</li>
+      <li><b>阿里百炼免费额度用完即停：</b>未实名用户额度用完直接停；已实名用户务必在控制台开启「额度用尽即停止调用」，否则按计费价扣费。</li>
+      <li><b>智谱 ZCode 数据事件：</b>此前静默上传代码的问题已修复，仍建议自查本地仓库是否残留敏感密钥，再决定是否接生产。</li>
+      <li><b>火山别名静默换模型：</b><code>kimi-k2.7-code</code> 已于 10/28 14:00 下线，<code>kimi-latest</code> 仍指向旧模型，生产改到 <code>kimi-k3</code>。</li>
+      <li><b>LLM7.io 仍在黑名单：</b>免费档官方条款仅 10 万 token/天（250 r/h、60 r/m、1 r/s），GLM-5.3-Flash、DeepSeek V4 Flash 标 pro/turbo，需充值 $5 起。<b>Zylo AI、UnoRouter 未收录</b>：base_url 与限流未在公开页面核实。</li>
+      <li><b>需手机验证：</b>Mistral、NVIDIA NIM、ModelScope、硅基流动、商汤、云知声；<b>需绑卡：</b>Nebius、Together（$5 起）、Z.AI、DeepSeek、Fireworks、Novita、DeepInfra、Vercel AI Gateway。</li>
+      <li><b>已取消无卡层：</b>Cerebras（2026-08 起）；<b>地区限制：</b>Beam Free 在中国大陆与港澳不可用；<b>客户端限制：</b>OpenCode 免费层只对 OpenCode 客户端开放。</li>
+    </ul>
+  </div>
+
+  <div class="section-title"><h2>关键数字</h2><span>一眼扫完</span></div>
+  <div class="stats">
+    <div class="stat"><b>6,454</b><span>HackerTube 收录视频</span></div>
+    <div class="stat"><b>3 件事</b><span>卡帕西本人动手</span></div>
+    <div class="stat"><b>1.6T / 48B</b><span>LongCat-2.5 参数</span></div>
+    <div class="stat"><b>38.5 vs 37.3</b><span>Terminal Bench v4.0 超 GPT-5.6-Sol</span></div>
+    <div class="stat"><b>109M vs 72B</b><span>LeCun 表征对齐（660 倍）</span></div>
+    <div class="stat"><b>1/42</b><span>样本效率提升</span></div>
+    <div class="stat"><b>5 万字</b><span>OpenAI Model Spec</span></div>
+    <div class="stat"><b>5 元 / 4.9 元</b><span>千次检索价，DeepSeek vs 百度</span></div>
+    <div class="stat"><b>1,500 次/月</b><span>百度搜索免费额度</span></div>
+    <div class="stat"><b>11/8</b><span>AutoClaw 新一期截止</span></div>
+  </div>
+
+  <div class="note">
+    <b>校验记录：</b>① OpenAI Model Spec 更新发布于 <b>10/29</b>，今天（11/2）是中文媒体集中转载形成热点，按 10/29 事件记。② LongCat-2.5 为 11/2 发布，GitHub 与 HuggingFace 权重官方口径是「即将上线」，截至发稿<b>尚未放出</b>，未按「已开源」记。③ Karpathy 做 HackerTube 为周五晚至周六早（10/31–11/1）事件，11/2 为报道日；两小时、6,454 条等数字均为卡帕西自述，<b>未经第三方核对</b>。④ LeCun 论文 arXiv <b>2610.39302</b>，11/2 由量子位/36氪解读；「1.09 亿干翻 720 亿」比的是跨模态表征对齐指标，不是通用能力。⑤ DeepSeek Search/Fetch 计费时点为 11/1 00:00（已生效），百度 4.9 元活动价为 10/30 宣布、11/1–11/2 被媒体集中算账。⑥ 腾讯混元开源 Hy-Nomas 世界模型实为 <b>10/24</b> 发布，本次多家日报当作今日头条重推，<b>未收录</b>；小米 HachimoDock 实为 10/26 观猹大会发布，已降为速览并标注原始日期。⑦ Claude 禁逆向游戏提示词改动 10/31 已报，本次新增为「Anthropic 官方确认 + 明确是 Opus 5.5 系统提示词加两句」。⑧ Anthropic IPO 评级预警来自 10/30–31 的《金融时报》口径。⑨ freellm 站点<b>仍显示 10/27 快照</b>，541+/31/249/459+ 与上期一致，非今日更新；llmperks 今日实时为 271/366/16。⑩ LongCat-2.5 各跑分为官方单场景口径，不等于全面领先。
+  </div>
+
+  <div class="card" style="margin-top:26px;border-left:4px solid var(--accent);">
+    <h3 style="font-size:18px;margin-bottom:8px;">一句判断</h3>
+    <p style="font-size:15.5px;color:var(--ink-2);margin:0;">今天三件事拼起来是同一张图：<strong>写代码正在从「产出」变成「验收」</strong>。卡帕西两小时上线一个站，本人只开 key、开机器、买域名；美团把「复杂代码库开发」和「Agent 失败轨迹回收」直接写进训练目标；OpenAI 则在规范里明确要求模型不许追求自我保存、越权即停、配合关机。护栏在收紧，人在退到验收位，模型在往「能独立交付工程任务」的方向压。对开发者的现实动作有两条：<strong>一是别再让 coding agent 的联网检索当免费用</strong>——11/1 起 DeepSeek 那条线已经计费了，先把任务里的搜索次数量一遍；<strong>二是选模型时把「单次调用成本 × 一个任务触发几次调用」算成任务成本</strong>，而不是比每百万 token 的单价。</p>
+  </div>
+
+  <footer>
+    AI 日报 · 2026-11-02 · 第 52 期 · 数据截至 19:20 GMT+8<br>
+    来源：美团技术团队 / LongCat 官方博客、arXiv 2610.39302、OpenAI Model Spec、Anthropic 官方、量子位、36氪、IT之家、少数派、TechCrunch、智源社区、什么值得买、freellm、llmperks、各厂商活动页与定价文档。<br>
+    免费额度与限流以官方页面实时显示为准；活动可能随时变更，接入前请先小流量验证。
+  </footer>
+
+</div>
+</body>
+</html>

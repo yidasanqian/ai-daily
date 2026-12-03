@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 · 2026-10-19</title>
+<style>
+  :root{
+    --bg:#f5f7fa;
+    --card:#ffffff;
+    --ink:#141a24;
+    --ink-2:#3d4757;
+    --ink-3:#6b7686;
+    --line:#e3e8ef;
+    --line-2:#eef2f7;
+    --accent:#2563eb;
+    --accent-soft:#eef4ff;
+    --accent-2:#7c3aed;
+    --accent-2-soft:#f3efff;
+    --green:#0f9d58;
+    --green-soft:#e9f7ef;
+    --amber:#b45309;
+    --amber-soft:#fff5e6;
+    --red:#dc2626;
+    --red-soft:#fdecec;
+    --shadow:0 1px 2px rgba(16,24,40,.04),0 4px 14px rgba(16,24,40,.05);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Segoe UI,Roboto,sans-serif;
+    line-height:1.68;
+    font-size:15px;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:32px 20px 72px}
+  header.top{
+    background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 55%,#7c3aed 100%);
+    border-radius:18px;
+    padding:30px 30px 26px;
+    color:#fff;
+    box-shadow:0 10px 30px rgba(37,99,235,.22);
+    margin-bottom:26px;
+  }
+  header.top .kicker{
+    font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+    opacity:.82;font-weight:600;margin-bottom:10px;
+  }
+  header.top h1{margin:0 0 10px;font-size:28px;line-height:1.3;font-weight:800;letter-spacing:-.01em}
+  header.top p{margin:0;font-size:14px;opacity:.92;max-width:780px}
+  header.top .meta{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+  header.top .meta span{
+    background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.24);
+    padding:4px 11px;border-radius:999px;font-size:12px;font-weight:600;
+  }
+  .sec-title{
+    display:flex;align-items:center;gap:10px;
+    margin:34px 0 14px;font-size:18px;font-weight:800;letter-spacing:-.01em;
+  }
+  .sec-title .bar{width:4px;height:20px;border-radius:3px;background:var(--accent)}
+  .sec-title .bar.v2{background:var(--accent-2)}
+  .sec-title .sub{font-size:12.5px;font-weight:600;color:var(--ink-3);margin-left:auto}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px 22px;margin-bottom:14px;box-shadow:var(--shadow);
+  }
+  .card h3{margin:0 0 4px;font-size:16.5px;font-weight:800;line-height:1.42;letter-spacing:-.01em}
+  .card h3 .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:23px;height:23px;border-radius:7px;background:var(--accent);color:#fff;
+    font-size:12.5px;font-weight:800;margin-right:9px;vertical-align:1px;
+  }
+  .card h3 .num.v2{background:var(--accent-2)}
+  .card .tagline{font-size:12.5px;color:var(--ink-3);font-weight:600;margin:0 0 11px 32px}
+  .card p{margin:0 0 10px;color:var(--ink-2)}
+  .card p:last-child{margin-bottom:0}
+  .card ul{margin:8px 0 10px;padding-left:20px;color:var(--ink-2)}
+  .card li{margin-bottom:6px}
+  .card li:last-child{margin-bottom:0}
+  code{
+    background:var(--line-2);border:1px solid var(--line);border-radius:5px;
+    padding:1px 5px;font-size:12.4px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    color:#0f2f6b;word-break:break-all;
+  }
+  .hl{background:linear-gradient(transparent 62%,#ffe9a8 62%);font-weight:700;color:var(--ink)}
+  .pill{
+    display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;
+    margin:0 5px 9px 0;letter-spacing:.02em;border:1px solid transparent;
+  }
+  .pill.b{background:var(--accent-soft);color:#1d4ed8;border-color:#dbe6ff}
+  .pill.p{background:var(--accent-2-soft);color:#6d28d9;border-color:#e6dcff}
+  .pill.g{background:var(--green-soft);color:#0b7a45;border-color:#cdeede}
+  .pill.a{background:var(--amber-soft);color:#96540a;border-color:#f7e2c0}
+  .pill.r{background:var(--red-soft);color:#b91c1c;border-color:#f8d7d7}
+  .tbl-wrap{overflow-x:auto;margin:6px 0 10px;border:1px solid var(--line);border-radius:11px}
+  table{border-collapse:collapse;width:100%;font-size:13px;min-width:560px}
+  thead th{
+    background:#f7f9fc;color:var(--ink-2);text-align:left;font-weight:700;
+    padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:12.4px;
+  }
+  tbody td{padding:9px 12px;border-bottom:1px solid var(--line-2);color:var(--ink-2);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:nth-child(even){background:#fcfdff}
+  td.win{color:#0b7a45;font-weight:800}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px}
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:14px 15px;box-shadow:var(--shadow);
+  }
+  .stat .v{font-size:22px;font-weight:800;letter-spacing:-.02em;color:var(--accent);line-height:1.2}
+  .stat .v.g{color:var(--green)}
+  .stat .v.p{color:var(--accent-2)}
+  .stat .v.a{color:var(--amber)}
+  .stat .l{font-size:12.2px;color:var(--ink-3);margin-top:5px;line-height:1.5}
+  .brief{
+    background:var(--card);border:1px solid var(--line);border-radius:13px;
+    padding:14px 18px;margin-bottom:10px;box-shadow:var(--shadow);
+  }
+  .brief .bt{font-size:14px;font-weight:800;margin:0 0 3px;color:var(--ink)}
+  .brief .bd{font-size:13.1px;color:var(--ink-2);margin:0}
+  .grid-brief{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px}
+  .note{
+    background:#fbfcfe;border:1px dashed var(--line);border-radius:11px;
+    padding:12px 15px;font-size:12.6px;color:var(--ink-3);margin:10px 0 0;
+  }
+  footer{
+    margin-top:36px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:12.3px;color:var(--ink-3);text-align:center;line-height:1.8;
+  }
+  @media(max-width:640px){
+    .wrap{padding:18px 13px 52px}
+    header.top{padding:22px 18px;border-radius:15px}
+    header.top h1{font-size:21px}
+    .card{padding:16px 15px}
+    .card h3{font-size:15.3px}
+    .card .tagline{margin-left:0}
+    .stat .v{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="kicker">AI DAILY · 2026-10-19</div>
+    <h1>脚手架自己进化：谷歌开源 Harness² · OpenCode 密钥外泄 · Kimi K3.1 现身</h1>
+    <p>今日主线：谷歌把 RSI 从权重搬到 Harness 层，不改一个参数就让 GLM-5 在办公基准上 +11.5 分、反超原生 Gemini 3.5 Flash，且已开源支持 OpenCode / Codex；OpenCode 托管网关退役旧系统被攻破，1.4% 用户存在工作区的 OpenAI / Anthropic / Google 密钥外泄，有人被刷 3500 万 token；Kimi K3.1 前端代号 <code>k3d1-agent</code> 现身，重点转向长程自主与操作电脑；Perplexity 把 30 万星的 REA 逆向工程塞进 Computer，不给源码也能复刻 Figma。另附国内外免卡 OpenAI 兼容 API 速查表与今日变动。</p>
+    <div class="meta">
+      <span>5 条主条</span>
+      <span>免费 API 速查表 14 行</span>
+      <span>10 项关键数字</span>
+      <span>17 条顺带</span>
+    </div>
+  </header>
+
+  <div class="sec-title"><span class="bar"></span>今日主线<span class="sub">AI Coding · AI Working · 开源模型</span></div>
+
+  <div class="card">
+    <h3><span class="num">1</span>谷歌开源 Harness²：不改权重，让 Agent 自己改自己的脚手架，GLM-5 反超 Gemini</h3>
+    <p class="tagline">10/19 量子位 · arXiv 2610.14224 · Google Cloud AI Research · 已开源，支持 OpenCode / Codex</p>
+    <p><span class="pill b">AI Coding</span><span class="pill p">RSI</span><span class="pill g">已开源</span><span class="pill a">WorkBuddy-Bench</span></p>
+
+    <p>谷歌团队发布 <span class="hl">Harness²</span>，把递归自我改进（RSI）从「改模型权重」挪到了「改运行脚手架」：让模型在真实任务中自己修改系统提示词、工具链、技能库和外挂代码，<strong>一个参数都不动，只优化外围</strong>。项目已全面开源，执行端已适配 <code>OpenCode</code> 与 <code>Codex</code>。</p>
+
+    <p><strong>它解决了过去 RSI 的两个死穴。</strong>真实办公场景没有单元测试，AI 改完 Prompt 不知道是变强了还是在瞎编；而针对单个任务魔改的脚手架，换到下一个任务就成了累赘，越改越傻。Harness² 的答案是<strong>双层递归</strong>：</p>
+
+    <ul>
+      <li><strong>任务级递归（Task-level）</strong>：先跑一版参考轨迹，不看对错，只看暴露了哪些缺陷；然后走 <em>Propose–Probe–Compose</em>——编辑角色提两套方案（一套修跨领域通用病，如规划混乱、工具死循环、上下文爆炸；一套修当前领域专属约束），把候选脚手架放回同一任务各跑一遍，用<strong>行为对比</strong>而不是标准答案来判断改动是否真的解决了卡点、有没有引入新退化，最后只合成「被证据证明有效」的改动。</li>
+      <li><strong>改进级递归（Harnessing-level）</strong>：任务结束后，把参考轨迹、候选修改、对比证据、合成决策全部交给反思模块，写成一份 <code>EXPERIENCE.md</code> 存进经验库。下个任务执行端拿到的仍是干净的基础脚手架，但「负责改脚手架的脑子」已经带着历史手册——<span class="hl">改进的不只是脚手架，而是未来改进脚手架的能力</span>。</li>
+      <li><strong>并行递归</strong>：一次生成 k 组通用 + 领域候选，共 2k 个脚手架并发探测，再做 k 次独立合成，把搜索空间拉开。</li>
+    </ul>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>基准 / 配置</th><th>原始</th><th>Harness²（k=1）</th><th>变化</th></tr></thead>
+        <tbody>
+          <tr><td>WorkBuddy-Bench · GLM-5 · OpenCode</td><td>64.2</td><td class="win">75.7</td><td>+11.5</td></tr>
+          <tr><td>WorkBuddy-Bench · GLM-5 · Codex</td><td>64.4</td><td class="win">75.3</td><td>+10.9</td></tr>
+          <tr><td>WorkBuddy-Bench · Gemini 3.5 Flash · OpenCode</td><td>72.4</td><td class="win">77.5</td><td>+5.1</td></tr>
+          <tr><td>WorkBuddy-Bench · Gemini 3.5 Flash · Codex</td><td>74.5</td><td class="win">77.5</td><td>+3.0</td></tr>
+          <tr><td>JobBench 端到端岗位任务</td><td>—</td><td>—</td><td>Gemini +4.5 / GLM-5 +3.6</td></tr>
+          <tr><td>LAB 法律智能体基准（GLM-5 部分通过率）</td><td>—</td><td>—</td><td>+11.8 个百分点</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>关键结论：脚手架已经能补模型的差距。</strong>被优化过脚手架的 GLM-5（75.7 / 75.3）直接压过原版未改脚手架的 Gemini 3.5 Flash（72.4 / 74.5）。把并行预算拉到 k=5，WorkBuddy-Bench 再涨 3.9 分、JobBench 再涨 4.2 分、LAB 通过率再涨 6.7 个百分点。经验库还能跨域迁移：把 JobBench 上积累的经验搬到 WorkBuddy-Bench，不加探测预算，代码 / 网页 / 办公三项分别再 +0.6 / +0.5 / +2.9。</p>
+
+    <p><strong>为什么值得关注。</strong>过去两年所有人把期待押在底座 Scaling 上，但基座越来越贵、边际收益放缓，长尾 bug 依然无穷。这份工作给出的替代路径是 <strong>Runtime 认知工程</strong>：上下文再大，模型跨文件对账时照样偷懒；跑分再高，写完报告照样不主动打开文件校验格式——这些靠预训练喂不饱，只能靠运行中自我感知、自我修补。对做 Agent 产品的团队，这句话更直接：<span class="hl">模型同质化之后，harness 就是差异化本身</span>。</p>
+
+    <div class="note">作者 9 人，华人占比约 78%；一作兼通讯 Ruiyao Xu（西北大学统计与数据科学博士生，谷歌实习期间完成），另有 Google Cloud AI Research 的 Yanfei Chen、Zhongying (Zoey) CuiZhu。数字为论文自报，尚无第三方复现；「经验库」的长期膨胀与检索成本是后续要观察的点。</div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num">2</span>OpenCode 托管网关被入侵：1.4% 用户第三方 API 密钥外泄，有人被刷 3500 万 token</h3>
+    <p class="tagline">10/16 夜事发 · 10/17 邮件通知 · 10/18 公开 · 直接影响所有把 key 存进托管网关的人</p>
+    <p><span class="pill r">安全事件</span><span class="pill b">AI Coding</span><span class="pill a">免费 API 风险</span></p>
+
+    <p>开源编码 Agent OpenCode 公告：云端 <strong>Console</strong>（类似 OpenRouter 的托管推理网关，可把各家 key 存进去统一转发）一套<strong>正在退役的旧系统</strong>遭未授权访问，用户保存在工作区里的第三方模型密钥可能已泄露，涉及 OpenAI、Anthropic、Google 等主要供应商。官方称影响约 <span class="hl">1.4% 的 Console 用户</span>，已于 10/17 上午邮件通知全部受影响用户。</p>
+
+    <p><strong>先分清对象，别误伤。</strong>被攻破的是可选托管服务 Console；命令行里那个编码 Agent 是另一回事。官方文档写明：本地客户端用 <code>/connect</code> 添加的 key 存在本机 <code>auth.json</code>，不经云端。<strong>没收到邮件，按官方口径就不是受影响用户</strong>——但团队共享工作区要由管理员单独核对，个人邮箱没收到不代表团队没存过。</p>
+
+    <ul>
+      <li><strong>时间线倒挂</strong>：攻击发生时，一批用户先收到 OpenAI / Anthropic / Google 的异常用量或费用提醒，之后才等到 OpenCode 的正式确认。</li>
+      <li><strong>Anthropic 主动兜底</strong>：Claude Code 团队的 Lydia Hallie 表示已撤销一批判定受影响的 Claude API 密钥，并建议在 OpenCode 存过 key 的用户重建一把。</li>
+      <li><strong>损失只有用户自报</strong>：分析师 Max Weinbach 晒出 OpenAI 余额 −2.15 美元、用量页跑了 3500 万 token，OpenAI 与 Anthropic 余额被刷光，谷歌因项目疑似被盗用先给他限流；另有用户称 OpenAI 约 281 美元、Anthropic 约 168 美元，同帖有人自称损失约 1700 美元，均未独立核实。</li>
+      <li><strong>「蒸馏攻击」定性缺证据</strong>：官方叙事是攻击者用偷来的 key 大量调用模型、扒输出训自己的模型、账单记在 key 主人头上。但至今没公开调用样本或调查细节，HN 高赞评论直言「mass distillation campaign 没有公开证据，等一份正式复盘」。中文社区更直接：这本质是密钥泄露，套「蒸馏」这个词会带偏焦点。</li>
+    </ul>
+
+    <p><strong>四步止损，顺序别错。</strong>① 清点哪些 key 存过 Console 或团队共享账号；② 直接去<strong>供应商后台吊销并轮换</strong>——改密码、卸客户端都替代不了作废旧 key（长任务可能被腰斩，换前先看断点）；③ 核对事发时段 token 峰值与账单，注意平台侧额度只管经过网关的请求，泄露的 key 副本直连供应商时拦不住也记不到平台账上；④ 改习惯：一个服务一把 key、按用途隔离、建时记额度，能限额就不给无限。一把万能钥匙平时省事，出事只能全撤，等于自己停掉全部业务。</p>
+
+    <div class="note">这件事和「白嫖免费 API」是同一件事的两面：你薅来的、平台赠的、别人代管的 key，一旦托管方出事，账单和封号都落在你头上。今天这一条比任何速查表都重要。</div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num">3</span>Kimi K3.1 现身：2.8T 旗舰转向长程自主 + 操作电脑，K2.8 正式版同批</h3>
+    <p class="tagline">10/18 曝光 · 前端代号 <code>k3d1-agent</code> · 官方未确认，属灰度线索</p>
+    <p><span class="pill p">新模型</span><span class="pill b">长程 Agent</span><span class="pill a">未官宣</span></p>
+
+    <p>月之暗面官网模型指纹变化后，页面前端又出现 <code>k3d1-agent</code> 标识，并新增一个 <strong>bot 模块</strong>（被猜测为 Kimi Bot，玩法对标 xAI 的 Grok Bot 与 OpenAI 的 Dots）。这是 K3.1 灰度测试的第三次线索。</p>
+
+    <p><strong>能力重点换了方向。</strong>爆料称 K3.1 主打<strong>长程自主任务、游戏与 3D 代码增强、操作电脑</strong>，整体模式向 OpenAI 等前沿模型的一线玩法看齐；除旗舰 K3.1 外，已以 Preview 名义测了一个多月的 <strong>K2.8 预计同批转正式版</strong>。此前传闻还包括 Low / High / Max 三档推理强度、最高 100 万 token 上下文、Agent 模式与 Swarm 多智能体协作，均未获官方确认。</p>
+
+    <p><strong>压力是真实的。</strong>K3 七月发布时是最大规模开源模型（2.8T），三个月后问题集中暴露在<strong>定价、速度、用量</strong>三件事上；而 DeepSeek V4.1 Flash-1017 在基准上几乎全面超过 K3。K3.1 要解决的不是「能不能打」，而是「用不用得起、跑不跑得动」。这也是国产旗舰当前共同的处境：参数规模已经不是护城河，单位任务成本和长程稳定性才是。</p>
+
+    <div class="note">本条为社区抓包 + 媒体转述，非官方发布。看到「K3.1 已上线」的说法先别信，以官网模型列表与 API 模型名为准。</div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num">4</span>Perplexity 把 REA 塞进 Computer：不给源码也能复刻 Figma，免费到 10/31</h3>
+    <p class="tagline">10/18–10/19 · REA（Reverse Engineer Anything）· 同期 OpenAI GPT-6 Astra Pro 上并行多 Agent</p>
+    <p><span class="pill b">AI Coding</span><span class="pill g">限时免费</span><span class="pill r">版权风险</span></p>
+
+    <p>Perplexity 宣布把开源逆向工程工具 <span class="hl">REA</span>（Reverse Engineer Anything，作者 morluto，GitHub 近 30 万星）集成进 Computer。用户只要说想复刻哪款软件，系统就能在没有源码的前提下分析程序运行逻辑，再重新写一个功能相近的版本。调用方式 <code>/reverse-engineer</code>，<strong>免费到 10 月 31 日，每用户上限 1 万 credits</strong>。</p>
+
+    <p>REA 的技术底子是 <strong>MCP</strong>：把 Claude Code、Codex、Cursor 这类编码 Agent 接到 Ghidra、Hopper、IDA 等逆向工具上，让 Agent 自己去读二进制、跑动态分析、还原结构。Perplexity 一口气放了 5 个复刻作品，全部可在线体验，其中 Figma 克隆带图层、auto-layout、登录、跨端同步和多人协作。</p>
+
+    <p><strong>冷水要泼。</strong>① 有开发者用<strong>有公开源码的程序</strong>做对照测试，发现 REA 的重建结果与真实实现存在偏差，演示视频里看不到这些；② 逆向闭源软件并复刻功能，在不同司法辖区触碰的是著作权 / 反规避 / 商业秘密，不是「技术上能做」就等于「可以商用」；③ 它真正的价值可能不是复刻商业软件，而是<strong>把没有源码的老系统变成可维护的代码</strong>——遗留系统迁移、供应商跑路、文档丢失，这些场景才是刚需。</p>
+
+    <p><strong>同一天的另一半：</strong>OpenAI 给 ChatGPT 里的 GPT-6 Astra Pro 加了<strong>并行多 Agent</strong>——多个 Agent 同时处理一个任务的不同部分，用户可单独查看每个子任务的进度与结果，先向 Pro 订阅的 Chat 标签页推送。一个在「读懂别人的软件」，一个在「多人分工干一件事」，指向同一个方向：Agent 的竞争点从单次回答质量，转到任务编排与可观测性。</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="num">5</span>规则层两则：Linux 内核取消 AI 声明标签，德国法院判谷歌 AI 概览侵权</h3>
+    <p class="tagline">10/18 公开 · Linux Maintainers Summit（10/8 布拉格）· 亚琛地方法院</p>
+    <p><span class="pill a">治理</span><span class="pill b">AI Coding</span><span class="pill r">法律责任</span></p>
+
+    <p><strong>一、Linux 内核不再要求声明「AI 辅助」。</strong>10/8 布拉格维护者峰会达成共识，10/18 通过邮件列表公开：向内核提交代码时<strong>不再需要 <code>Assisted-by</code> 标签</strong>。Linus Torvalds 的态度很硬：禁止使用 AI 就像禁止使用文本编辑器，「极其愚蠢」。理由不是 AI 靠谱，而是<strong>标签已经失去区分意义</strong>——AI 用得太多，标了也说明不了什么。</p>
+
+    <p>配套的事实更有说服力：Torvalds 此前提交过用 Claude Code 开发的补丁，被查出竞态条件与内存回收问题，后续维护交回人类开发者。所以内核社区实际采纳的逻辑是：<span class="hl">不看是不是 AI 写的，看谁签名认账</span>。责任绑定在 <code>Signed-off-by</code> 上，而不是工具来源上。对企业的直接含义：与其在流程里加「AI 使用申报」，不如把评审、测试、回滚和责任人做扎实。</p>
+
+    <p><strong>二、德国法院：AI 概览出错，谷歌自己担责。</strong>亚琛地方法院审理一起谷歌 AI 概览把他人犯罪记录错误归到一名医生身上的案件，采用了与慕尼黑法院相同的判决逻辑——<strong>把 AI 概览生成的答复直接视为谷歌自身的发布内容</strong>，因此适用一般的侵权 / 名誉权责任，而不是「平台仅提供技术工具」的免责路径。德国法院正在形成一致司法观点。</p>
+
+    <p>两条放在一起看，监管与社区的方向是反的但结论一致：<strong>披露与否正在贬值，责任归属正在升值</strong>。你标不标「AI 生成」不重要，内容错了谁承担、代码坏了谁签名，才是真问题。</p>
+  </div>
+
+  <div class="sec-title"><span class="bar v2"></span>免费 API 速查<span class="sub">免信用卡 · OpenAI 兼容 · 2026-10-19 核对</span></div>
+
+  <div class="card">
+    <h3><span class="num v2">A</span>免卡直连速查表（14 行，均提供 OpenAI 兼容端点）</h3>
+    <p class="tagline">按「注册门槛 + 额度 + 是否适合编码 Agent」排序；<code>base_url</code> 直接粘进客户端即可</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>平台</th><th>base_url</th><th>免费额度 / 限速</th><th>门槛与备注</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Groq</strong> ⭐</td><td><code>https://api.groq.com/openai/v1</code></td><td>约 30 RPM / 14,400 请求·天</td><td>免卡，延迟最低档，适合当 Agent 的快模型</td></tr>
+          <tr><td><strong>Google AI Studio</strong> ⭐</td><td><code>https://generativelanguage.googleapis.com/v1beta/openai/</code></td><td>约 10–15 RPM / 1,500 RPD</td><td>免卡，官方 OpenAI 兼容端点，含 Gemma 4</td></tr>
+          <tr><td><strong>NVIDIA Build (NIM)</strong> ⭐</td><td><code>https://integrate.api.nvidia.com/v1</code></td><td>约 40 RPM，可申请提至 200</td><td>需手机验证；100+ 模型，含 GLM-5.3 / Kimi K3 / Step 5</td></tr>
+          <tr><td><strong>Cloudflare Workers AI</strong></td><td><code>https://api.cloudflare.com/client/v4/accounts/{id}/ai/v1</code></td><td>10,000 Neurons / 天</td><td>免卡，边缘推理，适合轻量分类/嵌入</td></tr>
+          <tr><td><strong>OpenRouter</strong></td><td><code>https://openrouter.ai/api/v1</code></td><td>20+ <code>:free</code> 模型，200 RPD</td><td>免卡；充 $10 后提到 1,000 RPD</td></tr>
+          <tr><td><strong>Kilo Code</strong></td><td><code>https://kilocode.ai/api/openrouter</code></td><td>200 请求 / 小时</td><td>免卡，编程向：Qwen3.8-27B、Ling 3.1 Flash</td></tr>
+          <tr><td><strong>OVHcloud AI Endpoints</strong></td><td><code>https://oai.endpoints.kepler.ai.cloud.ovh.net/v1</code></td><td>2 RPM（匿名）</td><td>免卡，欧洲数据主权，Qwen3.8-27B</td></tr>
+          <tr><td><strong>LLM7.io</strong></td><td><code>https://api.llm7.io/v1</code></td><td>500 万 token / 天</td><td>免注册可用公共 token，含 GLM-5.3-Flash</td></tr>
+          <tr><td><strong>Ollama Cloud</strong></td><td><code>https://ollama.com/v1</code></td><td>会话 / 周限额（未公开）</td><td>免卡，含 <code>deepseek-v4-pro</code></td></tr>
+          <tr><td><strong>Nous Portal</strong></td><td><code>https://inference-api.nousresearch.com/v1</code></td><td>社区额度</td><td>免卡，Hermes 系列</td></tr>
+          <tr><td><strong>HF Inference</strong></td><td><code>https://router.huggingface.co/v1</code></td><td>每月 credits</td><td>免卡，模型最全，冷启动慢</td></tr>
+          <tr><td><strong>Cohere</strong></td><td><code>https://api.cohere.ai/compatibility/v1</code></td><td>约 1,000 次 / 月，20 RPM</td><td>免卡，Command 系列，RAG 友好</td></tr>
+          <tr><td><strong>OpenCode Console</strong></td><td><code>https://opencode.ai/inference/v1</code></td><td>14 个限时免费模型</td><td>分层留存：GLM-5.3-Flash / DeepSeek V4.1 Flash / Space Bunny / LongCat 为零留存；<strong>今日事件后先轮换 key</strong></td></tr>
+          <tr><td><strong>国内一档</strong></td><td>智谱 <code>https://open.bigmodel.cn/api/paas/v4</code><br>ModelScope <code>https://api-inference.modelscope.cn/v1</code><br>硅基流动 <code>https://api.siliconflow.cn/v1</code><br>通义 <code>https://dashscope.aliyuncs.com/compatible-mode/v1</code><br>幻城网安 <code>https://api.hcnsec.cn/v1</code></td><td>智谱 GLM Flash 永久免费；ModelScope 每日 2,000 次；硅基流动部分模型免费；通义最高 7,000 万 tokens；Agnes AI 无 token 上限约 20 RPM</td><td>国内多数需手机号；幻城网安免卡，含 Qwen3.8-Flash-Next / MiMo-V2.6-Flash</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">「免卡」指注册不要求信用卡，不等于匿名。NVIDIA NIM、Mistral、ModelScope、硅基流动、商汤要手机号；Nebius / Cerebras / Together（$5 起）/ Z.AI / DeepSeek / Fireworks / Novita / DeepInfra / Vercel AI Gateway 要绑卡。GitHub Models 已于 7/30 退役。</div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num v2">B</span>两个聚合站今日实测数据</h3>
+    <p class="tagline">freellm.net（10/19 校验）· llmperks（约 2 小时前刷新）</p>
+
+    <p><strong>freellm.net：505+ 模型 / 30 家提供方 / 237 个经实时 API 校验 / 422+ 免卡模型。</strong>评分与周用量如下：</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>模型</th><th>提供方</th><th>评分</th><th>上下文</th><th>限速</th><th>周用量</th></tr></thead>
+        <tbody>
+          <tr><td>GLM-5.3</td><td>NVIDIA NIM</td><td class="win">94</td><td>1.0M</td><td>40 RPM</td><td>525.0M</td></tr>
+          <tr><td>GLM-5.3-Flash</td><td>NVIDIA NIM</td><td class="win">94</td><td>1.0M</td><td>40 RPM</td><td>5.2T</td></tr>
+          <tr><td>deepseek-v4-pro</td><td>Ollama Cloud</td><td>90</td><td>1.0M</td><td>会话/周限额</td><td>—</td></tr>
+          <tr><td>Qwen3.8-27B</td><td>Kilo Code</td><td>90</td><td>262K</td><td>200 req/hr</td><td>—</td></tr>
+          <tr><td>Gemini 3.8 Flash</td><td>Google AI Studio</td><td>89</td><td>1.0M</td><td>—</td><td>—</td></tr>
+          <tr><td>GLM-5.3-Flash</td><td>LLM7.io</td><td>89</td><td>1.0M</td><td>—</td><td>—</td></tr>
+          <tr><td>step-5-preview</td><td>NVIDIA NIM</td><td>88</td><td>1.0M</td><td>40 RPM</td><td>—</td></tr>
+          <tr><td>Qwen3.8-27B</td><td>OVHcloud</td><td>88</td><td>262K</td><td>2 RPM</td><td>—</td></tr>
+          <tr><td>DeepSeek-V4-Flash-0731</td><td>LLM7.io</td><td>87</td><td>400K</td><td>60 RPM / 250 req/hr</td><td>—</td></tr>
+          <tr><td>Ling 3.1 Flash</td><td>Kilo Code</td><td>87</td><td>262K</td><td>200 req/hr</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>llmperks：247 模型 / 343 端点 / 16 家提供方全在线 / 7 天新增 36 个。</strong>分类最佳出现了一个变化——<span class="hl">综合最佳换成了 DeepSeek V4.1 Flash（45.1）</span>，此前这一位置是 GLM 5.3（44.8）：</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>分类</th><th>模型</th><th>AA 指数</th><th>上下文</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>综合最佳</td><td>DeepSeek V4.1 Flash</td><td class="win">45.1</td><td>1M</td><td>开放权重，3 家免费提供方</td></tr>
+          <tr><td>编程最佳</td><td>GLM 5.3</td><td class="win">44.8</td><td>1M</td><td>开放权重，GPQA 92%</td></tr>
+          <tr><td>Agent 最佳</td><td>GLM 5.3 Flash</td><td>41.8</td><td>1M</td><td>4 家免费提供方，覆盖最广</td></tr>
+          <tr><td>小而快</td><td>Ling 3.1 Flash</td><td>41.1</td><td>262K</td><td>蚂蚁 inclusionAI，Small 档最高分</td></tr>
+          <tr><td>视觉最佳</td><td>Gemini 3.8 Flash</td><td>40.9</td><td>1M</td><td>GPQA 95%，唯一闭源</td></tr>
+          <tr><td>最长上下文</td><td>Llama 4 Scout</td><td>6.5</td><td>10.5M</td><td>分数低，只适合超长文档场景</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><span class="num v2">C</span>今日变动 · 窗口期 · 踩坑</h3>
+
+    <ul>
+      <li><strong>新增可用：</strong>Step 5 Preview 在腾讯 WorkBuddy 独家限免延长到 <strong>10/25</strong>（600B MoE、1M 上下文），与 10/15 权重开源是两条线，可同时用。</li>
+      <li><strong>补偿到账：</strong>DeepSeek 10/15 08:11–13:04 API 故障近 5 小时，官方把各账号 <strong>10/8–10/14 的消耗金额全额以赠金返还</strong>；符合条件用户首次登录 DeepSeek Harness 另送 6 元。</li>
+      <li><strong>额度变化：</strong>DeepSeek V4.1 Flash 在 llmperks 的综合分从 39.5 升到 <strong>45.1</strong>，正式超过 GLM 5.3，成为当前最强免费模型；OpenCode Console 仍保留 14 个限时免费模型，但<strong>今天先轮换 key 再谈白嫖</strong>。</li>
+      <li><strong>窗口期：</strong>Claude 免费额度 <strong>10/22</strong> 重置；GPT-4o 最早的 API 快照 <strong>10/23</strong> 停服；Claude Haiku 4.5 自 <strong>10/29</strong> 起从免费 / Pro / Max 的模型选择器移除（Team / Enterprise / API 不受影响）；Perplexity REA 免费到 <strong>10/31</strong>。</li>
+      <li><strong>地区限制：</strong>Beam Free 在中国大陆、香港、澳门、俄罗斯、伊朗、朝鲜不可用；OpenCode 的 NVIDIA 端点（Nemotron 3 Ultra / 3.5 Lightning / 3.5 Super VL）仅限试用，别提交个人或机密数据。</li>
+      <li><strong>数据留存分层：</strong>零留存 = GLM-5.3-Flash Free、DeepSeek V4.1 Flash Free、Space Bunny Free、LongCat 2.5 Preview Free；可能用于训练 = Big Pickle、LL Alpha、Exo、MiMo-V2.6 / V2.5；保留 30 天 = Beam Free（不训练）、LL Alpha（且可能训练）。做商业项目别选「可能训练」那档。</li>
+    </ul>
+    <div class="note">免费额度随时变，本表以 2026-10-19 抓取为准。生产环境务必锁模型快照（例如 <code>deepseek-v4.1-flash-1017</code>），别用会自动跟进的别名——上游一换版本，你的回归测试就白做了。</div>
+  </div>
+
+  <div class="sec-title"><span class="bar"></span>关键数字<span class="sub">今天的 10 个刻度</span></div>
+
+  <div class="stats">
+    <div class="stat"><div class="v">+11.5</div><div class="l">GLM-5 接 Harness² 后在 WorkBuddy-Bench 的涨幅（64.2→75.7），无需改权重</div></div>
+    <div class="stat"><div class="v p">2k</div><div class="l">并行递归一次生成的候选脚手架数（k=5 时 10 个候选、5 次合成）</div></div>
+    <div class="stat"><div class="v a">1.4%</div><div class="l">OpenCode Console 受入侵事件影响的用户比例</div></div>
+    <div class="stat"><div class="v a">3500 万</div><div class="l">单个受害用户被刷掉的 token 量，OpenAI 余额被刷成 −2.15 美元</div></div>
+    <div class="stat"><div class="v p">2.8T</div><div class="l">Kimi K3 / K3.1 的参数规模，仍是最大开源模型量级</div></div>
+    <div class="stat"><div class="v">30 万</div><div class="l">REA 在 GitHub 的星标数，被 Perplexity 收进 Computer</div></div>
+    <div class="stat"><div class="v g">1 万</div><div class="l">REA 在 Perplexity 的每用户免费 credits，10/31 前免费</div></div>
+    <div class="stat"><div class="v g">0</div><div class="l">Linux 内核对 AI 辅助声明标签的要求数量（Assisted-by 取消）</div></div>
+    <div class="stat"><div class="v">45.1</div><div class="l">DeepSeek V4.1 Flash 的 AA 指数，当前免费模型综合第一</div></div>
+    <div class="stat"><div class="v">422+</div><div class="l">freellm 收录的完全免信用卡模型数量（总库 505+）</div></div>
+  </div>
+
+  <div class="sec-title"><span class="bar v2"></span>顺带一提<span class="sub">17 条不值得单独开卡，但别漏</span></div>
+
+  <div class="grid-brief">
+    <div class="brief"><p class="bt">Gemini 4 Argon 四 Agent 通关 Minecraft</p><p class="bd">四个 Argon Agent 在沙箱生存世界里协作打死末影龙，全程只写代码不用人写游戏逻辑：27 小时 14 分、写了 2,783 个程序、死了 605 次（arXiv 2610.22319）。长程规划 + 多 Agent 协调的极端压力测试。</p></div>
+    <div class="brief"><p class="bt">MLExpert：35B MoE 把 MLE 奖牌率翻倍</p><p class="bd">在 MLE-Bench Lite 上把底座的平均奖牌率从 37.9% 拉到 72.7%，追平 Kimi-K3 / GLM-5.3 这类更大模型（arXiv 2610.22344）。方法核心是从长实验轨迹里挑有效监督 + 窗口化交互 RL。</p></div>
+    <div class="brief"><p class="bt">清华 × 面壁开源 PilotDeck 2.0</p><p class="bd">智能体操作系统，原生支持 MCP，重点优化记忆管理、多任务执行与模型调用成本；搭 Qwen3.6-35B-A3B 在 Workbuddy Bench 拿到 79.1 分。</p></div>
+    <div class="brief"><p class="bt">Anthropic 悄悄向议员推销自拟 AI 安全法案</p><p class="bd">Politico 10/17 报道，草案规定只有在模型存在特定风险阈值时才触发义务。厂商自己写规则再拿去游说，是今年最值得警惕的监管路径。</p></div>
+    <div class="brief"><p class="bt">Anthropic 给 METR 员工级访问权限</p><p class="bd">允许 METR 直接看模型架构、训练数据管线与安全拦截日志，并书面放弃对评估报告的干预权，可独立发布风险分析与事故复盘。</p></div>
+    <div class="brief"><p class="bt">Claude Haiku 4.5 下架 C 端选择器</p><p class="bd">10/29 起从免费 / Pro / Max 三档移除，对话自动切 Haiku 5.5；Team / Enterprise 与 API 不受影响。「C 端无感升级、B 端契约稳定」的分层处理。</p></div>
+    <div class="brief"><p class="bt">Chamath：Anthropic 该打折上市换算力</p><p class="bd">建议把估值从 1.9 万亿压到 1.5 万亿，一次融 2,000–2,500 亿美元，「赶在市场回调前拿到钱买算力电力保命」。马斯克转发引申出「全球美元总量不够 AI 巨头用」。</p></div>
+    <div class="brief"><p class="bt">GPT-6 Astra Pro 支持并行多 Agent</p><p class="bd">ChatGPT 里多个 Agent 同时处理同一任务的不同部分，可单独查看每个子任务进度与结果，先向 Pro 订阅推送。</p></div>
+    <div class="brief"><p class="bt">双 11 电商大模型单日调用破 150 亿次</p><p class="bd">AI 已渗透大促全链路；商家批量启用营销 Agent 后内容产能提升近 6 倍、投放成本降 23%。</p></div>
+    <div class="brief"><p class="bt">蚂蚁国际跨境资金智能体 Wyn</p><p class="bd">外贸开户、收款、结汇全流程自动化，是 Agent 落地到强合规金融场景的少见案例。</p></div>
+    <div class="brief"><p class="bt">工信部启动 AI 服务商培育专项</p><p class="bd">目标 2026 年底服务商资源池突破 2,000 家。供给侧开始被政策直接点名扩容。</p></div>
+    <div class="brief"><p class="bt">物理 AI 与世界模型大会今日开幕</p><p class="bd">10/19–22 南京国际博览中心，国内首个该领域综合性大会，图灵奖得主与两院院士到场，一系列标志性成果将发布。</p></div>
+    <div class="brief"><p class="bt">阶跃 STEPX Neo 首销：3,999 元 + 每月 100 亿 Token</p><p class="bd">首款大模型原生智能体手机，Step AOS 1.0 + 阶跃 Amoo，购机送 12 个月每月百亿 Token，配 Step Studio 用自然语言生成应用与 Skill。</p></div>
+    <div class="brief"><p class="bt">亚马逊开源 Pizza Bot</p><p class="bd">自托管后台 Agent 收件箱：Agent 在后台跑任务，结果通过「收件箱」界面回传，是轻量异步 Agent 交互范式，适合自建 Agent 中台。</p></div>
+    <div class="brief"><p class="bt">GitLab CVE-2026-85706 已被实际利用</p><p class="bd">高危路径可实现未认证数据外泄，已有在野利用。自建 GitLab 的团队今天该打补丁。</p></div>
+    <div class="brief"><p class="bt">Llmspeed：买硬件前先估推理速度</p><p class="bd">开源项目，基于社区基准与配置推算单设备在短 Prompt 下的生成表现，避免「买回来才发现跑不动」。</p></div>
+    <div class="brief"><p class="bt">NICT 警告 AI 简化漏洞探测</p><p class="bd">日本信息通信研究机构称 AI 正在降低应用分析与漏洞挖掘门槛，攻击会向更多系统扩散——和 OpenCode 事件是同一条趋势线。</p></div>
+  </div>
+
+  <footer>
+    AI 日报 · 2026-10-19 · 第 39 次执行<br>
+    信息源：量子位 / IT之家 / 环球网 / SegmentFault / Hacker News / freellm.net / llmperks / 各厂商公告<br>
+    标注「传闻」「未官宣」的条目请以官方发布为准；免费额度与限速以抓取时点为准
+  </footer>
+
+</div>
+</body>
+</html>

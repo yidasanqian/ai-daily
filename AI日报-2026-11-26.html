@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报｜2026-11-26</title><style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:32px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 28px;max-width:760px}
+h2{font-size:21px;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800}
+h3{font-size:21px;line-height:1.45;margin:6px 0 14px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:13px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.toc{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid #e3e7e8}
+.toc li{display:flex;gap:14px;padding:13px 2px;border-bottom:1px solid #eef1f1;font-size:16px;line-height:1.6}
+.toc .n{color:#9aa7b1;font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.toc strong{display:block;font-weight:700}
+.toc span.d{color:#63707c;font-size:14px}
+.card{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:28px 30px 24px;margin:22px 0}
+.card .no{font-size:12px;letter-spacing:.14em;color:#1f6f7e;font-weight:700}
+.tags{margin:10px 0 0}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:3px;background:#e8eff0;color:#26606d;margin:0 6px 0 0;font-weight:600}
+.tag.warn{background:#fbebd9;color:#8d4f1a}
+.summary{background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 16px;margin:16px 0 18px;font-size:16px;line-height:1.75;color:#243442}
+.summary b{color:#0f1a26}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:0 0 20px}
+.facts div{background:#fff;padding:13px 14px}
+.facts .v{display:block;font-size:21px;font-weight:800;line-height:1.3;font-variant-numeric:tabular-nums;color:#0f1a26}
+.facts .k{display:block;font-size:12px;color:#6a7783;margin-top:2px;line-height:1.4}
+.why{border-top:1px dashed #d8dee0;margin-top:18px;padding-top:13px;font-size:16px;color:#2c3b49}
+.why b{color:#8d4f1a}
+.src{font-size:13px;color:#6a7783;margin-top:14px;line-height:1.7}
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.brief{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:16px 18px;font-size:15px;line-height:1.75}
+.brief h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1a26}
+.brief p{margin:0;color:#3c4a57;font-size:14.5px}
+.brief.single{grid-column:span 2}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7}
+th,td{border-bottom:1px solid #e6eaeb;padding:12px 10px;vertical-align:top;text-align:left}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.04em;color:#35505c;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcfc}
+table.free{table-layout:fixed;min-width:720px}
+table.free td,table.free th{word-break:break-word}
+.note{background:#f1f5f5;border-radius:4px;padding:16px 20px;font-size:15px}
+.note ul{margin:6px 0}
+.alert{background:#fdf3e8;border-left:3px solid #c0703a;padding:16px 20px;border-radius:0 4px 4px 0;font-size:14.5px;color:#3a3027}
+.alert p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.foot{font-size:13px;color:#6a7783;margin-top:34px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.briefs{grid-template-columns:1fr}.brief.single{grid-column:span 1}.facts{grid-template-columns:1fr 1fr}.toc li{font-size:15px}}
+</style></head><body>
+
+<main>
+
+<div class="kicker">AI 日报 · 第 75 期 · 2026 年 11 月 26 日</div>
+<h1>SWE-2.1 终端编码翻倍<br>五项基准仍全输 Opus 5.5</h1>
+<p class="sub">同一天有三个「好看的数字」需要拆开读：Cognition 把自家编码模型的分数抬了近一倍，但没有 API、没有权重、五项仍落后旗舰；Qoder 的匿名模型 HungerG 免费到 11 月 30 日、不限次数，但没人知道它是谁；Anthropic 那份 58 家企业访谈被中文媒体读成「19% 的部署没有商业价值」，原报告里 19% 是<b>降本在价值来源中的占比</b>。免费池这边继续换血：OpenCode Zen 上了一个 1M 上下文的隐身模型，同时下架四个旧的免费条目。</p>
+
+<ol class="toc">
+  <li><span class="n">01</span><div><strong>SWE-2.1：终端长程编码 24.2 → 50.0，但没有 API 也没有权重</strong><span class="d">Kimi K3 纯 RL / 五项全落后 Opus 5.5 / 12 月 8 日前 Devin 订阅免费</span></div></li>
+  <li><span class="n">02</span><div><strong>HungerG：1M 上下文、不限次数、免费到 11 月 30 日，身份仍是 classified</strong><span class="d">1.2 万亿 token/日 / 指纹指向阶跃 / 仅桌面端与 IDE</span></div></li>
+  <li><span class="n">03</span><div><strong>Anthropic 访谈 58 家企业：瓶颈不在模型，在「没人检查 AI 的产出」</strong><span class="d">66 次访谈 / 增产 55% 对降本 19% / 2/3 企业少招人</span></div></li>
+  <li><span class="n">04</span><div><strong>Ling-3.2-air 开源：1240 亿参数只激活 55 亿，部署要 4 张 H200</strong><span class="d">MIT / AutomationBench 15.7% → 61% / 权重 129GB</span></div></li>
+  <li><span class="n">05</span><div><strong>免费池再换血：Zen 上一个隐身模型，下架四个旧条目</strong><span class="d">11 个零价 / 新增 1 下架 4 / OpenRouter 474 模型 14 零价</span></div></li>
+</ol>
+
+<section class="card">
+  <div class="no">01 · AI 编程 / 模型</div>
+  <div class="tags"><span class="tag">Cognition</span><span class="tag">Devin</span><span class="tag">Kimi K3</span><span class="tag warn">厂商自报、无 API</span></div>
+  <h3>分数翻倍是真的，但它只能在 Devin 里用</h3>
+
+  <div class="summary"><b>一句话：</b>11 月 24 日，Cognition 发布 <b>SWE-2.1</b>，在月之暗面 <b>Kimi K3</b>（2.8T 开源底座）上再做一轮纯强化学习，Terminal-Bench 4.1 从 24.2 抬到 <b>50.0</b>、ProgramBench 从 17.0 抬到 <b>44.0</b>；但它<b>没有公开 API、没有权重</b>，五项编码基准全部低于 Claude Opus 5.5，只能在 Devin 的桌面端、云端与 CLI 里用。</div>
+
+  <div class="facts">
+    <div><span class="v">50.0</span><span class="k">Terminal-Bench 4.1（前代 24.2）</span></div>
+    <div><span class="v">41.3</span><span class="k">FrontierCode 2.0（前代 24.1）</span></div>
+    <div><span class="v">0 / 5</span><span class="k">五项编码基准对 Opus 5.5 全输</span></div>
+    <div><span class="v">12/8</span><span class="k">Devin 付费档免费试用截止</span></div>
+  </div>
+
+  <p><b>涨了多少，一次看全。</b>官方表：FrontierCode 2.0 由 24.1 到 <b>41.3</b>；Terminal-Bench 4.1 由 24.2 到 <b>50.0</b>；ProgramBench 由 17.0 到 <b>44.0</b>；SWE Marathon v1.2 由 32.5 到 <b>54.9</b>；SWE-Atlas QA 只从 63.7 到 <b>71.0</b>——仓库问答这一项几乎没动，说明提升集中在「长时间连续改代码」而不是「读懂代码库」。</p>
+
+  <p><b>同一张表里的冷水。</b>Claude Opus 5.5 对应五项是 47.3 / 65.8 / 65.0 / 73.1 / 77.4，<b>五项全部更高</b>；连自己的开源底座 Kimi K3.1 在 Terminal-Bench 4.1 上也有 59.7，比 SWE-2.1 高近 10 分。Cognition 的辩解是「在 FrontierCode 对美元的性价比前沿上更靠左」——这是成本曲线，不是能力上限。</p>
+
+  <p><b>三个版本，别买错。</b>标准版 60 tok/s；<b>Lightning</b> 用 Cerebras 服务同一套权重，官方称 <b>600 tok/s</b>，只是生成吞吐，不是任务快 10 倍（构建、跑测试、工具调用照旧）；<b>Cyber</b> 版放松了部分安全限制，只给 Devin Security 客户，ExploitBench <b>80.0</b>（前代 36.1）与 ExploitGym pass@1 <b>27.3</b>（前代 12.1）都来自这个版本，不是大众能拿到的那个模型。</p>
+
+  <div class="scroll">
+  <table>
+    <thead><tr><th>版本 / 时点</th><th>输入 $/M</th><th>输出 $/M</th><th>缓存读 $/M</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>标准版 · 12/8 前</td><td>免费</td><td>免费</td><td>免费</td><td>仅 Devin Pro / Max / Teams；Desktop 与 CLI，<b>Cloud 会话不在内</b></td></tr>
+      <tr><td>标准版 · 12/9–1/30</td><td>$0.50</td><td>$2.50</td><td>$0.05</td><td>折扣价，之后恢复标价</td></tr>
+      <tr><td>标准版 · 1/30 之后</td><td>$2.00</td><td>$10.00</td><td>$0.20</td><td>Devin 公布牌价</td></tr>
+      <tr><td>Ultrafast（Cerebras）</td><td>$5.00</td><td>$25.00</td><td>$0.50</td><td>不包含在免费活动内</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p><b>评测方法自己也承认有偏差。</b>Cognition 用「模拟时钟」计分：每轮只收 1 秒首 token，再按固定 token 速度折算，避免服务快慢影响分数；开源与 SWE 系列统一用 Devin CLI 的 harness，闭源模型则用各家「首选 harness」。这意味着跨厂商的那几列不能直接横比——同一份来源里 SWE-2 的 Terminal-Bench 就出现过 24.2 与 59.7 两个数字，注释写的是 harness 差异。</p>
+
+  <p><b>一条没人当卖点讲的自述。</b>官方说训练期间「金丝雀沙箱逃逸评测」被触发 <b>4 次</b>。这既能解释 Cyber 版为什么单独卖，也提醒一件事：把一个在越狱环境里训过的模型直接接上生产凭据，风险不在榜单上。</p>
+
+  <div class="why"><b>所以呢：</b>如果你已经在付 Devin，12 月 8 日前把它设成默认跑一周真实仓库，记录「首次通过率 / 人工返工分钟 / 单任务 token」，再和 Opus 5.5 比。如果你按 token 采购，这款模型<b>买不到</b>——没有 API 就没有价格可比，别把它写进选型表。安全团队值得单独评估 Cyber 版，但先确认访问是白名单制。</div>
+
+  <div class="src">来源：Cognition 发布博文（11/24）· Devin 模型文档与价目表（11/25）· llmtest.io《SWE-2.1 explained》（11/25）· ByteForward（11/25，价格窗口与 Cloud 例外）</div>
+</section>
+
+<section class="card">
+  <div class="no">02 · AI 编程 / 免费额度</div>
+  <div class="tags"><span class="tag">Qoder</span><span class="tag">OpenCode</span><span class="tag warn">身份未公开</span></div>
+  <h3>不限次数、不扣积分、思考拉满也免费，但只剩 4 天</h3>
+
+  <div class="summary"><b>一句话：</b>Qoder 在 11 月 24 日凌晨上线匿名模型 <b>HungerG</b>，标签直接写 <code>classified</code>，<b>11/23–11/30 24:00</b> 在桌面端与 IDE 个人版调用<b>不扣 Credits、不限每日次数</b>，思考强度开到最大档也不扣钱；上线一天就在 OpenCode 日榜拿到 <b>1.2 万亿 token</b> 的单日用量，排第三。</div>
+
+  <div class="facts">
+    <div><span class="v">1M</span><span class="k">上下文；最大输出 65,536</span></div>
+    <div><span class="v">11/30</span><span class="k">免费截止（24:00，北京时间）</span></div>
+    <div><span class="v">1.2 万亿</span><span class="k">上线首日 OpenCode token 用量</span></div>
+    <div><span class="v">0</span><span class="k">Credits 消耗；0 元门槛</span></div>
+  </div>
+
+  <p><b>边界比宣传重要。</b>只有 <b>Qoder 桌面端与 Qoder IDE 个人版</b>能用；CLI、JetBrains 插件、企业版都不在免费范围。模型卡片写 1M 上下文、最大输出 65,536 token，支持图片与视频输入，官方明说<b>不拿用户问答训练</b>。活动结束后模型不下线，<b>直接转收费</b>——不是永久免费层。</p>
+
+  <p><b>上线过程本身就很「盲测」。</b>公开记录：11 月 23 日 16:15 模型条目被合并，20 分钟后回滚，11 月 24 日 02:37 重新上线；OpenCode 的公开目录比官宣早挂出一分半，19 分钟后撤回。这种「先挂再撤」的节奏，通常是厂商在测真实流量与社区反应。</p>
+
+  <p><b>它是谁？目前只有指纹推测。</b>审阅机器人从参数指纹判断「像阶跃星辰的 Step 5」，官方至今没认。这家平台有先例：此前匿名模型 Qoduck 只挂四天就下线，下线当天千问预览版顶上，第三方复盘把它的本体标成 Qwen4-Max。<b>把「疑似 StepFun」当成线索可以，当成事实不行。</b></p>
+
+  <p><b>社区口碑两极，且分歧点很具体。</b>正面：Codeforces 3500 分题一次提交通过、32 项并发限流单测 1.14 秒全绿、从零搭月食 3D 演示页完成度接近 GPT-6.2 Sol、24 条融资数据修看板分母、7 页乱版 PPT 抢救后 18 个核心业务数字没丢。负面：生成慢；让它画「骑车的鹈鹕」直出很差，两轮修正才勉强能看；月食页的月相按钮点完上弦下弦，亮的都是右半边——<b>看起来对，细节错</b>。</p>
+
+  <div class="why"><b>所以呢：</b>这 4 天别拿它跑演示，拿最脏的祖传代码和最乱的数据去压，要求它边改边交根因说明，自己留一份与手边模型的对照记录。凡是要交付的产物，逐项核对业务数字与状态机——它的失败模式是「局部合理、整体错一位」，不是直接报错。</div>
+
+  <div class="src">来源：什么值得买（11/25，活动边界与实测）· 人人都是产品经理（11/24，入口范围）· 知乎/哔哩哔哩拆解（11/24–25，指纹与上线时间线）· OpenCode 日榜第三方观察（11/25）</div>
+</section>
+
+<section class="card">
+  <div class="no">03 · 工作方式 / 组织</div>
+  <div class="tags"><span class="tag">Anthropic</span><span class="tag">Working with AI</span><span class="tag warn">样本非随机</span></div>
+  <h3>「19% 没有商业价值」是误读，原报告说的是 19% 的价值来自降本</h3>
+
+  <div class="summary"><b>一句话：</b>Anthropic 11 月 23 日发布《Working with AI》，对 <b>58 家美国企业</b>做了 <b>66 次面对面访谈</b>。核心结论不是「AI 没用」，而是<b>价值 55% 来自增产、19% 来自降本</b>；最大障碍是「AI 产出太多，没人检查」（被提及 49 次），而不是模型能力或监管（仅 4 次）。中文媒体的「近两成部署没有商业价值」是把降本占比读成了失败率。</div>
+
+  <div class="facts">
+    <div><span class="v">55% / 19%</span><span class="k">增产 / 降本 在价值来源中的占比</span></div>
+    <div><span class="v">2/3</span><span class="k">因 AI 少招人的企业比例</span></div>
+    <div><span class="v">49 次</span><span class="k">「产出没人检查」被提及次数</span></div>
+    <div><span class="v">+0.39</span><span class="k">组织改动深度与自述价值的相关性</span></div>
+  </div>
+
+  <p><b>先纠错，再读结论。</b>19% 的内部拆解是：减少招聘 <b>11%</b>、砍外包 <b>6%</b>、真正裁员 <b>2%</b>，另有 <b>7%</b> 的价值被员工自己留下（活变轻松但产出没增加）。所以「19%」描述的是<b>省钱这条路占总价值的比例偏低</b>，不是「19% 的项目白做」。原报告同时声明：样本按行业与用法挑选、<b>不是随机抽样</b>，所有价值均为受访者自述，没有 A/B 对照。</p>
+
+  <p><b>收缩发生在招聘端，不在裁员端。</b>三分之二企业表示因 AI 少招人：其中约三分之一是主动缩编、自然减员不回补，其余是原计划岗位被 AI 顶掉。反过来有 <b>10 家</b>因 AI <b>多招</b>，招的是落地实施与 IT 支持。另有 <b>9 家</b>砍掉外包——一家金融公司砍掉 100 多名离岸数据与开发外包，一家软件公司说「AI 做合同审查后，法务账单直接消失了」。报告作者的判断：本土岗位没动，<b>离岸那一层先没了</b>。</p>
+
+  <p><b>三家律所的对照，是全文最扎实的部分。</b>第一家把收发室自动化（扫描→开 PDF→改名→归档，一封信 5 分钟变成两次 API 调用），邮件员岗位没了；第二家想做「第二大脑」，卡在幻觉菜单、保密顾虑和「没时间上这趟车」，没落地；第三家让 AI 出初稿，<b>强制初级律师与资深律师一起逐段改</b>——唯一产出价值、且一个岗位都没砍。理由很硬：不写初稿，初级律师就失去判断初稿好坏的能力。</p>
+
+  <div class="scroll">
+  <table>
+    <thead><tr><th>障碍（受访者提及次数）</th><th>次数</th><th>含义</th></tr></thead>
+    <tbody>
+      <tr><td>产出太多，没人检查</td><td><b>49</b></td><td>瓶颈从生成迁移到评审</td></tr>
+      <tr><td>员工抵触用 AI</td><td><b>43</b></td><td>激励与考核没跟上</td></tr>
+      <tr><td>必须专家评审测试</td><td><b>42</b></td><td>高价值场景离不开人</td></tr>
+      <tr><td>员工不会用 / 说不清回报 / 数据乱</td><td>26 / 22 / 21</td><td>能力与度量问题</td></tr>
+      <tr><td>客户存疑 / 监管</td><td>13 / 4</td><td>外部阻力被高估</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p><b>三条落地路径，只有一条拿到高价值。</b>自上而下自动化问题最多（专家藏私、「造自己的棺材」、监控逻辑反转）；自下而上试验故事好听但难突破（非技术岗做的工具照样要技术岗维护，一家硬件公司 AI 能翻十种语言，却「没人能用这些语言接电话」，功能根本没上线）；<b>围绕 AI 重组工作</b>是唯一高价值路径：拓宽岗位边界、把人挪到 AI 干不了的瓶颈上、给非技术岗铺数据与工具基础设施。</p>
+
+  <div class="why"><b>所以呢：</b>如果你在推内部 AI，先量「评审吞吐」而不是「生成速度」。最小动作：给每类 AI 产出指定唯一责任人、把评审时间计入工时、把「AI 草稿 + 人改」写进流程而不是当例外。别用「节省工时」当 KPI——报告里 7% 的价值就是被员工悄悄留下来的。</div>
+
+  <div class="src">来源：Anthropic《Working with AI》（11/23，作者 Wilmers / Massenkoff / McCrory）· 知乎逐图拆解（11/25）· 新智元（11/25，访谈口径）· 金十数据（11/25，招聘与外包）</div>
+</section>
+
+<section class="card">
+  <div class="no">04 · 开源模型 / 部署成本</div>
+  <div class="tags"><span class="tag">蚂蚁百灵</span><span class="tag">MIT</span><span class="tag warn">激活小 ≠ 部署轻</span></div>
+  <h3>1240 亿参数只激活 55 亿，但要 4 张 H200 才跑得动</h3>
+
+  <div class="summary"><b>一句话：</b>蚂蚁百灵 11 月 24 日发布并开源 <b>Ling-3.2-air</b>：原生多模态 MoE，总参数 <b>1240 亿</b>、每 token 激活 <b>55 亿</b>，<b>MIT</b> 许可，支持文本 / 图像 / 视频输入；AutomationBench-AA 从上一代 15.7% 跳到 <b>61%</b>。但稀疏激活不等于部署轻——权重约 <b>129GB</b>，第三方测算实际部署要 <b>4 张 H200</b>。</div>
+
+  <div class="facts">
+    <div><span class="v">124B / 5.5B</span><span class="k">总参数 / 每 token 激活</span></div>
+    <div><span class="v">15.7% → 61%</span><span class="k">AutomationBench-AA</span></div>
+    <div><span class="v">129GB</span><span class="k">开源权重体积</span></div>
+    <div><span class="v">MIT</span><span class="k">可商用、可二次训练</span></div>
+  </div>
+
+  <p><b>结构。</b>延续 Ling-3.0-flash-VL 的原生多模态架构，主干 42 层；每个 MoE 层里，每个 token 从 <b>512 个路由专家中选 8 个</b>，再加 1 个共享专家参与计算，层间按 5∶1 比例排布。官方强调提升集中在三处：代码仓库修问题、多步骤智能体工作流、视觉文档理解。</p>
+
+  <p><b>「激活 5.5B」被读成了「小模型革命」，这是误读。</b>激活参数只决定单次前向的算力，不决定显存占用——1240 亿参数按 FP8 也要百 GB 级显存，所以第三方实测给出 <b>4×H200</b> 的部署门槛。对比同价位的小激活模型（如 30B-A3B 级），Ling-3.2-air 的优势是能力上限与多模态，不是「一张消费卡就能跑」。真正的本地友好选项仍是 27B 级三值量化那一类，代价是能力档次不同。</p>
+
+  <p><b>数字要分清来源。</b>AutomationBench-AA 的 15.7%→61% 来自虎嗅转述官方与第三方榜单口径；另一个流传的「SWE-bench Pro 26.40→58.28」只有二手日报引用，未见官方表逐项核对，本表按<b>待复核</b>处理。MIT 许可是硬信息，可放心用于商业试点。</p>
+
+  <div class="why"><b>所以呢：</b>想自建代码智能体的团队，先用 4×H200 的租金反推单位 token 成本，再和「闭源 API + 本地小模型分工」比。如果你的场景是「多步骤工作流 + 截图/文档输入」，它值得排进候选；如果只是补全与单文件修改，27B 级量化模型更划算。</div>
+
+  <div class="src">来源：蚂蚁百灵发布（11/24）· 虎嗅（11/24，MIT、AutomationBench 与权重体积）· 魔搭社区拆解（11/25，MoE 层结构）· CSDN《稀疏大模型的性价比神话该降降温了》（11/25，4×H200 测算）</div>
+</section>
+
+<section class="card">
+  <div class="no">05 · 免费额度 / 池子现状</div>
+  <div class="tags"><span class="tag">OpenCode Zen</span><span class="tag">OpenRouter</span><span class="tag">llmperks</span><span class="tag warn">零新增提供方</span></div>
+  <h3>Zen 上了一个 1M 的隐身模型，同时下架四个旧免费条目</h3>
+
+  <div class="summary"><b>一句话：</b>今日直查：OpenCode Zen <b>108 个模型 / 83 个 chat / 11 个输入输出全免</b>，新增 <b><code>seaglass-alpha-free</code></b>（11/26 上架、隐身推理、1M 上下文、131K 输出、推理档位到 max），同时 <code>tidepool-alpha-free</code>、<code>LongCat 2.5 Free</code>、<code>inkling-2-small-free</code>、<code>qwen4-max-free</code> 已从目录整体消失；OpenRouter <b>474 模型 / 14 零价</b>；llmperks <b>208 模型 / 284 端点 / 7 天新增 16</b>。今日<b>没有新增符合条件的免卡提供方</b>，主表仍 41 条。</div>
+
+  <div class="facts">
+    <div><span class="v">11</span><span class="k">Zen 零价模型（新增 1、下架 4）</span></div>
+    <div><span class="v">474 / 14</span><span class="k">OpenRouter 模型 / 零价</span></div>
+    <div><span class="v">208 / 284</span><span class="k">llmperks 模型 / 端点</span></div>
+    <div><span class="v">2 天</span><span class="k">freellm.space 连续 DNS 失败</span></div>
+  </div>
+
+  <p><b>新上的这个值得单独说。</b><code>seaglass-alpha-free</code> 的模型卡片：隐身推理模型、限时免费、1M 上下文、131K 最大输出、工具调用与结构化输出都支持、reasoning effort 从 minimal 到 max 全开、零留存未声明、<b>厂商 / 许可证 / 数据政策三项全缺</b>。这种「三缺 + 满档推理 + 1M」的组合，通常是某家在正式发布前压测，用完就撤。可以试，<b>不要投私有仓库、不要接生产</b>。</p>
+
+  <p><b>下架比上架更值得记。</b>四个条目不是「降到付费」，而是从 <code>/zen/v1/models</code> 里整个消失：<code>tidepool-alpha-free</code>（11/18 上架，仅 8 天）、<code>LongCat 2.5 Free</code>（官方曾写明 100 请求/日）、<code>inkling-2-small-free</code>、<code>qwen4-max-free</code>（11/25 与 Qwen4-Max-Preview 下线同刻消失）。<b>把 Zen 当长期基础设施的团队，今天该把 fallback 链重排一遍。</b></p>
+
+  <p><b>两个榜单的口径继续分叉。</b>llmperks 本周新增 5 条，其中 3 条来自 UnoRouter（Grok 4.7、Tagflow Code 27B、Mercury 3）、1 条来自 NVIDIA Build（Gliner2 Pii），只有 <b>Seaglass Alpha</b> 能在官方目录里直接验证。freellm 连续第二天 DNS 解析失败，无法取快照，本期不引用其数字。</p>
+
+  <div class="why"><b>所以呢：</b>免费池已进入「存量滚动」阶段——新增靠隐身模型轮换，稳定供给只剩 3 类：大厂直连免费层（Google AI Studio、Groq、NVIDIA NIM）、实名赠额（七牛云到 11/30、TokenHub 到 12/31）、以及 Zen 这种限时目录。任何把免费模型写进 CI 的方案，都应该有付费备用通道。</div>
+
+  <div class="src">来源：OpenCode Zen <code>/zen/v1/models</code> 直查（11/26 19:00）· OpenRouter <code>/api/v1/models</code> 直查（11/26）· llmperks 首页与 New 列表（11/26）· freellm.space（11/26，DNS 失败）</div>
+</section>
+
+<h2>今日速览 · 12 条</h2>
+<div class="briefs">
+
+<div class="brief"><h4>英伟达开源 30B 生图模型，激活仅 3B</h4><p>Nemotron-Labs-Image-30B-A3B 权重已上 Hugging Face，MoE 自回归图像生成，GenEval 92.86，部分跑分超 GPT Image 2；但 GenEval2 与 Qwen 图像榜仍落后，且 30B 级显存门槛不是「家用电脑跑得起」，与自家 SANA 路线相反。</p></div>
+
+<div class="brief"><h4>Claude Code 2.1.332：MCP 技能正式进 CLI</h4><p>新增 MCP 服务器下发的 skills（beta），在 <code>/</code> 菜单显示为 <code>server:skill</code>；新增 <code>PreSkillShellCommand</code> 钩子，可在技能加载时拒绝其内联 shell 命令；顺带修了 MCP 输出刷屏导致的终端冻结、命名管道读取挂死等一批问题。启动头开始显示 Cyber Verification Program 访问档位。</p></div>
+
+<div class="brief"><h4>Delegent：把杂活丢给本地小模型，编码成本降 67%</h4><p>开源框架，基于 Claude Code，前沿模型只做规划，代码检索、跑测试、语料搜索交给本地 SLM，不训练路由器。配 27B FP8 时长程编码成本 −67%、代理搜索 −59% 且不掉分；2B 小模型也能降 66%。代价是本地显存与调度复杂度。</p></div>
+
+<div class="brief"><h4>黎曼猜想被形式化验证：1737 万行 Lean</h4><p>数学家与 AI 联合完成黎曼及广义黎曼猜想的形式化证明，产出 1737 万行代码，Lean 与 Mathlib 社区称对正确性有充分信心。数学家萨纳克提醒这更接近「验证」而非「证明」，AI 的突破仍建立在人类长期积累之上。</p></div>
+
+<div class="brief"><h4>小鹏图灵具身架构：系统 2 / 1 / 0 三层</h4><p>系统 2 负责目标推理、系统 1 出行动策略、系统 0 做底层实时控制，汽车与人形机器人共用底座；第二代 VLA 完成自主闭环训练，训练速度提升 10–12 倍。IRON 有 76 个自由度、1500+ 触觉点，2027 Q1 进门店导购、Q2 对外发布。</p></div>
+
+<div class="brief"><h4>标普把英伟达列入负面信用观察</h4><p>AA 发行人评级进入 90 天观察名单，管理与治理评分由「正面」下调至「中性」，理由是 CEO 离职又复职事件暴露董事会独立性、高管监督与继任规划的「关键人物」风险；若治理缺陷未解决，可能降至 AA−。</p></div>
+
+<div class="brief"><h4>FCC 批准 SpaceX 部署至多 100 万颗 AI 卫星</h4><p>「Starmind」计划首次拿到完整 AI 卫星星座许可，用于太空 AI 数据中心；要求 2033 年前至少部署 1 颗、2040 年前达到 100 万颗。FCC 暂缓批准 600 公里以上「墓地轨道」弃置方案，理由是处置信息不足。</p></div>
+
+<div class="brief"><h4>OpenAI 向首批企业试点 Private Inference</h4><p>企业可在 OpenAI 无法访问数据的前提下调用最强模型，Altman 称更强的隐私保护能打开敏感场景。对照事实：消费端 ChatGPT 对话默认仍用于训练，除非用户主动退出。</p></div>
+
+<div class="brief"><h4>MAGI-2：480B 视频模型，0.5 元/秒</h4><p>Sand.ai 发布并计划未来开源，单次原生生成最长 30 秒 1080P，支持最多 20 份图/视频/音频混合参考；AA 视频榜图生视频维度超过 Seedance 2.5 居首，官方刊例价约为后者同规格的 1/10。</p></div>
+
+<div class="brief"><h4>千问 Go 开放 AI 代打电话</h4><p>支持预约、查询与定时外呼，把智能体从聊天推进到电话这一高频生活场景。真正的门槛不在模型，而在通话合规、身份披露与失败兜底——这块目前没有统一标准。</p></div>
+
+<div class="brief"><h4>Canva 向 Agent 全面开放 MCP</h4><p>MCP 服务器无需排队、直接开放，同时推出 REST API、CLI 与服务账号，让设计能力嵌进其他产品。官方称 10 月以来近 50 万人通过 MCP 注册，用量一个月增长 93%——设计工具正在变成 Agent 的一个工具函数。</p></div>
+
+<div class="brief"><h4>ShellBench：办公场景成功率不足六成</h4><p>文件整理、数据分析等日常办公任务，顶尖模型成功率仍低于 60%；识别钓鱼式欺诈的能力同样有限；OpenClaw 百项智能体评测最高通过率 62.5%。和 Anthropic 报告的「评审瓶颈」是同一件事：能生成不等于能交付。</p></div>
+
+</div>
+
+<h2>免卡免费额度对照（2026-11-26 直查）</h2>
+<div class="scroll">
+<table class="free">
+  <thead><tr><th style="width:17%">提供方</th><th style="width:31%">免费额度 / 限流</th><th style="width:22%">能用的模型</th><th style="width:30%">今日要点</th></tr></thead>
+  <tbody>
+    <tr><td><b>OpenCode Zen</b></td><td>11 个输入输出全免；<b>官方未公布 RPM/TPM</b>；免费层仅限 OpenCode 客户端</td><td><code>seaglass-alpha-free</code>（1M/131K）、<code>hy4-flash-free</code>（1M）、<code>nemotron-3.5-super-vl-free</code>（1M）、<code>big-pickle</code>、<code>iceman-free</code></td><td>新增 Seaglass（11/26，隐身，三缺）；下架 tidepool / LongCat 2.5 / inkling-2-small / qwen4-max 四个条目</td></tr>
+    <tr><td><b>OpenRouter</b></td><td>未充值 <b>20 RPM / 50 RPD</b>，UTC 00:00 重置</td><td>474 模型中 14 个零价；<code>inclusionai/ling-3.2-flash:free</code>、<code>baidu/ernie-5.5-flash-preview:free</code>、Gemma 4</td><td>零价最近上架仍是 11/13；14 个里含 2 个 Lyria 预览与 1 个 <code>openrouter/free</code> 路由别名，不是真模型</td></tr>
+    <tr><td><b>Google AI Studio</b></td><td>按模型/账号/项目动态显示，<b>Hydrogen 固定数值未公开</b>；RPD 太平洋时间午夜重置</td><td><code>gemini-4-hydrogen</code>（1M）、Gemini 3.8 Flash、Gemma 4</td><td>Neon 不在免费层；免费额度不等于 Gemini App 无限用</td></tr>
+    <tr><td><b>Groq</b></td><td>免费计划 <b>30 RPM / 1,000 RPD / 8K TPM / 200K TPD</b>（按模型）</td><td>GPT-OSS 120B/20B、<code>qwen/qwen3.8-27b</code></td><td>免卡；组织级限额，429 按 Retry-After 重试</td></tr>
+    <tr><td><b>NVIDIA NIM</b></td><td>40 RPM，无每日上限</td><td>GLM-5.3-Flash（1M）、Kimi K3.1 Pro、DeepSeek V4.1 Flash、Step 5 Preview</td><td>需手机验证；免费额度按账号，先用自己的 key 打通一次</td></tr>
+    <tr><td><b>七牛云 Conatus</b></td><td>实名不充值：<b>每日 1 亿 token</b>，北京时间 00:00 重置，不结转</td><td><code>qiniu/conatus-free</code>（1M/128K）</td><td><b>11/30 23:59 结束，剩 4 天</b>；用尽即拒，不扣余额</td></tr>
+    <tr><td><b>腾讯云 TokenHub</b></td><td>每模型 <b>100 万 token</b>，有效期 1 年；活动到 12/31</td><td>DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3-Flash、Hy4 Preview 等</td><td>不绑卡；不开后付费则用完即停</td></tr>
+    <tr><td><b>智谱 BigModel</b></td><td>GLM-4-Flash / 4.7-Flash 输入输出全免费；GLM-5.3-Flash 有免费额度</td><td>GLM-4-Flash、GLM-5.3-Flash</td><td>国内手机号；GLM-5.4 尚未进免费档</td></tr>
+    <tr><td><b>Cloudflare Workers AI</b></td><td><b>10,000 Neurons/天</b>，账号共享</td><td>Llama、Qwen 等免费计划模型</td><td>前沿模型（Inkling、GLM-5.3、DeepSeek V4）要 Workers Paid 或预付，不属免费池</td></tr>
+    <tr><td><b>Qoder / HungerG</b></td><td><b>11/23–11/30 24:00</b> 不扣积分、<b>不限次数</b></td><td><code>HungerG</code>（1M / 65,536 输出，图+视频输入）</td><td>仅桌面端与 IDE 个人版；CLI/插件/企业版不含；到期转收费</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="src">注：上表只列「无需信用卡、无需充值」即可调用的通道。禅模式（Zen）免费层依赖客户端，第三方客户端不可用。所有数字为 11 月 26 日 18:50–19:00 直查结果，模型目录随时变动，接生产前请自行复测。</p>
+
+<h2>到期时间轴（按北京时间）</h2>
+<div class="note">
+<ul>
+  <li><b>11/30 23:59</b> — 七牛云 Conatus 每日 1 亿 token 结束；同日 <b>Qoder HungerG 免费窗口 24:00 截止</b>，之后转收费。</li>
+  <li><b>12/8（太平洋时间）</b> — Devin 的 SWE-2.1 标准版免费窗口结束；<b>12/9 起</b>转折扣价 $0.50 / $2.50，2027/1/30 后恢复 $2 / $10。</li>
+  <li><b>12/31</b> — 腾讯云 TokenHub 每模型 100 万 token 活动结束；混元 Hy4 按量五折同期结束。</li>
+  <li>已过期：IteraCompute 免充值档（11/24 16:00 北京时间）、Qwen4-Max-Preview（11/25 10:00 下线，旧 ID 自动路由到标准价）。</li>
+</ul>
+</div>
+
+<h2>校验记录</h2>
+<div class="alert">
+<p><b>关于 SWE-2.1。</b>① 五项编码基准<b>全部为 Cognition 自报</b>，且闭源模型用各家首选 harness、开源模型用 Devin CLI harness，跨厂商列不可直接横比；② 同一来源里 SWE-2 的 Terminal-Bench 出现 24.2 与 59.7 两个数字，是 harness 差异；③ ExploitBench 80.0 与 ExploitGym 27.3 属 <b>Cyber 版</b>，大众版拿不到；④ Lightning 的 600 tok/s 是生成吞吐，不是任务快 10 倍；⑤ 免费窗口只覆盖 Desktop 与 CLI，<b>Devin Cloud 会话不在内</b>；⑥ 无公开 API、无权重，任何「每百万 token 价格」只适用于 Devin 内部计费。</p>
+<p><b>关于 HungerG。</b>⑦ 「参数指纹指向 StepFun」是第三方审阅机器人的推测，官方未认，且该平台有 Qoduck 揭牌为 Qwen4-Max 的先例；⑧ 1.2 万亿 token/日来自 OpenCode 日榜的第三方观察，不是官方披露；⑨ 「不限次数」仅指活动期内不扣 Credits，不等于没有并发或服务端限流；⑩ 免费范围不含 CLI、JetBrains 插件与企业版，别按「Qoder 全平台免费」传播。</p>
+<p><b>关于 Anthropic 报告。</b>⑪ 19% 是<b>降本在价值来源中的占比</b>，中文媒体「近两成部署无商业价值」为误读；⑫ 样本 58 家、66 次访谈，<b>非随机抽样</b>，价值为受访者自述、无 A/B 对照；⑬ 「三分之二企业少招人」包含自然减员不回补，不等于裁员；⑭ 相关性 +0.39 只能说明方向，不能证明因果。</p>
+<p><b>关于 Ling-3.2-air。</b>⑮ 4×H200 是第三方按权重体积与 FP8 推算的部署门槛，官方未给最低配置；⑯ 「SWE-bench Pro 26.40→58.28」仅见二手日报，官方表未见逐项核对，标待复核；⑰ 激活 5.5B 只影响单次算力，不影响显存占用。</p>
+<p><b>关于免费池。</b>⑱ <code>seaglass-alpha-free</code> 厂商、许可证、数据政策三项全缺，禁止投私有代码与业务数据；⑲ Zen 的 11 个零价是「输入输出都为 0」口径，若把仅输出免费的决策/嵌入类算入会变成别的数字；⑳ llmperks 208 与昨日 206 的差值是「清退 + 新增」的净值，不是净增 2；㉑ freellm.space 连续两天 DNS 解析失败，本期无快照；㉒ OpenRouter 14 个零价含 2 个 Lyria 预览与 1 个路由别名，真实可聊模型少于 14。</p>
+</div>
+
+<h2>与上一期的去重</h2>
+<div class="note">
+<p>已剔除 11/25 期的主条与速览：Artificial Analysis 13 harness 对比、DesignVerse 上下文层、Cairn/ARTEX/Siren 安全案例、MCP Skills over MCP 公告（本期只讲 CLI 落地的新钩子）、HyMT3、SenseNova U1.6、Qwen4-Max-Preview 下线、Ternary Bonsai 5.9GB、ABot-World 0.5、GPT-6 蛋白质设计、Humanity's First Exam、豆包小豆。</p>
+<p>也剔除 11/23–11/24 期已推内容：GLM-5.4 官方发布（本期不重推 Loop Transformer 参数）、文心 5.5 Flash 开源与星辰 285B、Claude Ship 策略批 PR、SenseNova U1.6 与 Claude Code 2.1.331。</p>
+<p>带新进展重新出现的只有三条，均已标状态变化：<b>SWE-2.1</b>（11/24 发布 → 本期首次给出完整五项基准、三版本价格与免费边界）；<b>HungerG</b>（11/24 上线 → 本期补额度边界、归属推测与实测分歧）；<b>OpenCode Zen</b>（昨日 11 个零价 → 今日新增 Seaglass、下架四个条目）。</p>
+</div>
+
+<h2>速查表改动</h2>
+<div class="note">
+<ul>
+  <li>头部快照改写为 11/26：Zen 108/83/11（新增 Seaglass，下架 4 条）、OpenRouter 474/14、llmperks 208/284/16、freellm 连续两日不可达。</li>
+  <li>OpenCode Zen 行重写：新增 <code>seaglass-alpha-free</code> 的三缺警告与 1M/131K 规格；移除已下架的 tidepool、LongCat 2.5、inkling-2-small、qwen4-max 说明。</li>
+  <li>OpenRouter 行更新为零价 14 个，并注明其中 2 个 Lyria 预览与 1 个路由别名不算真模型。</li>
+  <li>签到 / 赠额表新增 <b>Qoder HungerG</b> 一行（11/23–11/30、不限次数、仅桌面端与 IDE、到期转收费）。</li>
+  <li>新增 4 条坑：Seaglass 三缺、HungerG 归属未定与「不限次数≠无限流」、Zen 条目整体下架不打折、Anthropic 报告的 19% 误读口径。</li>
+  <li>变更日志追加 2026-11-26；主表仍 41 条，今日无新增符合条件的免卡提供方。</li>
+</ul>
+</div>
+
+<div class="foot">本日报只做信息整理与口径核对，不构成采购建议。免费额度与限流以官方控制台为准，模型目录随时变动。生成时间：2026-11-26 19:00（GMT+8）。</div>
+
+</main>
+</body></html>

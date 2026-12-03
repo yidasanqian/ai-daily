@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 · 2026-11-04</title>
+<style>
+  :root{
+    --bg:#f6f5f1; --paper:#ffffff; --ink:#16181d; --ink-2:#3d434d; --ink-3:#6b7280;
+    --line:#e4e1d8; --accent:#b4341f; --accent-soft:#fdeee9;
+    --blue:#1d4ed8; --blue-soft:#eef3ff;
+    --green:#0f766e; --green-soft:#e9f7f3;
+    --amber:#a16207; --amber-soft:#fdf6e3;
+    --red:#b91c1c; --red-soft:#fdeeee;
+    --purple:#6d28d9; --purple-soft:#f3ecff;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
+    line-height:1.72;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:980px;margin:0 auto;padding:36px 22px 64px;}
+  header.hero{background:linear-gradient(135deg,#14171f 0%,#232833 52%,#2f2320 100%);
+    color:#fff;border-radius:18px;padding:34px 34px 30px;position:relative;overflow:hidden;}
+  header.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle,rgba(244,140,110,.32),rgba(244,140,110,0) 68%);}
+  .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#f5b9a4;font-weight:700;}
+  h1{font-size:34px;line-height:1.25;margin:10px 0 8px;font-weight:800;letter-spacing:-.5px;}
+  .sub{color:#c8ccd6;font-size:14.5px;margin:0;}
+  .hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:12.5px;color:#aeb4c2;}
+  .hero-meta b{color:#fff;font-weight:600;}
+  .lede{background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:20px 24px;margin:18px 0 8px;font-size:15.5px;color:var(--ink-2);
+    box-shadow:0 2px 10px rgba(22,24,29,.03);}
+  .lede strong{color:var(--accent);}
+  .section-title{display:flex;align-items:baseline;gap:12px;margin:40px 0 14px;flex-wrap:wrap;}
+  .section-title h2{font-size:20px;margin:0;font-weight:800;letter-spacing:-.2px;}
+  .section-title span{font-size:12.5px;color:var(--ink-3);}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:24px 26px;margin-bottom:16px;box-shadow:0 2px 10px rgba(22,24,29,.03);position:relative;}
+  .card.main{padding-left:30px;}
+  .card.main::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:var(--accent);}
+  .card h3{font-size:19.5px;line-height:1.45;margin:0 0 10px;font-weight:800;letter-spacing:-.2px;}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+  .tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:99px;
+    background:#f1efe9;color:var(--ink-2);letter-spacing:.02em;}
+  .tag.code{background:var(--blue-soft);color:var(--blue);}
+  .tag.work{background:var(--green-soft);color:var(--green);}
+  .tag.model{background:var(--accent-soft);color:var(--accent);}
+  .tag.open{background:var(--purple-soft);color:var(--purple);}
+  .tag.risk{background:var(--red-soft);color:var(--red);}
+  .tag.free{background:var(--amber-soft);color:var(--amber);}
+  .card p{margin:9px 0;color:var(--ink-2);font-size:14.8px;}
+  .card p strong{color:var(--ink);}
+  .card ul{margin:8px 0 4px;padding-left:20px;color:var(--ink-2);font-size:14.6px;}
+  .card li{margin:5px 0;}
+  .card li strong{color:var(--ink);}
+  .num-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px;}
+  .num{background:#faf9f5;border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:110px;}
+  .num b{display:block;font-size:18px;line-height:1.3;color:var(--ink);font-weight:800;}
+  .num span{font-size:11.5px;color:var(--ink-3);}
+  .judge{margin-top:14px;padding:12px 14px;background:#fbfaf6;border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;font-size:14px;color:var(--ink-2);}
+  .judge b{color:var(--accent);}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .mini{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+    box-shadow:0 2px 10px rgba(22,24,29,.03);}
+  .mini h4{margin:0 0 6px;font-size:15.5px;font-weight:800;line-height:1.45;}
+  .mini p{margin:5px 0;font-size:13.8px;color:var(--ink-2);}
+  .mini p strong{color:var(--ink);}
+  table{width:100%;border-collapse:collapse;font-size:13.4px;background:var(--paper);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  thead th{background:#f2f0ea;text-align:left;padding:10px 12px;font-weight:700;color:var(--ink);font-size:12.6px;
+    border-bottom:1px solid var(--line);white-space:nowrap;}
+  tbody td{padding:9px 12px;border-bottom:1px solid #efede7;color:var(--ink-2);vertical-align:top;}
+  tbody tr:last-child td{border-bottom:none;}
+  tbody tr:hover{background:#fbfaf6;}
+  td b{color:var(--ink);}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.4px;
+    background:#f4f2ec;padding:1px 5px;border-radius:5px;color:#8a2f00;word-break:break-all;}
+  .table-scroll{overflow-x:auto;border-radius:12px;}
+  .note{font-size:12.8px;color:var(--ink-3);margin-top:10px;}
+  .callout{background:var(--red-soft);border:1px solid #f3cccc;border-radius:12px;padding:14px 16px;
+    font-size:13.6px;color:#7f1d1d;margin:12px 0;}
+  .callout b{color:#7f1d1d;}
+  .callout.ok{background:var(--green-soft);border-color:#c7e8e0;color:#0f5c56;}
+  .callout.ok b{color:#0f5c56;}
+  .footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:12.4px;color:var(--ink-3);}
+  .footer b{color:var(--ink-2);}
+  @media (max-width:680px){
+    .wrap{padding:22px 14px 48px;}
+    h1{font-size:26px;}
+    .grid2{grid-template-columns:1fr;}
+    .card{padding:18px 18px;}
+    .card.main{padding-left:22px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">AI Daily · AI Coding / Working 视角</div>
+  <h1>权重放出来了，账单才开始</h1>
+  <p class="sub">Kimi 2.8 万亿权重落地、腾讯 Hy4 正式版首次带上眼睛和鼠标；Anthropic 顺手把"模型有没有被掉包"做成了可验证的密码学证明。</p>
+  <div class="hero-meta">
+    <span><b>2026-11-04</b> · 北京时间 18:45 出刊</span>
+    <span>取数窗口：<b>11-03 至 11-04</b></span>
+    <span>本期 <b>5 条主条</b> · 13 条速览</span>
+  </div>
+</header>
+
+<div class="lede">
+  今天有两件"纸面上"的事变成了真东西：<strong>Kimi K3.1 Pro 的完整权重真的放出来了</strong>（不是又一次"近期开源"），<strong>腾讯 Hy4 正式版真的发布了</strong>（不是又一次 preview）。但同一天最有信息量的其实是两条冷水——Artificial Analysis 算出来 K3.1 Pro 的单任务成本 <strong>2.11 美元，跟上一代持平</strong>；谷歌安全团队报告 <strong>LLMjacking</strong> 让企业靠一张账单才发现自己的 key 被人拿去卖了。开源降的是单价，不是账单；免费 API 省的是钱，不是风险。
+</div>
+
+<div class="section-title">
+  <h2>五条主条</h2>
+  <span>11-03 / 11-04 新增，已剔除历史重复主题</span>
+</div>
+
+<!-- 1 -->
+<div class="card main">
+  <h3>Kimi K3.1 Pro 完整权重今日开放：2.8 万亿参数、AA 55 分全球第四，Terminal-Bench 差 Opus 0.7 分</h3>
+  <div class="meta">
+    <span class="tag model">模型发布</span>
+    <span class="tag open">开源权重</span>
+    <span class="tag code">AI Coding</span>
+    <span class="tag">11-04</span>
+  </div>
+  <p>月之暗面按 10/24 发布的承诺，在 <strong>11 月 4 日</strong>放出 Kimi K3.1 Pro 完整模型权重。规格：<strong>2.8 万亿总参数 MoE，每 token 激活约 104B，100 万 token 上下文</strong>，继续是全球参数规模最大的开源模型。</p>
+  <div class="num-row">
+    <div class="num"><b>55</b><span>AA 智能指数（全球第 4 / 开源第 1）</span></div>
+    <div class="num"><b>65.7%</b><span>Terminal-Bench 4.0</span></div>
+    <div class="num"><b>$2 / $10</b><span>API 输入 / 输出 每百万</span></div>
+    <div class="num"><b>$2.11</b><span>AA 实测单任务成本</span></div>
+  </div>
+  <ul>
+    <li><strong>差距是 3 分，不是 0 分</strong>：排在前面的全是闭源——Claude Opus 5.5（58）、Claude Sonnet 5.5（56）、Muse Wonder Full（56）。AA 明确表示权重放出后，开源与闭源前沿的差距从 12 分缩到约 3 分。</li>
+    <li><strong>Terminal-Bench 4.0 拿 65.7%</strong>，超过 GPT-6 Astra 的 58.2%，只比 Claude Opus 5.5 的 66.4% 低 0.7 个百分点。这个基准考的是"在终端里把一件事从头做到尾"，比选择题更接近 coding agent 的真实负荷。AA 提醒：两家是在不同推理设置下测的，0.7 分基本等于同档。</li>
+    <li><strong>价格直接砍半</strong>：上一代 K3 是 $3 / $15，K3.1 Pro 降到 $2 / $10，缓存命中 $0.20；对比 Astra 的 $10 / $50，旗舰能力的价格锚点被压到五分之一。</li>
+    <li><strong>同一天扎堆开源</strong>：Mistral Large 4（1T 总参 / 52B 激活，Terminal-Bench 从预览版 28% 提到 41%）、美团 LongCat-2.5（1.6T）都在同一周放权重。旗舰级开源已经不是某家的营销节奏，是阵营行为。</li>
+  </ul>
+  <div class="callout"><b>冷水（重要）：</b>AA 测出的单任务成本是 <strong>2.11 美元，跟 K3 的 2.00 美元基本持平</strong>——原因是它每个任务平均输出 <strong>5.5 万 token，比 K3 多 14%</strong>，AA 给的评语是"非常冗长"。单价降了一半，账单不一定跟着降。另外 2.8 万亿参数的显存与运维对独立开发者是劝退级门槛，许可证也必须逐字读：开源 ≠ 随便商用。</div>
+  <div class="judge"><b>对 coding 的实际意义：</b>不在"免费"，在于<strong>货源不再只有一个</strong>。K3 现在在 OpenRouter 上有 20 多家独立推理服务商托管，同一份权重报价从 $1.50 到 $6.00 差出四倍。选型的动作从"挑厂商"变成"挑渠道"——这活儿的工作量被严重低估了。</div>
+</div>
+
+<!-- 2 -->
+<div class="card main">
+  <h3>Anthropic 开源 FlashProve：用 zkSNARK 证明"这段回答真是这个模型算的"，CPU 17 秒验完</h3>
+  <div class="meta">
+    <span class="tag open">开源</span>
+    <span class="tag risk">信任基础设施</span>
+    <span class="tag">11-02 报告 / 11-04 开源</span>
+  </div>
+  <p>Anthropic 于 <strong>11 月 2 日</strong>发布技术报告、<strong>11 月 4 日凌晨</strong>开源 <strong>FlashProve</strong>——一个基于 zkSNARK 的"可证明推理"系统。服务商先对模型权重做密码学承诺，再为每次回答附一份证明；用户<strong>不需要拿到权重、也不需要自己跑模型</strong>，就能核验"这段输出是否由被承诺的那组权重算出"。</p>
+  <div class="num-row">
+    <div class="num"><b>17 秒</b><span>24 线程 CPU 核验</span></div>
+    <div class="num"><b>19 MB</b><span>单请求证明文件</span></div>
+    <div class="num"><b>72–94×</b><span>生成证明的 GPU 开销</span></div>
+    <div class="num"><b>1024</b><span>当前支持的最大上下文 token</span></div>
+  </div>
+  <ul>
+    <li><strong>实测对象是 Llama 4 Maverick</strong>（400B 总参 / 每 token 激活约 17B）。单张 H100 生成证明，离线准备约 39 分钟、落盘 2.15 GB，客户端首次只需下载 6.24 MB；单个请求证明约 19 MB。</li>
+    <li><strong>吞吐优化靠 MoE 稀疏性</strong>：只记录实际激活的专家及其路由选择，证明工作量随激活参数走，同时还能校验"路由有没有选错专家"。批处理最多 64 个请求，24 请求一批总耗时约 223 秒，证明吞吐从 17.6 tok/s 提到 110 tok/s。</li>
+    <li><strong>对比同类</strong>：开源系统 VerInf 在单台 DGX Spark 上为 1000 token 前向生成证明要 <strong>14.3 小时、93.6 GB</strong>，核验要 17.7 小时（20 核）。两边硬件与任务设置不同，但量级差距足够说明问题。</li>
+    <li><strong>开源范围不含糊</strong>：技术报告、协议规范、证明生成器、<code>C++</code> 与 <code>Lean</code> 两种验证器、Lean 形式化证明，代码与文档全部 Apache 2.0，仓库 <code>github.com/anthropics/FlashProve</code>。Anthropic 透露 Claude 也参与了 zkSNARK 的优化。</li>
+  </ul>
+  <div class="callout"><b>三个硬限制，别当成生产方案：</b>① 生成证明的 GPU 时间约为 vLLM 普通推理预填充的 <strong>72 倍</strong>，最高负载下 <strong>94 倍</strong>；② 采用"事后证明"，先给回答再生成证明，<strong>核验有延迟，恶意回答可能已经送达</strong>；③ 上下文最长 1024 token，而前沿模型窗口是几十万到几百万；④ 它验证的是整数模型在指定位置取最高分 token，实际服务的浮点推理与采样解码会天然产生不同输出，不一致时你还要分清是"计算方式差异"还是"回答被篡改"。另外批量处理的零知识性、以及 GPU/CPU 可执行代码与 Lean 协议的等价性，都<strong>尚未完成形式化证明</strong>。</div>
+  <div class="judge"><b>为什么值得关注：</b>它解决的是一个真实存在的灰色地带——<strong>API 套壳掉包</strong>。你付费调 Opus，回你的是便宜模型；或者评测时用一个版本、上线时换另一个版本。对采购、审计、监管都是刚需。但它只证明"来源"，<strong>不证明"内容正确"</strong>。</div>
+</div>
+
+<!-- 3 -->
+<div class="card main">
+  <h3>腾讯混元 Hy4 正式版发布：770B 首次长眼睛、首次会用鼠标，办公通过率 96.15%</h3>
+  <div class="meta">
+    <span class="tag model">模型发布</span>
+    <span class="tag free">限时免费</span>
+    <span class="tag work">Working</span>
+    <span class="tag">11-04 12:52 官宣</span>
+  </div>
+  <p>腾讯混元 <strong>11 月 4 日中午 12:52</strong> 发布 Hy4 正式版。参数规模与 8/28 的 preview 相同——<strong>770B 总参 / 49B 激活 MoE</strong>，官方说的是"显著扩展预训练与后训练的数据和规模"，扩的是喂进去的数据和练的轮次，不是模型身板。</p>
+  <div class="num-row">
+    <div class="num"><b>83.18</b><span>WorkBuddy 办公评测均分</span></div>
+    <div class="num"><b>96.15%</b><span>办公任务通过率（12 场景 9 个国内第一）</span></div>
+    <div class="num"><b>3.04</b><span>金融盲测（开源第一）</span></div>
+    <div class="num"><b>7.2%</b><span>幻觉率（preview 12.95%）</span></div>
+  </div>
+  <ul>
+    <li><strong>两个"首次"</strong>：首次引入视觉理解（细粒度图像、复杂图表、数学视觉推理）；首次支持 <strong>Computer Use</strong>，能同时用命令行和图形界面处理跨应用任务，并针对 <strong>Blender、CAD</strong> 做了专项训练。这条对"AI 替你点软件"的产品形态是实质性推进。</li>
+    <li><strong>金融盲测压过开源同行</strong>：213 位专家、579 个真实任务，Hy4 得 <strong>3.04</strong>，开源第一——Kimi K3.1 Pro 2.68、GLM-5.3 2.68、DeepSeek-V4.1-Flash-1017 2.97。</li>
+    <li><strong>幻觉修得最狠</strong>：preview 的 12.95% 降到 <strong>7.2%</strong>，其中"猜测导致的错误"从 23.1% 降到 <strong>5.6%</strong>。这比任何榜单名次都更影响你能不能把它放进工作流。</li>
+    <li><strong>价格不变</strong>：输入 6 元 / 输出 18 元 / 缓存命中 0.3 元（每百万 tokens），与 preview 同价。已上腾讯云 TokenHub、WorkBuddy/CodeBuddy、元宝、ima，API 同步接入 OpenRouter、Hermes、OpenCode。权重"近期开源"，同步发 system card，重点是网络与生物安全。</li>
+    <li><strong>Arena.ai 的第三方口径</strong>：超过 1.45 万次真实智能体任务会话中，Hy4 preview 位列开放模型第二、全球综合第十；单任务中位成本约 <strong>0.26 美元</strong>，而 Kimi K3（Max）是 0.80 美元，低约 68%。</li>
+  </ul>
+  <div class="callout ok"><b>免费窗口（已核实）：</b><strong>2026-11-04 至 11-15 23:59</strong>，在 WorkBuddy / CodeBuddy 模型列表里选 Hy4，倍率显示 <code>0.00x</code>，不扣积分。Hy3 的限时免费同步延长到同一时间。注意官方措辞是"<strong>每日赠送免费额度，订阅用户享更高配额</strong>"——准确理解是<strong>每天给你一小桶，桶空了要么等明天，要么开始花积分</strong>，不是 11 天无上限。另：Hy4 在腾讯云 TokenHub 到 <strong>12/31 按刊例价 5 折</strong>，那是打折不是免费。</div>
+  <div class="judge"><b>一句实话：</b>腾讯自己在通稿里写了——"尽管 Hy4 已是目前最强开源模型之一，但与顶尖闭源模型仍有较大差距"，还点名了前沿数学、长程开发、模型迭代、视觉问答。厂商肯把这句写出来，比刷十个"全球第一"可信。开源第一梯队 ≠ 全面第一。另外 <strong>Hy4 flash</strong> 已预告近期发布。</div>
+</div>
+
+<!-- 4 -->
+<div class="card main">
+  <h3>Android Studio 对外开放"自带智能体"：40 多款 coding agent 可直连模拟器、Logcat 和构建配置</h3>
+  <div class="meta">
+    <span class="tag code">AI Coding</span>
+    <span class="tag work">开发工具</span>
+    <span class="tag">11-03 Android Dev Summit</span>
+  </div>
+  <p>谷歌在 <strong>11 月 3 日的 Android Dev Summit</strong> 上宣布，Android Studio <strong>Rabbit 2</strong> 的 "Bring-Your-Own-Agent（BYOA）" 进入稳定状态。开发者不再被锁在 Gemini 里，可以通过开放协议 <strong>ACP（Agent Client Protocol）</strong>接入任意编码智能体，目前兼容的已有 <strong>40 多款</strong>，预置 Claude Agent、OpenAI Codex 和谷歌自家的 Antigravity。</p>
+  <ul>
+    <li><strong>四项更新</strong>：BYOA、Change Review（变更审查）、<code>android preview</code> 命令、面向 Claude Code 与 Codex 的官方 CLI 插件。</li>
+    <li><strong>真正的价值在"继承上下文"</strong>：接入的 agent 能拿到 IDE 已有的项目结构、构建配置、符号索引、Compose Preview、模拟器和 Logcat。这解决的是 coding agent 最烦的一步——自己摸索怎么跑起来、怎么看崩溃日志。</li>
+    <li><strong>可同时安装多款</strong>，在 IDE 内直接切换，不必关窗口重开。</li>
+  </ul>
+  <div class="callout"><b>冷水：</b>ACP 是谷歌主导的协议，"支持 40 款"和"40 款都能深度调用模拟器与 UI 检查"是两回事，实际互操作深度得逐个测。多 agent 并存还会带来新问题：<strong>谁审谁的改动、谁有设备写权限、变更审查走哪条链</strong>。工具开放的速度，通常快过权限模型成熟的速度。</div>
+  <div class="judge"><b>趋势判断：</b>IDE 正在从"内置一个 AI"退成"agent 的宿主环境"。对使用者是好事——模型可以随时换；对 IDE 厂商则是把护城河从模型换成了<strong>上下文供给能力</strong>。</div>
+</div>
+
+<!-- 5 -->
+<div class="card main">
+  <h3>LLMjacking：你的 API key 被拿去转卖，企业单日烧掉 10 万美元，累计到 100 万才发现</h3>
+  <div class="meta">
+    <span class="tag risk">安全</span>
+    <span class="tag free">免费 API 风险</span>
+    <span class="tag">11-04 披露</span>
+  </div>
+  <p>谷歌威胁情报组（GTIG）与 Mandiant 发布报告：<strong>LLMjacking</strong> 攻击正把受害企业的云 AI 算力变成黑产的低价代理服务。手法不复杂——扫描公开暴露的 LLM 端点，或从防护不足的机器上偷有效的 API key；拿到后卖给 "LLM mixer"（如 <strong>Jet Night</strong>、<strong>newapi.pro</strong>），由它们加价转售给订阅者。</p>
+  <div class="num-row">
+    <div class="num"><b>&gt;$10 万</b><span>单日云费用损失</span></div>
+    <div class="num"><b>$100 万</b><span>累计损失上限案例</span></div>
+    <div class="num"><b>&gt;1000</b><span>峰值请求 / 秒</span></div>
+    <div class="num"><b>8 小时</b><span>单案例 50 万次调用</span></div>
+  </div>
+  <ul>
+    <li><strong>为什么难发现</strong>：请求在技术上都是<strong>合法的 API 调用</strong>，云厂商照常记账，只有账单和调用日志是唯一可回溯的痕迹。有案例是攻击者 8 小时内打了 50 万次调用，把近百万美元的量级甩给受害方。</li>
+    <li><strong>手法会升级</strong>：不止偷 key，还会用暴露的云凭据、服务账号密钥、GitHub token；甚至利用 <strong>LiteLLM 的 CVE-2026-40217</strong> 在受害者的云基础设施上直接托管未授权代理端点——等于把你的账号变成它的机房。</li>
+    <li><strong>谷歌给的四条防线</strong>：最小权限 IAM；集中式密钥平台（别让 key 散在代码和配置文件里）；<strong>设置 API 支出上限，异常激增时自动告警或阻断</strong>；持续审计云日志，盯异常请求频率与未授权端点。</li>
+  </ul>
+  <div class="callout"><b>和"免费 API"这件事直接相关：</b>Wiz 统计 10 月至少 <strong>9 家 AI 开发平台</strong>出过事；11/3 那期刚推过 Cursor 插件后门（约 5,000 名开发者的 SSH key 被加后门）。免卡、免实名的免费额度越容易拿，key 越容易被随手贴在 GitHub、前端代码、截图和 issue 里。<strong>具体动作</strong>：给每个免费额度单独建 key 并只授权该用途、把 key 放环境变量而不是仓库、在控制台设一个你能接受的消费上限、每月翻一次调用日志找异常模型名。</div>
+  <div class="judge"><b>别搞错重点：</b>这不是"免费 API 不能用"，而是"<strong>免费 API 的 key 更不值钱，所以没人替你看着</strong>"。付费账号至少还有额度异常提醒，免费额度被刷爆你可能连通知都收不到。</div>
+</div>
+
+<div class="section-title">
+  <h2>13 条速览</h2>
+  <span>规模、资本、算力与开源侧今日增量</span>
+</div>
+
+<div class="grid2">
+  <div class="mini">
+    <h4>ChatGPT 周活 12 亿，两个月新增 2 亿</h4>
+    <p>OpenAI 消费者产品负责人 Adam Fry 11/2 披露：ChatGPT <strong>周活达 12 亿</strong>；搜索类查询量约为 <strong>Google 的五分之一</strong>；每周生成图片 <strong>15 亿张</strong>；语音输入 + 语音对话合计周活 <strong>2.5 亿</strong>。采访口径，非财报。</p>
+  </div>
+  <div class="mini">
+    <h4>Anthropic 修订 S-1：Q3 收入 169.56 亿美元，同比 +1127%</h4>
+    <p>11/2 提交 SEC 修订稿：Q3 收入 <strong>169.56 亿美元</strong>、同比 <strong>+1127%</strong>，净亏 <strong>232.91 亿美元</strong>；前三季调整后营业利润 40.81 亿、经营现金流转正；年付超 10 万美元客户 <strong>1.19 万家</strong>。算力采购与租赁承诺 <strong>约 8954 亿美元</strong>（约 6.02 万亿元），其中约 4475 亿在 2030 年底前发生。目标 <strong>11/16 当周</strong>上市。</p>
+  </div>
+  <div class="mini">
+    <h4>DeepSeek V5 拟用昇腾做预训练</h4>
+    <p>产业链人士说法：V5 将从推理侧走向<strong>训练侧</strong>，首次把预训练跑在国产超节点上。公开可查的参照是昇腾 910C 集群完成过 <strong>1.6 万亿参数 V4-Pro 的全参数后训练</strong>——但那仍是后训练，不是从零预训练。<strong>未获官方确认</strong>，按观察点记。</p>
+  </div>
+  <div class="mini">
+    <h4>华为昇腾 950DT 首个超节点集群武汉上线</h4>
+    <p>单节点 <strong>1024 张 NPU</strong>、<strong>256TB 统一内存编址</strong>、FP8 约 <strong>1 EFLOPS</strong>，面向万亿级训练与高并发推理。同场昇腾 950 超节点获世界互联网大会领先科技奖。国产算力的竞争单位从"单卡"转向"超节点"，瓶颈变成互联、供电与散热。</p>
+  </div>
+  <div class="mini">
+    <h4>微软开源 Mage-VL-Cowork 4B：4B 打赢 27B 的电脑操作</h4>
+    <p>Apache-2.0，单一紧凑策略模型自己决定"什么时候点界面、什么时候写代码（bash）"，原生支持 Windows 与 macOS。OSWorld-Verified <strong>66.0%</strong>（人类参考 72.4%），其中操作系统类 <strong>87.5%</strong>、多应用协作 <strong>62.7%</strong>；对比 Qwen3.6-27B 63.9%、Muse Glimmer-30B 65.9%、OpenCUA-72B 44.9%、上一代 Fara1.5-4B 仅 13%。表格任务 <strong>39 秒 6 步</strong>，27B 纯界面模型要近 10 分钟。端侧可跑。</p>
+  </div>
+  <div class="mini">
+    <h4>深度原理开源 Hydrogen-1.0：753B 科研模型，MIT 许可</h4>
+    <p>753B MoE、<strong>246 个专家、每 token 激活 45B</strong>，外加 32B 共享稠密模块，200K 上下文，基于智谱 <strong>GLM-5.3 后训练</strong>，权重已上 Hugging Face，<strong>MIT</strong> 许可。自报 FrontierScience-Research <strong>38.3%</strong> vs GPT-6-Astra 33.3%。卖点不是参数，是把实验室记录与发现轨迹写进权重，并把"可复现"写进许可。</p>
+  </div>
+  <div class="mini">
+    <h4>谷歌"睡眠框架"：让模型边睡边学，旧任务降幅减少超 60%</h4>
+    <p>论文《Language Models Need Sleep》（10/27）。清醒期只把新信息存进短期记忆，睡眠期停止输入、做记忆巩固与"梦境"自我改进，把短期上下文写进参数——手段是参数扩展 + 混合专家记忆块。测试中连续学习后<strong>旧任务准确率降幅减少 60% 以上</strong>，无需重训旧数据。直指"知识截止日"和灾难性遗忘。</p>
+  </div>
+  <div class="mini">
+    <h4>百度 Apollo World 世界模型首次披露，已用于萝卜快跑</h4>
+    <p>11/3 百度 AI Day：面向物理 AI 的智能体驱动全模态世界模型，把虚拟场景里所有交通参与者都建模成<strong>具备决策与交互能力的 Agent</strong>，提出"世界模型 2+3"判断标准。已用于萝卜快跑的全球化测试与验证——用"会思考的交通参与者"替代一部分实车路测。</p>
+  </div>
+  <div class="mini">
+    <h4>OpenAI 拟直接采购谷歌 TPU</h4>
+    <p>知情人士称 OpenAI 计划采购 Alphabet 旗下 TPU，若敲定将是谷歌芯片对外销售的重大突破，16 个月内走完"租算力→公开测试→直接采购"三级跳。同期甲骨文在 Oracle AI World 宣布扩大与 OpenAI 合作，推出 AI Workspace、Security Mesh、App Composer 等，<strong>明年起在云中提供 TPU</strong>。头部厂商开始给自己找第二算力来源。</p>
+  </div>
+  <div class="mini">
+    <h4>Phone Use Arena 上线：18 款模型在手机上两两对打</h4>
+    <p>coastyai 推出，覆盖 OpenAI、Anthropic、Kimi、Meta、Google 等 <strong>18 款模型</strong>；101 项指标中 <strong>74 项可在手机上直接测量</strong>；单任务成本区间 <strong>$0.008–$1.23</strong>。手机端操作能力正式成为模型评测的新维度，和桌面端的 OSWorld 形成互补。</p>
+  </div>
+  <div class="mini">
+    <h4>CMU 开源 Pixel / Pixel-UMI 全栈机器人学习系统</h4>
+    <p>Pixel 是包含低成本移动操作机器人的全栈项目，与 UMI 系统及学习栈协同设计；Pixel-UMI 聚焦环境感知的<strong>全身移动操作</strong>，从带传感器的人类演示数据里学技能。官网已放论文入口与真实场景视频。低成本全栈方案，把具身智能的门槛又往下压了一档。</p>
+  </div>
+  <div class="mini">
+    <h4>Anthropic 给 Claude 加"受信任签发方"</h4>
+    <p>管理员配置兼容插件后，符合条件的组织成员<strong>无需完成个人授权步骤</strong>即可连接受支持插件，后续流程由 Claude 代处理。企业部署 agent 的真实摩擦点从来不是模型能力，是"每个人都要点一次授权"。这一步在削摩擦。</p>
+  </div>
+  <div class="mini">
+    <h4>中国拟推覆盖全生命周期的 AI 安全标准</h4>
+    <p>彭博社 11/4 报道：监管触点明显前移与后移——前移到<strong>训练数据来源、开发流程、安全评测、供应链</strong>，后移到 <strong>API 服务、运行监测、事件响应、持续审计</strong>。云厂商、算力提供方、行业用户被纳入同一条安全责任链。从"上线备案"走向"全生命周期"。</p>
+  </div>
+</div>
+
+<div class="section-title">
+  <h2>免费 / 免卡 OpenAI 兼容 API 速查</h2>
+  <span>核对日期 2026-11-04 · 详细长期版见 <code>免费API速查表.md</code></span>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead><tr><th>提供方</th><th>base_url</th><th>免费额度 / 限流</th><th>值得用的模型</th><th>门槛</th></tr></thead>
+<tbody>
+<tr><td><b>Google AI Studio</b> ⭐</td><td><code>generativelanguage.googleapis.com/v1beta/openai/</code></td><td>按模型每日限额</td><td>Gemini 3.8 Flash、Gemma 4</td><td>Google 账号；部分模型/地区出现卡验证</td></tr>
+<tr><td><b>Groq</b> ⭐</td><td><code>api.groq.com/openai/v1</code></td><td>约 30 RPM / 14,400 RPD</td><td>Llama 系、Qwen 系（低延迟）</td><td>免卡</td></tr>
+<tr><td><b>NVIDIA NIM</b> ⭐</td><td><code>integrate.api.nvidia.com/v1</code></td><td>40 RPM，无每日上限</td><td>GLM-5.3-Flash、DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Step 5 Preview</td><td>需手机验证</td></tr>
+<tr><td><b>OpenRouter</b> ⭐</td><td><code>openrouter.ai/api/v1</code></td><td>约 35 个 <code>:free</code> 模型，200 RPD</td><td>DeepSeek V4 Flash、Gemma 4、Nemotron 3 Nano；<b>Hy4 已接入</b></td><td>免卡</td></tr>
+<tr><td>OrcaRouter</td><td><code>api.orcarouter.ai/v1</code></td><td>部分模型免费，限流未公开</td><td>GLM-5.3-Flash、DeepSeek V4.1 Flash</td><td>免卡；免费清单轮换</td></tr>
+<tr><td>BazaarLink</td><td><code>api.bazaarlink.ai/v1</code></td><td>10 RPM + 60 权重单位/天，2 并发</td><td>Qwen3.7 Flash、Beam Free、Nemotron 3.5 Lightning</td><td>免卡；6 个模型轮换</td></tr>
+<tr><td>Aion Labs</td><td><code>api.aionlabs.ai/v1</code></td><td>15 RPM / 20K TPM / 20K tokens 每天</td><td>aion-3.5、aion-3.5-mini</td><td>免卡</td></tr>
+<tr><td>Cloudflare Workers AI</td><td><code>api.cloudflare.com/client/v4/accounts/{id}/ai/v1</code></td><td>10,000 Neurons/天</td><td>Llama、Qwen、Mistral 小模型</td><td>免卡</td></tr>
+<tr><td>Kilo Code</td><td><code>kilocode.ai/api/openrouter</code></td><td>200 请求/小时</td><td>Qwen3.8-27B、Ling 3.1 Flash（262K）</td><td>免卡</td></tr>
+<tr><td>OVHcloud AI Endpoints</td><td><code>oai.endpoints.kepler.ai.cloud.ovh.net/v1</code></td><td>匿名 2 RPM</td><td>Qwen3.8-27B（262K）</td><td>免卡，可匿名</td></tr>
+<tr><td><b>阿里云百炼</b> 🆕</td><td><code>dashscope.aliyuncs.com/compatible-mode/v1</code></td><td>新用户累计 <b>7,000 万+ token</b>（90 天有效，<b>华北 2 / 北京地域</b>）；企业认证可到 1 亿+；70+ 模型独立额度</td><td>Qwen3.8-Max、Qwen3.8-flash、Wan3.0-Video</td><td>未实名可用、用完即停；<b>务必开「额度用尽即停止」</b></td></tr>
+<tr><td>百度千帆</td><td><code>qianfan.baidubce.com/v2</code>（模型端点）</td><td>搜索接口每月 1,500 次（按天发放）</td><td>deepseek-v4-flash / v4-pro、ERNIE</td><td>百度账号；<code>/v2/ai_search</code> 非 OpenAI 兼容</td></tr>
+<tr><td>火山方舟</td><td><code>ark.cn-beijing.volces.com/api/v3</code></td><td>豆包 Seed 实名后每日 200 万 token / 模型</td><td>doubao-seed 系列、Seedance</td><td>实名；模型名须带 <code>doubao/</code> 前缀</td></tr>
+<tr><td><b>腾讯混元</b> 🆕</td><td><code>api.hunyuan.cloud.tencent.com/v1</code></td><td><code>hunyuan-lite</code> 对开发者长期免费；<b>Hy4 11/04–11/15 客户端内每日赠额</b>；付费 6/18/0.3 元每百万</td><td>Hy4（770B）、hunyuan-lite、hunyuan-turbo</td><td>腾讯云账号 + 实名；默认 5 并发</td></tr>
+<tr><td>魔芋 AI</td><td><code>www.moyu.info/v1</code></td><td>双十一新客 2,000 万 / 回归 5,000 万 / 企业 1 亿</td><td>多模型聚合</td><td>实名；base_url 到 <code>/v1</code> 为止</td></tr>
+<tr><td>硅基流动</td><td><code>api.siliconflow.cn/v1</code></td><td>新用户 2,000 万 token；9B 以下永久免费</td><td>Qwen3.8、GLM 系</td><td>国内手机号</td></tr>
+<tr><td>智谱 BigModel</td><td><code>open.bigmodel.cn/api/paas/v4</code></td><td>GLM-5.3-Flash 免费额度；GLM-4-Flash / 4.7-Flash 全免费</td><td>GLM-5.3-Flash、GLM-5.3-Highspeed</td><td>国内手机号</td></tr>
+<tr><td>讯飞星火</td><td><code>spark-api-open.xf-yun.com/v1</code></td><td>新用户 10 亿 token / 31 天；Spark Lite 长期免费</td><td>星火 X2.6-4B、Spark Lite</td><td>实名；领取时取消「用完继续计费」</td></tr>
+<tr><td>商汤 SenseNova</td><td><code>token.sensenova.cn/v1</code></td><td>Token Plan 积分池；6.8 Flash 正式版开放体验</td><td>sensenova-6.8-flash / lite、U1 Fast</td><td>手机号验证，key 以 <code>sk-</code> 开头</td></tr>
+<tr><td>七牛云 Conatus</td><td><code>api.qnaigc.com/v1</code></td><td>认证用户每日 1 亿 token，到 11/30</td><td><code>qiniu/conatus-free</code></td><td>实名</td></tr>
+<tr><td>OpenCode Zen</td><td><code>opencode.ai/zen/v1</code></td><td>限时免费模型，分层留存</td><td>GLM-5.3-Flash Free、DeepSeek V4.1 Flash Free</td><td>免卡；免费层仅限 OpenCode 客户端</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">未入表（口径不符或不可核实）：Mistral（需手机）、SambaNova / Chutes.ai（免费层限流未公开）、Agnes AI（第三方聚合站，留存未核实）、Zylo AI（base_url 未核实）、UnoRouter（页面混入占位数据）、LLM7.io（<b>已被用户实测否掉</b>，免费档实为 10 万 token/天且主力模型需充值 $5 起）。</p>
+
+<div class="grid2" style="margin-top:16px;">
+  <div class="mini">
+    <h4>目录快照（11/04）</h4>
+    <p><strong>freellm.net</strong>：535+ 模型 / 31 家 / 239 实测 / 454+ 免卡。页面自标 "latest update <strong>2026-10-27</strong>"——<strong>已连续 8 天没刷新</strong>，当参考不当准。</p>
+    <p><strong>llmperks</strong>：<strong>277 模型 / 373 端点 / 16 家全在线</strong>，7 天 +19，较昨日 +2 端点。</p>
+    <p><strong>free-model.com</strong>：116 模型追踪 / 112 在线 / 15 家 / 114 免卡，但刷新时间停在 <strong>5 月 20 日</strong>，别用。</p>
+    <p>高分池口径未变：GLM-5.3-Flash（93 / 1.0M）、DeepSeek V4.1 Flash（89）、Gemini 3.8 Flash（87）、Qwen3.8-27B（86）。</p>
+  </div>
+  <div class="mini">
+    <h4>签到 / 赠额窗口（11/04 重排）</h4>
+    <p><strong>腾讯 Hy4 + Hy3</strong>：11/04–11/15 23:59，WorkBuddy/CodeBuddy 内 0.00x 每日赠额 <span class="tag free">新</span></p>
+    <p><strong>阿里云百炼</strong>：7,000 万 token / 90 天 / 北京地域，双 11 到 11/30 <span class="tag free">新</span></p>
+    <p><strong>智谱 AutoClaw</strong>：国内 5,000 万 / 国际 4,000 万，<b>到 11/08 23:59</b>，领了当天用完</p>
+    <p><strong>火山方舟 Kimi-K3.1-Pro</strong>：抵扣系数 5 折，<b>到 11/09</b></p>
+    <p><strong>智谱 ZCode 蹬蹬卡</strong>：新用户 4,000 万 / 周末 3 亿 / 夜间 1 亿，<b>到 11/13</b></p>
+    <p><strong>华为云码道</strong>：4,000 积分 + 邀友，<b>到 11/15</b></p>
+    <p><strong>七牛云</strong>：每日 1 亿，<b>到 11/30</b>；<strong>公安部三所 Token 平台</strong>：前 100 名千万 token</p>
+  </div>
+</div>
+
+<div class="section-title">
+  <h2>坑与边界 · 今日新增</h2>
+  <span>这四条是今天最该记住的</span>
+</div>
+
+<div class="card">
+  <ul>
+    <li><strong>你的免费 key 比付费 key 更危险</strong>：LLMjacking 的手法就是扫公开端点 + 偷散落的 key。免费额度被刷爆，你连额度异常提醒都可能收不到。给每个用途单独建 key、只授该用途权限、设支出上限、每月翻一次调用日志。</li>
+    <li><strong>「Hy4 免费 11 天」不是 11 天不限量</strong>：官方措辞是"每日赠送免费额度，订阅用户享更高配额"。桶空了要么等明天，要么开始扣积分。别把重跑批任务全压在这 11 天里，先看清当天配额再排。</li>
+    <li><strong>Kimi 权重免费 ≠ 部署免费</strong>：2.8 万亿参数 + 104B 激活，显存和运维对个人是劝退级；许可证也要逐字读。<strong>多数人的现实路径仍是 API（$2/$10）</strong>，而 AA 测的单任务成本 2.11 美元跟上一代持平——因为它输出更啰嗦。</li>
+    <li><strong>FlashProve 只证明来源，不证明正确</strong>：它能告诉你"这确实是那个模型算的"，不能告诉你"这个答案是对的"。而且事后证明有延迟、上下文只到 1024 token、GPU 开销 72–94 倍。别把它当生产级反篡改方案。</li>
+  </ul>
+</div>
+
+<div class="section-title">
+  <h2>10 个关键数字</h2>
+</div>
+
+<div class="num-row">
+  <div class="num"><b>2.8 万亿</b><span>K3.1 Pro 总参 / 104B 激活</span></div>
+  <div class="num"><b>65.7%</b><span>Terminal-Bench 4.0（Opus 5.5 66.4%）</span></div>
+  <div class="num"><b>2.11 美元</b><span>AA 单任务成本，与上代持平</span></div>
+  <div class="num"><b>17 秒</b><span>FlashProve CPU 核验</span></div>
+  <div class="num"><b>72–94×</b><span>证明生成 GPU 开销</span></div>
+  <div class="num"><b>770B / 49B</b><span>Hy4 总参 / 激活</span></div>
+  <div class="num"><b>96.15%</b><span>Hy4 办公任务通过率</span></div>
+  <div class="num"><b>40+</b><span>Android Studio 可接 agent 数</span></div>
+  <div class="num"><b>100 万美元</b><span>LLMjacking 累计损失案例</span></div>
+  <div class="num"><b>8954 亿美元</b><span>Anthropic 算力承诺</span></div>
+</div>
+
+<div class="section-title">
+  <h2>校验记录</h2>
+  <span>宁可少一条，不错一条</span>
+</div>
+
+<div class="card">
+  <ul>
+    <li><strong>Kimi 权重是今日实放，不是又一次预告</strong>：10/24 发布时承诺"11/4 前"，本期确认按日放开。参数口径以官方为准——<strong>总量 2.8 万亿</strong>（媒体常写"3 万亿级"，是同一模型的两种表述），激活约 104B。AA 的 55 分与 Terminal-Bench 65.7% 为第三方口径；AA 同时提醒两家测试推理设置不同，0.7 分基本同档。</li>
+    <li><strong>Hy4 上下文窗口存在口径冲突</strong>：preview 官方标 1M，但 WorkBuddy 模型卡显示 <strong>300K</strong>。本期按模型卡记 300K，<strong>正式版官方模型卡尚未发布</strong>，等 system card 出来再校正。</li>
+    <li><strong>DeepSeek V5 昇腾预训练为产业链人士说法</strong>：官方无公告，且公开可查的昇腾 910C 案例是 1.6 万亿参数的<strong>全参数后训练</strong>，不等于从零预训练。按"观察点"处理。</li>
+    <li><strong>Android Studio BYOA 时间线</strong>：10/24 前后已有 Canary 版说明，<strong>11/3 summit 才宣布进入稳定</strong>。本期记"11/3 稳定发布"，不记"首次推出"。</li>
+    <li><strong>Mage-VL-Cowork 分数为官方自测</strong>：OSWorld-Verified 361 题、每题最多 50 步、两次取平均；66.0% 对的是人类参考 72.4%。"39 秒 vs 近 10 分钟"是官方演示的单个表格任务，不是基准均速。</li>
+    <li><strong>未被采信</strong>：① 多份日报把"商汤 6.8 Flash 正式版"当今日新发布，实为 <strong>11/3 发布、11/4 跟进</strong>，11/3 期已推，不重复；② 网传"Gemini 4 Xenon 将超 Fable 5.5"只有预告无型号卡；③ "GPT-6.1 Terra"在 Phone Use Arena 条目中出现，但 OpenAI 无对应官方型号页，仅作为第三方榜单描述保留。</li>
+  </ul>
+</div>
+
+<div class="lede" style="border-left:4px solid var(--accent);">
+  <strong>一句判断：</strong>今天不是一个"又出了两个强模型"的日子，而是<strong>开源第一次在真干活的基准上贴到闭源屁股后面（差 0.7 分）</strong>的同一天，行业同时承认了三件事——单任务成本没降、算力承诺近 9000 亿美元、你调用的模型可能根本没被验证过。对做 AI coding 的人，现实结论很朴素：<strong>模型已经够用，选渠道、控成本、核来源，这三件事才是这一周的分水岭。</strong>
+</div>
+
+<div class="footer">
+  <b>数据来源</b>：月之暗面官方博客与 API 定价页、Artificial Analysis 智能指数（10/23 口径）、腾讯混元官方发布与腾讯云开发者社区实测、Anthropic FlashProve 技术报告与 GitHub 仓库、Google Android Developers 版本说明与 Android Dev Summit、GTIG / Mandiant 报告、freellm.net 首页、llmperks 实时索引、阿里云双 11 官方活动页。<br>
+  <b>维护说明</b>：本页为单日增量，历史主题不重复推送。长期速查表见工作目录 <code>免费API速查表.md</code>（2026-11-04 修订：新增腾讯混元行、百炼额度改写、llmperks 277/373/16、新增 2 条坑）。
+</div>
+
+</div>
+</body>
+</html>

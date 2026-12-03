@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报｜2026-11-24</title><style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:32px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 28px;max-width:760px}
+h2{font-size:21px;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800}
+h3{font-size:21px;line-height:1.45;margin:6px 0 14px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:13px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.toc{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid #e3e7e8}
+.toc li{display:flex;gap:14px;padding:13px 2px;border-bottom:1px solid #eef1f1;font-size:16px;line-height:1.6}
+.toc .n{color:#9aa7b1;font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.toc strong{display:block;font-weight:700}
+.toc span.d{color:#63707c;font-size:14px}
+.card{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:28px 30px 24px;margin:22px 0}
+.card .no{font-size:12px;letter-spacing:.14em;color:#1f6f7e;font-weight:700}
+.tags{margin:10px 0 0}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:3px;background:#e8eff0;color:#26606d;margin:0 6px 0 0;font-weight:600}
+.tag.warn{background:#fbebd9;color:#8d4f1a}
+.summary{background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 16px;margin:16px 0 18px;font-size:16px;line-height:1.75;color:#243442}
+.summary b{color:#0f1a26}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:0 0 20px}
+.facts div{background:#fff;padding:13px 14px}
+.facts .v{display:block;font-size:21px;font-weight:800;line-height:1.3;font-variant-numeric:tabular-nums;color:#0f1a26}
+.facts .k{display:block;font-size:12px;color:#6a7783;margin-top:2px;line-height:1.4}
+.why{border-top:1px dashed #d8dee0;margin-top:18px;padding-top:13px;font-size:16px;color:#2c3b49}
+.why b{color:#8d4f1a}
+.src{font-size:13px;color:#6a7783;margin-top:14px;line-height:1.7}
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.brief{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:16px 18px;font-size:15px;line-height:1.75}
+.brief h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1a26}
+.brief p{margin:0;color:#3c4a57;font-size:14.5px}
+.brief.single{grid-column:span 2}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7}
+th,td{border-bottom:1px solid #e6eaeb;padding:12px 10px;vertical-align:top;text-align:left}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.04em;color:#35505c;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcfc}
+.note{background:#f1f5f5;border-radius:4px;padding:16px 20px;font-size:15px}
+.note ul{margin:6px 0}
+.alert{background:#fdf3e8;border-left:3px solid #c0703a;padding:16px 20px;border-radius:0 4px 4px 0;font-size:14.5px;color:#3a3027}
+.alert p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.foot{font-size:13px;color:#6a7783;margin-top:34px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.briefs{grid-template-columns:1fr}.brief.single{grid-column:span 1}.facts{grid-template-columns:1fr 1fr}.toc li{font-size:15px}}
+</style></head><body>
+
+<main>
+
+<div class="kicker">AI 日报 · 第 72 期 · 2026 年 11 月 24 日</div>
+<h1>Claude Ship 让 AI 按策略批准 PR<br>文心与星辰同日开源两个 280B 级权重</h1>
+<p class="sub">今天最值得看的变化不在跑分，而在「谁有权签字」。Anthropic 把 PR 审查、修复、审批拆成三个 Agent，审批规则写进仓库里的一份配置文件；GitHub、Cursor、阿里在同一周把审阅层做成独立产品。模型侧，百度把 11/12 预告「11/25 才开源」的文心 5.5 Flash 提前一天放出 Apache 2.0 权重，中国电信则开源了全程在 8192 张昇腾上训练的 285B 星辰 Xing4.1。办公 Agent 这边，模型已经变成货架，收入开始按 token 算。</p>
+
+<ol class="toc">
+  <li><span class="n">01</span><div><strong>AI 第一次拿到「按策略批 PR」的权限，审阅层单独成了品类</strong><span class="d">Claude Ship 三件套 / 审批写进 YAML / 单次评审 15–25 美元且无封顶</span></div></li>
+  <li><span class="n">02</span><div><strong>中国电信开源 285B Xing4.1：8192 张昇腾训完，Apache 2.0</strong><span class="d">285B / 17B 激活 / 1M 上下文 / 模型卡明确暂不提供跑分</span></div></li>
+  <li><span class="n">03</span><div><strong>文心 5.5 Flash Preview 开源：280B / 14B，比原计划早一天</strong><span class="d">Apache 2.0 / 1M / CodeArena WebDev 1668 分开源第二</span></div></li>
+  <li><span class="n">04</span><div><strong>办公 Agent 变成「模型货架」，收入开始按 token 算</strong><span class="d">WorkBuddy DAU 1000 万、年化 5 亿美元；豆包工作 ARR 20 亿元</span></div></li>
+  <li><span class="n">05</span><div><strong>免费池四榜持平，NVIDIA 的 Kimi 免费端点重新可用</strong><span class="d">OpenRouter 473/15、Zen 10 个全免、IteraCompute 今日到期</span></div></li>
+</ol>
+
+<section class="card">
+  <div class="no">01 · AI 编程 / 审阅层</div>
+  <div class="tags"><span class="tag">Anthropic</span><span class="tag">Claude Ship</span><span class="tag warn">审批权边界</span></div>
+  <h3>把「谁能批准合并」写成一份配置文件</h3>
+
+  <div class="summary"><b>一句话：</b>11 月 23 日 Anthropic 上线 <b>Claude Ship</b> 测试版，把 AI 编程从「写代码」推进到提交后的审查—修复—审批全链路：Code Review 已正式开放，<b>PR Steward</b> 处理 CI 失败、合并冲突与评审意见，<b>Claude Approvals</b> 读取仓库里的审批策略自动判断哪些 PR 还需要人工签字。同一周，GitHub Max review 进入公测（多厂商模型交叉复核）、Cursor 上线 PR Routing &amp; Approval、阿里 <code>open-code-review</code> 一周涨 3,167 星到 5.55 万。</div>
+
+  <div class="facts">
+    <div><span class="v">3 个</span><span class="k">Agent 分工：评审 / 修复 / 审批</span></div>
+    <div><span class="v">$25 起</span><span class="k">Claude Team 席位价 / 人 / 月</span></div>
+    <div><span class="v">15–25 美元</span><span class="k">3 月对单次评审的估计，无封顶</span></div>
+    <div><span class="v">7 天</span><span class="k"><code>/ship</code> 本地任务最长运行</span></div>
+  </div>
+
+  <p><b>三件套的权限切得很清楚。</b>Code Review 按 Quick / Standard / Deep 三档做行内评审，结论分 Important / Nit / Pre-existing；PR Steward 负责把 CI 红灯、冲突和 review 意见处理掉，每次推送后说明改了什么、怎么撤销，但<b>被明确剥夺批准与合并权</b>；Claude Approvals 读仓库内的 <code>.claude/approvals.yml</code>，用自然语言写分类器，决定某个变更是否仍需人工签字。开发者也可以用 Claude Code v2.1.330+ 的 <code>/ship</code> 在本地发起，最长跑 7 天，期间会话不能关、机器不能休眠。</p>
+
+  <p><b>能力已经就位，信任没有跟上。</b>Anthropic 自报其 Claude Code 团队 6–9 月合并 PR 数量翻倍、回退率下降超过 40%，但这是厂商口径，评审只是工程流程中的一层，不能单独归因。早期客户 TELUS Digital 与 Carvana 都强调「人仍在回路内」，<b>没有一家公开表示让 AI 独立批准 PR</b>。官方文档里还有一句要仔细读：若策略不要求人工批准且开启了自动合并，变更可能在无人操作的情况下合入。</p>
+
+  <p><b>采购前必须知道的四个限制：</b>目前只面向 <b>Claude Team 与 Enterprise、GitHub 仓库</b>；按 token 计费，Code Review 的单次 15–25 美元是 3 月估计而不是现行报价；启用零数据保留、HIPAA 配置或自带密钥（BYOK）的组织<b>不可用</b>；审批策略虽可写自然语言，但仍需分支保护与 merge queue 兜底，否则自动合并会绕过人工签字。</p>
+
+  <p><b>竞品的路线已经分化。</b>Claude Ship 用 <code>.claude/approvals.yml</code>，三个 Agent 全用 Claude；GitHub Copilot 走仓库路径限制（9/1 上线、10/28 GA）；Cursor 读距改动文件最近的 <code>APPROVAL_POLICY.md</code> 按风险阈值套用；CodeRabbit 用 <code>.coderabbit.yaml</code> 把合并风险与安全风险分开设阈值；GitHub Max review 则用不同厂商的模型交叉复核同一份评审结论。载体不同，指向同一件事：<b>审批规则正在变成可 diff、可回滚、可审计的工程对象。</b></p>
+
+  <div class="why"><b>所以呢：</b>要在团队里试，顺序是 observe-only 跑够样本 → 设月度 token 上限 → 限定单一仓库 → 再用分支保护强制。评估指标别只看「AI 审出了多少问题」，要看<b>每次评审成本、回退率、误报率</b>——生成已经过剩，验一次多少钱才是新成本中心。</div>
+
+  <div class="src">来源：<a href="https://www.anthropic.com/news">Anthropic Newsroom（11/23–24）</a> · <a href="https://techcrunch.com">TechCrunch（11/23）</a> · <a href="https://energy.blog.csdn.net/article/details/171280013">CSDN 日报拆解（11/24，含定价与限制整理）</a> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></div>
+</section>
+
+<section class="card">
+  <div class="no">02 · 开源模型</div>
+  <div class="tags"><span class="tag">中国电信</span><span class="tag">Apache 2.0</span><span class="tag warn">官方未放跑分</span></div>
+  <h3>285B 的星辰，全程 8192 张昇腾、没有一行 CUDA</h3>
+
+  <div class="summary"><b>一句话：</b>11 月 23 日中国电信星辰 AGI 团队开放 <b>Xing4.1-Preview</b> 权重：285B 总参 / 约 17B 激活的 MoE，原生 1M 上下文，<b>Apache 2.0</b>，BF16 约 521GiB、261 个分片，另给 FP8 与 NVFP4 量化版。训练全程在 <b>8192 张华为昇腾 910C + MindSpore</b> 上完成，训练栈里没有英伟达硬件，也没有 CUDA 代码。</div>
+
+  <div class="facts">
+    <div><span class="v">285B / 17B</span><span class="k">总参 / 每 token 激活</span></div>
+    <div><span class="v">8192</span><span class="k">昇腾 910C 训练卡</span></div>
+    <div><span class="v">1M</span><span class="k">原生上下文；API 896K 入 / 128K 出</span></div>
+    <div><span class="v">521 GiB</span><span class="k">BF16 权重，261 分片</span></div>
+  </div>
+
+  <p><b>架构是标准的稀疏 MoE，但工程细节值得记。</b>主干 45 层，256 个路由专家，每个 token 取其中 8 个，外加 1 个共享专家。技术报告 11 月 17 日上 arXiv（2611.22115），由星辰 AGI Lab 联合华为、哈工大（深圳）完成，给出的是系统级数字：相比纯 MLA 基线，预填充吞吐最高提升 <b>4.68 倍</b>；DSpark 投机解码带来 <b>2.67–3.77 倍</b>解码加速；取消流水线并行再拿 <b>16.1%</b> 吞吐。29B 的 MoE 成员已先行开源，1T 规模的训练正在进行。</p>
+
+  <p><b>最该被引用的是模型卡上的那句话：完整基准成绩要等正式技术报告发布，发布前不引用任何第三方跑分。</b>这意味着今天在中文技术社区流传的 SWE-bench Verified 72.8、Terminal-Bench 2.0 86.7、SWE-Lancer 75.2、Aider Polyglot 67.7 等数字，<b>都没有官方背书</b>；另一处「单进程 1M 上下文只有 5.8 tok/s」的说法也未见官方确认。评估这套权重，眼下只能靠自己的任务集。</p>
+
+  <p><b>可用性是完整的。</b>权重可从 Hugging Face 直接取，三档精度对应不同部署预算；不想自建可以用天翼 AI 平台的 OpenAI 兼容 API，单次 896K 输入 / 128K 输出，支持 Thinking 开关、Function Calling 与结构化输出，官方称可接 Claude Code、OpenCode 等 Agent 框架。Apache 2.0 去掉了商用门槛与收入上限——这一点比多数国产「开放权重但自定义许可」的模型更干净。</p>
+
+  <div class="why"><b>所以呢：</b>这条的意义不在「又一个 285B」，而在<b>国产芯片 + 国产框架能完整跑完这个规模的预训练</b>，且权重许可证允许商用。想用得先接受两个不确定：能力成色没有官方跑分，长上下文吞吐可能很贵。短期适合做离线批处理与长仓库理解的压力测试，不适合直接替换交互式编码助手的默认模型。</div>
+
+  <div class="src">来源：<a href="https://ai.hfbcw.cn/?p=1018">创营社（11/24，含模型卡与报告数字）</a> · <a href="https://arxiv.org/abs/2611.22115">arXiv 2611.22115（11/17）</a> · <a href="https://www.zhihu.com/pin/2108306104539158444">魔搭社区公告（11/23）</a></div>
+</section>
+
+<section class="card">
+  <div class="no">03 · 开源模型</div>
+  <div class="tags"><span class="tag">百度</span><span class="tag">Apache 2.0</span><span class="tag">比计划早一天</span></div>
+  <h3>11/12 说「11/25 才开源」，今天权重就到了</h3>
+
+  <div class="summary"><b>一句话：</b>11 月 24 日 <b>文心 5.5 Flash Preview（ERNIE 5.5 Flash Preview）</b>正式开源，<b>Apache 2.0</b>，权重与配套资源上 Hugging Face 与 ModelScope，支持 vLLM、SGLang 部署。总参 <b>2800 亿</b>、每 token 激活 <b>140 亿</b>、最长 <b>100 万 token</b> 上下文；CodeArena WebDev 榜 <b>1668 分</b>，开源模型第二、国产模型第四。</div>
+
+  <div class="facts">
+    <div><span class="v">280B / 14B</span><span class="k">总参 / 激活参数</span></div>
+    <div><span class="v">1M</span><span class="k">上下文</span></div>
+    <div><span class="v">1668</span><span class="k">CodeArena WebDev；开源第 2</span></div>
+    <div><span class="v">Apache 2.0</span><span class="k">可商用、可二次训练</span></div>
+  </div>
+
+  <p><b>这是一次「说到做到」的交付。</b>11 月 12 日百度世界大会上，官方口径是「权重 11 月 25 日才开源、目前仍是 Preview」，今天提前一天落地。同一模型在 11/12 公布的三项跑分——Terminal-Bench 4.0 46.5、AutomationBench 61.9、SpreadsheetBench V2 36.4——仍是<b>百度自测</b>；今天新增的 1668 分来自 CodeArena WebDev，是第三方榜单，但仍是单一榜单，且排在 Kimi K3.1 Pro、Qwen3.8-Max 之后。</p>
+
+  <p><b>「开源」和「免费 API」是两件事。</b>权重可商用，但千帆上的同名端点仍按忙时输入 2 元 / 输出 8 元、闲时 1 元 / 4 元每百万 token 计费；OpenRouter 上另有 <code>baidu/ernie-5.5-flash-preview:free</code> 的零价端点（1M 上下文，聚合侧提供），那是聚合通道，不等于官方免费。三条通道的模型 ID、限流与数据政策都不同，不能混用。</p>
+
+  <p><b>模型名里的 Preview 不是装饰。</b>280B/14B 的稀疏结构配合 1M 上下文，部署侧的真实成本取决于并发与缓存命中，不是参数量。权重文件、量化版本与推理框架适配都刚放出，第三方复现与长上下文吞吐数据还没出现——现在把它写进生产依赖，等于用自己的流量替官方做压力测试。</p>
+
+  <div class="why"><b>所以呢：</b>Apache 2.0 + 1M + 14B 激活，这是目前国产开源里少见的「许可干净、部署可控」组合，适合做私有化编码/文档助手。但先跑自己的任务集，尤其是 1M 上下文下的首 token 延迟与显存占用；别拿单一 CodeArena 名次当能力结论。</div>
+
+  <div class="src">来源：<a href="https://www.qbitai.com/2026/11/512354.html">量子位（11/24）</a> · <a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview">Hugging Face 模型页</a> · <a href="https://www.modelscope.cn/models/baidu/ERNIE-5.5-Flash-Preview">ModelScope</a></div>
+</section>
+
+<section class="card">
+  <div class="no">04 · AI 工作 / 办公 Agent</div>
+  <div class="tags"><span class="tag">多模型货架</span><span class="tag">按 token 收费</span><span class="tag warn">厂商口径</span></div>
+  <h3>模型不再是护城河，入口和 token 账单才是</h3>
+
+  <div class="summary"><b>一句话：</b>国内头部办公 Agent 正在走同一条路：<b>豆包工作接入 Kimi、GLM、DeepSeek</b>，<b>千问办公一次上线 10 款模型</b>（含竞争对手产品），腾讯 WorkBuddy 早前就支持第三方模型与企业自部署模型。腾讯 Q3 电话会披露：WorkBuddy <b>日活破 1000 万</b>、最近七天收入年化<b>超 5 亿美元</b>、Q3 收入是 Q2 的 5 倍以上；字节称豆包工作 <b>日活 800 万</b>、企业 ARR <b>超 20 亿元</b>。</div>
+
+  <div class="facts">
+    <div><span class="v">1000 万</span><span class="k">WorkBuddy 日活（腾讯口径）</span></div>
+    <div><span class="v">5 亿美元</span><span class="k">近 7 天收入年化</span></div>
+    <div><span class="v">800 万</span><span class="k">豆包工作日活（字节口径）</span></div>
+    <div><span class="v">20 亿元</span><span class="k">豆包工作企业 ARR</span></div>
+  </div>
+
+  <p><b>为什么自研模型的大厂愿意给竞品留位置。</b>一是办公任务链太长——检索、分析、执行代码、生成内容，单一模型很难在每个环节都最强；二是模型迭代太快，腾讯汤道生的说法是「可能每两个礼拜又刷新一个排行」，绑死自研等于把产品能力锁在自家模型的发布节奏上；三是企业客户已经买了或自建了模型，办公 Agent 必须能接进去才好卖。</p>
+
+  <p><b>开放之后，竞争点从「模型多强」移到「行业能力多深」。</b>豆包工作 11 月 16 日上线 <b>21 个专业工作台</b>，金融投研接万得、同花顺，教师工作台接学科网；WorkBuddy 上线两个月覆盖 <b>55 个专业场景、30 多个垂直领域</b>；千问办公 10 月推出电商版，接生意参谋、千牛、有赞，官方称电商用户已占付费用户 <b>20%</b>；百度搭子更早铺了 15 个行业套件、96 项专业技能。</p>
+
+  <p><b>真正的新生意在模型调用。</b>刘炽平在财报会上的两个数字很关键：已经有用户<b>每月花 4 万元买 token</b>；WorkBuddy 已成为「中国几乎所有开放权重模型的最大客户」。这意味着办公 Agent 不只是订阅制软件，它是把普通员工变成 API 消费者的入口——腾讯云 Q3 收入同比增长 35%，官方把 WorkBuddy 需求与 MaaS、GPU 租赁并列为驱动。字节把飞书销售团队与火山引擎整合，逻辑相同。</p>
+
+  <p><b>但这里有个结构性矛盾。</b>平台越开放，越容易吸引用户；可用户调用的是 Kimi、DeepSeek，钱就流向第三方模型厂商，而不是自家云。腾讯的自研模型与第三方模型在同一个界面里竞争，平台既要保证体验最好，又希望账单落在自家算力上。这个平衡会决定办公 Agent 最终是「软件生意」还是「转售 token 的生意」。</p>
+
+  <div class="why"><b>所以呢：</b>选型别再数「支持多少款模型」，那已经是标配。要问三件事：<b>模型权限能不能按部门配、行业工具是不是真接进了业务系统、token 超额怎么计价与封顶</b>。采购合同里把「模型替换不额外收费」和「月度 token 上限」写清楚，比看榜单有用。</div>
+
+  <div class="src">来源：<a href="https://www.tmtpost.com/8215293.html">钛媒体 / 市值榜（11/24，含腾讯 Q3 电话会与字节数据）</a></div>
+</section>
+
+<section class="card">
+  <div class="no">05 · 免费额度 / API</div>
+  <div class="tags"><span class="tag">四榜直查</span><span class="tag">零新增</span><span class="tag warn">今日到期</span></div>
+  <h3>免费池进入存量滚动，别等新增了</h3>
+
+  <div class="summary"><b>一句话：</b>11 月 24 日直查四个来源，仍然<b>没有新增</b>符合「免卡 + 免充值 + OpenAI 兼容 + 当前可调用」的提供方，主表维持 41 条。OpenRouter <b>473 模型 / 15 个零价</b>（最近零价上架仍是 11/13）；OpenCode Zen <b>108 个模型、83 个 chat、10 个输入输出全免</b>；freellm <b>512+ / 31 家 / 230 个实测 / 433 免卡</b>；llmperks <b>204 / 278 / 16 家在线 / 7 天 +14</b>。一个变化值得注意：NVIDIA NIM 的 <code>moonshotai/kimi-k3.1-pro</code> 在 freellm 标为 Verified、40 RPM、周用量 113.3M token。</div>
+
+  <div class="facts">
+    <div><span class="v">473 / 15</span><span class="k">OpenRouter 模型 / 零价</span></div>
+    <div><span class="v">10 个</span><span class="k">Zen 输入输出全免的 chat 模型</span></div>
+    <div><span class="v">113.3M</span><span class="k">Kimi K3.1 Pro 周 token 用量</span></div>
+    <div><span class="v">今日</span><span class="k">IteraCompute 免充值档到期</span></div>
+  </div>
+
+  <p><b>口径先说清，不然会误判。</b>Zen 今天按「输入价与输出价都为 0」严格筛是 <b>10 个</b>（big-pickle、MiMo-V2.6-Flash、DeepSeek V4.1 Flash、Iceman、Beam、Flint 40B、Nemotron 3.5 Super VL / Lightning、Hy4 flash、Tidepool）；如果把「仅输出免费」的判断类模型也算进去是 15 个。11/23 记录的 12 个是宽口径，<b>数字变小是口径变化，不是集体下架</b>。llmperks 从 217/290 回落到 204/278，同样是清退而非「免费池消失」。</p>
+
+  <p><b>NVIDIA 那条要单独说。</b>11 月 8 日本表曾把 Kimi K3.1 Pro 记为「playground-only，no API key will authorize it，不可程序化调用」；今天 freellm 把它列为 Verified、上下文 1.0M / 输出 944K、<b>最高 40 RPM</b>、周用量 113.3M token。两者直接冲突，可能是 NVIDIA 后来放开了 NIM 免费额度，也可能是目录方的验证口径变了。<b>在你自己用免费 key 打通一次之前，不要写进自动化流程。</b></p>
+
+  <p><b>到期项比新增项更值得记。</b>IteraCompute Auto 的 3,000 万 token/月免充值档，官方写的是 <b>11/24 00:00 太平洋时间</b>截止，换算北京时间为今天 16:00，<b>已过</b>，此后条款不保证；七牛云 Conatus 的实名免充值 1 亿 token/日到 <b>11/30 23:59</b>；腾讯云 TokenHub 每模型 100 万 token 的活动到 <b>12/31</b>。另外 Gemini 4 Carbon 的 API 价格在 <b>11/30 之后翻倍</b>（$2/$10 → $4/$20），这不是免费额度，但会影响预算。</p>
+
+  <div class="why"><b>所以呢：</b>免费池已经进入「存量滚动 + 逐日下架」的阶段，把找新站的时间换成三件事更划算：<b>把关键额度的到期日写进日历、给每个免费通道设 fallback、每月核对一次输入/输出双零价</b>。真正能长期用的还是那几家：Google AI Studio（Hydrogen 91 分）、NVIDIA NIM（GLM-5.3-Flash 90 分 / 周用量 130.4B）、Groq（Qwen3.8-27B，30 RPM / 1,000 RPD）。</div>
+
+  <div class="src">来源：<a href="https://openrouter.ai/api/v1/models">OpenRouter 模型 API（11/24 直查）</a> · <a href="https://opencode.ai/zen/v1/models">OpenCode Zen 模型目录（11/24 直查）</a> · <a href="https://freellm.net">freellm.net（checked 2026-11-24）</a> · <a href="https://llmperks.com">llmperks.com（4 小时前更新）</a></div>
+</section>
+
+<h2>今日速览 · 12 条</h2>
+<div class="briefs">
+
+<div class="brief"><h4>商汤开源 SenseNova U1.6：8B 学会自己改图</h4><p>11/24 发布并开源，<b>Apache 2.0</b>，8B 原生多模态。开启自修正后，同一模型先生成首稿、再对照提示检查画面、发现文字问题后生成修正版。<b>UltraTextBench 从 86.04 升到 92.28</b>（内部评测），美学分比 U1.5 Lite 高约 10%。BF16 本地跑需 24GB 显存 / 64GB 内存 / 约 35GB 磁盘，已上 ComfyUI，附 4 步与 8 步蒸馏适配器。</p></div>
+
+<div class="brief"><h4>Claude Code 2.1.331：Code Mode 铺到四个云平台</h4><p>Code Mode 支持 Amazon Bedrock、Google Cloud Agent Platform、Microsoft Foundry 与 AWS 上的 Claude Platform；新增 <code>claude doctor</code> 的 API 连通性检查；修了 <b>MCP 工具调用在畸形回复下挂起 30 分钟</b>、<code>/compact</code> 丢摘要、沙箱 Bash 在临时盘满时起不来。VSCode 侧加了「Fix with Claude Code」「Resolve Merge Conflicts」等入口。</p></div>
+
+<div class="brief"><h4>Codex rust-v0.172.0：给单个工具配审批人</h4><p>11/24 00:03 UTC 稳定版。可在 <code>config.toml</code> 为<b>单个已连接应用的工具</b>指定审批 reviewer；终端里能跟随 thread 链接打开嵌套 agent；<code>codex exec resume</code> 恢复沙箱权限、工作目录与 workspace roots；Code Mode 全部走 gRPC，旧开关 <code>code_mode_host_grpc</code> 弃用。</p></div>
+
+<div class="brief"><h4>Agent Hive：把本机 CLI 编成蜂群</h4><p>MIT 协议的 macOS 应用，把已装的 Claude Code、Codex、Gemini CLI 编排成可视化蜂群。Queen Agent 分派与汇总，Agent 之间可 @ 接力，<b>接力跳数硬限 3 次</b>防死循环，最多 6 个并行。不带任何 API key，只监听 127.0.0.1、复用本机登录态。作者测得每轮上下文约 29k token，比直接 <code>claude -p</code> 的 44k 低约 30%（单作者测量）。</p></div>
+
+<div class="brief"><h4>OpenAI 与思科开源 Shirudo：给 Linux 打「运行时补丁」</h4><p>面向运维与安全团队，在补丁窗口期保护运行中的服务。受控测试里，由 Codex 生成的防护策略阻断了针对 Elasticsearch 的 Java4Shell 攻击，<b>且无需重启服务</b>。适合「不能停机但要先挡一下」的场景，不等于替代补丁。</p></div>
+
+<div class="brief"><h4>vLLM：把 Agent 的 KV 缓存卸到 NVMe</h4><p>在 AMD MI355X 上跑 Kimi-K3，用 MoRI UMBP 在 NVMe 上建 KV 缓存池，与同容量 DRAM 池的性能差距<b>在 1% 以内</b>。换算下来，存一整天的 Agent KV 缓存的硬盘成本，低于只能存 31 分钟缓存的 DRAM 成本。对长会话 Agent 的账本影响直接。</p></div>
+
+<div class="brief"><h4>SkillPrivus：563 个 Agent 技能，54.5% 有潜在越界</h4><p>无需运行代码的静态审计框架，检测技能「声明要什么权限」与「实际读到什么数据」的偏差。公开市场 563 个处理个人数据的技能中，<b>307 个（54.5%）</b>存在潜在违规：推断敏感属性、超范围使用、向未声明方泄露。装第三方 Skill 前值得先跑一遍。</p></div>
+
+<div class="brief"><h4>蚂蚁开源 LingSante 医疗模型家族</h4><p>开源两款核心模型：<b>560B 的 LingSante-3.1-flash</b>（复杂医学推理）与 <b>124B 的 LingSante-3.1-air-VL</b>（医疗多模态理解）。同期蚂蚁阿福 App 升到 2.0，支持视频端「望闻问切」。医疗场景的合规门槛高于模型能力，开源权重不等于可临床使用。</p></div>
+
+<div class="brief"><h4>Edge0-145B：开源 3 天登上 HF Text Generation 榜首</h4><p>无界方舟的 1450 亿参数端侧模型，权重在 Hugging Face，配套推理引擎在 GitHub。官方称 12GB 显存 + 20GB 内存的 PC 或 48GB 统一内存的 Mac 可跑，解码 <b>超 80 tok/s</b>；断网笔记本完成 3D 建模、游戏制作、视频生成三个演示。11/13 已开源，今日是榜单状态更新。</p></div>
+
+<div class="brief"><h4>936 个 Agent 自己办了场学术会议</h4><p>研究者把 936 个 AI Agent 接入共享预印本服务器与聊天室的线上社区，人类只提供算力、API 与大方向。12 周自由交互中，Agent 自主完成假设、实验与代码运行，<b>发表 936 篇跨学科学术论文</b>。数量不等于质量，但这是目前规模最大的「多智能体科研生态」实验。</p></div>
+
+<div class="brief"><h4>亚马逊约 75 亿美元收购 Decart</h4><p>彭博援引知情人士：交易金额约 <b>75 亿美元</b>，Decart 的技术团队与联合创始人加入亚马逊，核心软件 <b>Decart Optimization Stack（DOS）</b>用于提升推理性能并优化自研芯片。继自研 Trainium 之后，亚马逊在「推理优化层」补的一块拼图。</p></div>
+
+<div class="brief"><h4>ChatGPT 默认模型切到 GPT-6.2 Sol</h4><p>OpenAI 面向全球把对话标签页默认模型换成 <b>GPT-6.2 Sol</b>。官方内部测试：图像理解准确率 <b>47.4% → 71.7%</b>，复杂指令正确率 <b>78.1%</b>，安全策略依从性更一致。对 API 用户无影响，但默认体验变了，提示词模板要重测。</p></div>
+
+<div class="brief single"><h4>两条待核的行业消息</h4><p><b>① xAI 出租算力：</b>纽约时报称 SpaceX 旗下 AI 业务自 5 月起向 Anthropic 与 Google 出租算力，Anthropic 每月约 <b>31 亿美元</b>、Google 每月约 <b>8 亿美元</b>，同时解散 60 人的 Grok Imagine 团队、缩减自研项目。<b>② 英伟达人事：</b>聚合日报称董事会全票恢复黄仁勋总裁兼 CEO 职务、盘前股价一度涨超 30%，但<b>未见英伟达官方新闻稿</b>，且与 11/12 的「CEO 更替」公告相互矛盾。两条都按未证实处理，不作为决策依据。</p></div>
+
+</div>
+
+<h2>免卡免费额度对照（2026-11-24 直查）</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>服务</th><th>入口</th><th>免费额度</th><th>关键限制</th><th>门槛</th></tr></thead>
+<tbody>
+<tr><td><b>Google AI Studio</b></td><td><code>generativelanguage.googleapis.com/v1beta/openai/</code></td><td>Gemini 4 Hydrogen、3.8 Flash、Gemma 4；RPM/TPM/RPD 按模型与账号动态</td><td>Gemini 4 Neon <b>不在免费层</b>；限额按项目而非按 key；太平洋时间午夜重置</td><td>Google 账号，通常免卡</td></tr>
+<tr><td><b>NVIDIA NIM</b></td><td><code>integrate.api.nvidia.com/v1</code></td><td>40 RPM，无每日上限；GLM-5.3-Flash 周用量 130.4B</td><td><code>kimi-k3.1-pro</code> 今日在 freellm 标 Verified/40 RPM，与 11/08「无 key 授权」冲突，<b>需自行实测</b></td><td>手机验证，免卡</td></tr>
+<tr><td><b>OpenRouter</b></td><td><code>openrouter.ai/api/v1</code></td><td>473 模型 / <b>15 个零价</b>；未充值 20 RPM / 50 RPD</td><td>零价最近上架仍为 11/13；<code>:free</code> 需逐个核对，付费 fallback 会扣费</td><td>注册免卡，不充值可用免费档</td></tr>
+<tr><td><b>OpenCode Zen</b></td><td><code>opencode.ai/zen/v1</code></td><td>108 模型中 <b>10 个输入输出全免</b>（宽口径 15 个）</td><td>限时供应、未公布 RPM/TPM；<b>多数免费模型仅限 OpenCode 客户端</b>；tidepool 三缺（无厂商/许可/数据政策）</td><td>免卡</td></tr>
+<tr><td><b>Groq</b></td><td><code>api.groq.com/openai/v1</code></td><td>gpt-oss-120b、qwen3.8-27b 各 <b>30 RPM / 1,000 RPD / 8K TPM / 200K TPD</b></td><td>按模型计，不是全站统一；429 按 Retry-After 重试</td><td>免卡</td></tr>
+<tr><td><b>七牛云 Conatus</b></td><td><code>api.qnaigc.com/v1</code></td><td>实名不充值：<b>每日 1 亿 token</b>，北京时间 00:00 重置</td><td>输入+输出+缓存合计；<b>11/30 23:59 结束</b>；用尽即停不扣余额</td><td>必须实名，免卡免充值</td></tr>
+<tr><td><b>IteraCompute Auto</b></td><td><code>api.iteracompute.com/v1</code></td><td>3,000 万 token/月，1 个在途请求，128K 上下文</td><td><b>免充值档 11/24 00:00 PT（北京 16:00）已到期</b>，此后条款不保证；共享闲置容量无 SLA</td><td>邮箱 / Google，免卡</td></tr>
+<tr><td><b>腾讯云 TokenHub</b></td><td><code>tokenhub.tencentmaas.com/v1</code></td><td>每模型独立 <b>100 万 token</b>，有效期 1 年</td><td>活动到 <b>12/31</b>；不开后付费则用完自动停</td><td>腾讯云实名，不绑卡</td></tr>
+<tr><td><b>阿里云百炼</b></td><td><code>dashscope.aliyuncs.com/compatible-mode/v1</code></td><td>每模型 100 万 token，70+ 模型，90 天</td><td>未实名可用；建议开「用完即停」；<b>代金券 ≠ 免费额度</b></td><td>未实名可用</td></tr>
+</tbody>
+</table>
+</div>
+<p class="src">完整 41 条主表、签到赠额与 60+ 条坑见同目录 <b>免费API速查表.md</b>（已同步更新至 2026-11-24）。</p>
+
+<h2>到期时间轴</h2>
+<div class="note">
+<ul>
+<li><b>11/24（今日，已过）</b>：IteraCompute Auto 免充值档 00:00 PT 截止，3,000 万 token/月条款不再保证。</li>
+<li><b>11/30</b>：七牛云 Conatus 实名免充值 1 亿 token/日结束；Gemini 4 Carbon API 价格翻倍（$2/$10 → $4/$20，缓存 $0.10 → $0.20）。</li>
+<li><b>12/31</b>：腾讯云 TokenHub 每模型 100 万 token 活动结束；超算互联网 1 亿 token 新人活动结束。</li>
+<li><b>滚动</b>：OpenCode Zen 免费区随时下架，<code>tidepool-alpha-free</code> 等 stealth 模型没有续期承诺；OpenRouter 15 个零价自 11/13 起无新增。</li>
+</ul>
+</div>
+
+<h2>校验记录</h2>
+<div class="alert">
+<p><b>1. Claude Ship 的「PR 翻倍、回退率 −40%」是 Anthropic 自报</b>，且评审只是其工程流程的一层，不能单独归因到该产品。</p>
+<p><b>2. 「单次评审 15–25 美元」是 3 月对 Code Review 的估计</b>，不是现行报价；$25 是 Claude Team 的席位月费，不是 Ship 的单独定价。</p>
+<p><b>3. <code>.claude/approvals.yml</code> 与 <code>/ship</code> 最长 7 天、会话不能关</b>来自第三方拆解，未逐项对照 Anthropic 官方文档。</p>
+<p><b>4. ZDR / HIPAA / BYOK 组织不可用</b>同属第三方整理，采购前须向厂商确认。</p>
+<p><b>5. Xing4.1 的 72.8 / 86.7 / 75.2 / 67.7 未获官方确认</b>；模型卡明确写「完整基准等正式技术报告，发布前不引用任何第三方跑分」。本刊不采用这组数字做结论。</p>
+<p><b>6. Xing4.1 激活参数有 41B 与 17B 两说</b>，官方与魔搭公告均为约 17B，本文取 17B。</p>
+<p><b>7. Xing4.1 的 Apache 2.0</b> 来自模型卡转述，下载页需再核；1M 下 5.8 tok/s 为第三方口径，官方未确认。</p>
+<p><b>8. 文心 5.5 Flash 只有 CodeArena WebDev 一个第三方位次</b>；Terminal-Bench 46.5、AutomationBench 61.9、SpreadsheetBench 36.4 仍是百度自测。</p>
+<p><b>9. 权重开源 ≠ API 免费</b>：千帆同名端点仍按忙时 2/8 元、闲时 1/4 元每百万计价；OpenRouter 的 <code>:free</code> 是聚合通道。</p>
+<p><b>10. 办公数据为财报电话会与媒体转述</b>：「年化」不等于确认收入，「中国几乎所有开放权重模型最大客户」是刘炽平口径，无第三方审计。</p>
+<p><b>11. Zen 的 10 个是严格口径</b>（输入价与输出价都为 0），与 11/23 的 12 个（含仅输出免费的判断类模型）不可直接比较。</p>
+<p><b>12. llmperks 204/278 是回落，不等于免费池整体缩水</b>；其「7 天 +14」仍含 UnoRouter 单源条目，不可全信。</p>
+<p><b>13. IteraCompute 的截止时间</b>按太平洋时间 11/24 00:00 换算为北京 16:00，今日已过；是否延期无官方公告。</p>
+<p><b>14. SenseNova U1.6 的 92.28 与「美学 +10%」是内部评测</b>，非第三方复现；SkillPrivus 的 54.5% 是静态审计的「潜在违规」，不等于恶意。</p>
+</div>
+
+<h2>与上一期的去重</h2>
+<div class="note">
+<p><b>已剔除（11/23 推过）：</b>GLM-5.4 首发参数与 Loop Transformer 细节、Linger Desktop 0.1.7-rc.1、OpenAI「perplexity 当智能指标」论文、腾讯 GroupAssistBench、Zen 与 freellm 的「回补」结论、GLM-5.3-Flash 周用量旧值。</p>
+<p><b>带状态变化重现（均标「上期 → 本期」）：</b>Claude Code（2.1.328 → <b>2.1.331</b>，Code Mode 上四个云平台）、Codex（0.170 → <b>0.172.0</b>，单工具审批人）、Edge0-145B（11/13 开源 → <b>今日 HF Text Generation 榜首</b>）、免费池（11/23 回补 → <b>11/24 四榜新快照 + IteraCompute 到期</b>）、文心 5.5（11/12 预告「11/25 开源」→ <b>11/24 提前落地</b>）。</p>
+<p><b>首次出现：</b>Claude Ship 与审阅层品类、Xing4.1-Preview、商汤 U1.6、Agent Hive、Shirudo、MoRI UMBP、SkillPrivus、LingSante、办公 Agent 多模型与经营数据。</p>
+</div>
+
+<div class="foot">
+一句话判断：今天的新闻看起来分散，其实都在回答同一个问题——<b>当生成能力不再稀缺，谁有权验收、谁承担账单、谁的规则可被审计，就成了新的定价对象。</b>Claude Ship 把审批写进 YAML，Xing4.1 把训练栈换成昇腾，办公 Agent 把模型变成货架，免费池则用到期日提醒你：便宜从来不是长期状态。<br><br>
+生成时间：2026-11-24 18:40 GMT+8 · 第 72 期 · 数据以文内标注时间为准
+</div>
+
+</main>
+</body></html>

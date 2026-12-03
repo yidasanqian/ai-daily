@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 · 2026-10-08</title>
+<style>
+  :root{
+    --bg:#f4f6fa;
+    --card:#ffffff;
+    --ink:#16202e;
+    --ink-2:#41506b;
+    --ink-3:#6b7a94;
+    --line:#e3e8f0;
+    --accent:#2f6df6;
+    --accent-soft:#eaf1ff;
+    --warn:#d9480f;
+    --warn-soft:#fff1e8;
+    --ok:#0f8a5f;
+    --ok-soft:#e6f7f0;
+    --purple:#6d3bd6;
+    --purple-soft:#f1ebff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:40px 22px 80px;}
+
+  header.top{
+    background:linear-gradient(135deg,#2f6df6 0%,#6d3bd6 100%);
+    color:#fff;border-radius:18px;padding:30px 32px;margin-bottom:26px;
+    box-shadow:0 10px 30px rgba(47,109,246,.18);
+  }
+  header.top h1{margin:0 0 8px;font-size:27px;letter-spacing:.5px;}
+  header.top .sub{font-size:14px;opacity:.92;}
+  header.top .tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;}
+  header.top .tags span{
+    background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);
+    padding:3px 11px;border-radius:20px;font-size:12px;
+  }
+
+  .sec-title{
+    display:flex;align-items:center;gap:10px;
+    font-size:17px;font-weight:700;margin:34px 0 16px;color:var(--ink);
+  }
+  .sec-title::before{
+    content:"";width:5px;height:20px;border-radius:3px;background:var(--accent);
+  }
+  .sec-title.p::before{background:var(--purple);}
+  .sec-title.g::before{background:var(--ok);}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px 24px;margin-bottom:16px;box-shadow:0 2px 8px rgba(22,32,46,.04);
+  }
+  .card h3{margin:0 0 4px;font-size:18px;line-height:1.45;}
+  .card .meta{
+    font-size:12.5px;color:var(--ink-3);margin-bottom:12px;
+    display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  }
+  .card .meta .badge{
+    background:var(--accent-soft);color:var(--accent);
+    padding:1px 9px;border-radius:6px;font-weight:600;
+  }
+  .card .meta .badge.w{background:var(--warn-soft);color:var(--warn);}
+  .card .meta .badge.g{background:var(--ok-soft);color:var(--ok);}
+  .card .meta .badge.p{background:var(--purple-soft);color:var(--purple);}
+  .card p{margin:9px 0;font-size:14.5px;color:var(--ink-2);}
+  .card strong{color:var(--ink);}
+  .card ul{margin:9px 0;padding-left:20px;font-size:14.5px;color:var(--ink-2);}
+  .card li{margin:5px 0;}
+
+  .kpi{
+    display:inline-block;background:#f7f9fc;border:1px solid var(--line);
+    border-radius:8px;padding:6px 12px;margin:4px 6px 4px 0;font-size:13px;color:var(--ink-2);
+  }
+  .kpi b{color:var(--accent);font-size:15px;}
+
+  .grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px;
+  }
+  .num{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+  }
+  .num .v{font-size:22px;font-weight:700;color:var(--accent);letter-spacing:.3px;}
+  .num .v.p{color:var(--purple);}
+  .num .v.g{color:var(--ok);}
+  .num .v.w{color:var(--warn);}
+  .num .k{font-size:12.5px;color:var(--ink-3);margin-top:4px;line-height:1.5;}
+
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px;}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+  th{background:#f7f9fc;color:var(--ink-2);font-weight:600;font-size:12.5px;}
+  td{color:var(--ink-2);}
+  td b{color:var(--ink);}
+  tr:last-child td{border-bottom:none;}
+
+  .misc{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;
+  }
+  .misc ol{margin:0;padding-left:22px;}
+  .misc li{font-size:14px;color:var(--ink-2);margin:9px 0;line-height:1.65;}
+  .misc li b{color:var(--ink);}
+
+  footer{margin-top:38px;font-size:12.5px;color:var(--ink-3);text-align:center;line-height:1.9;}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px dotted #b9cbf5;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1>AI 日报 · 2026-10-08</h1>
+    <div class="sub">侧重 AI Coding 与 Working 方向 · 新模型 / 开源模型 · 免卡 OpenAI 兼容免费 API</div>
+    <div class="tags">
+      <span>Haiku 5.5 短请求降价 90%</span>
+      <span>GPT-6 + Intelligent UI 全量</span>
+      <span>Windows 混合智能 · MXC 商用</span>
+      <span>Liquid AI 开源 d1 决策模型</span>
+      <span>免费 API 499+ 模型</span>
+    </div>
+  </header>
+
+  <!-- ============ 主条 ============ -->
+  <div class="sec-title">今日要闻 · 5 条</div>
+
+  <div class="card">
+    <h3>1. Anthropic 甩出 Claude Haiku 5.5：短请求降价 90%，顺手把 Sonnet 5.5 缓存价腰斩</h3>
+    <div class="meta">
+      <span class="badge">新模型 · 降价</span>
+      <span class="badge g">AI Coding 直接受益</span>
+      <span>2026-10-07 Anthropic 官方 / IT之家</span>
+    </div>
+    <p>Anthropic 发布 <strong>Claude Haiku 5.5</strong>，自称「最快、最便宜、最强」的 Haiku，平均运行成本比 Haiku 4.5 低约 <strong>75%</strong>；对 <strong>不超过 10 万 token 的请求，单价降幅达 90%</strong>——输入 <strong>$0.10 / 百万 token</strong>、输出 <strong>$0.50 / 百万 token</strong>。超过 10 万 token 后跳档为 $0.50 / $2.50。这一定价直接对齐 GPT-6 Luna 的基础费率。</p>
+    <p><strong>真正值得抄笔记的三点：</strong></p>
+    <ul>
+      <li><strong>Sonnet 5.5 缓存读取价从 $0.20 降到 $0.10 / 百万 token</strong>，Anthropic 称多数 agentic 任务成本因此再降约 <strong>20%</strong>。对长上下文反复读仓库的编码 Agent，这是实打实的钱。</li>
+      <li>首款支持<strong>可调 effort 设置</strong>的 Haiku，成本与智能程度可自行配比；<strong>100 万 token 上下文窗口</strong>。</li>
+      <li>官方定位是 <strong>Opus 5.5 / Sonnet 5.5 执行编码任务时的子智能体模型</strong>——也就是说，Anthropic 希望你把 subagent 的活全丢给它。</li>
+    </ul>
+    <p><strong>基准：</strong>知识工作 GDPval-AA v2.1 <strong>1620</strong>、AA-Briefcase v1.1 <strong>1578</strong>；OSWorld 2.1 离线子集 <strong>72.4%</strong>；Terminal-Bench 4.0 <strong>39.2%</strong>；Artificial Analysis 智能指数 <strong>43 分</strong>（较上代 <strong>+26 分</strong>）。落地速度很快：<strong>Cursor 当日集成</strong>，<strong>Cognition 把 Haiku 5.5 塞进 Devin</strong>，在 FrontierCode 1.1 拿到 <strong>58.4%</strong>、优于 Sonnet 5，而每任务成本仅约其 <strong>1/8</strong>。</p>
+    <p><strong>踩坑提醒：新分词器会消耗更多 token。</strong>名义降价 ≠ 账单等比例下降，迁移前务必用自己的真实负载重测一遍 token 计数。另外 AA 指出：最大 effort 档下输出 token 消耗偏高。</p>
+  </div>
+
+  <div class="card">
+    <h3>2. OpenAI 把 GPT-6 和 Intelligent UI 全量推给 12 亿用户，免费档也开</h3>
+    <div class="meta">
+      <span class="badge">产品发布 · 交互范式</span>
+      <span>2026-10-07 ~ 10-08 OpenAI 官方 / 快科技</span>
+    </div>
+    <p>OpenAI 宣布 <strong>GPT-6 正式全量推送</strong>，逐步取代 GPT-5.6 Sol 与 GPT-5.6 Luna；配套上线 <strong>Intelligent UI（智能界面）</strong>。付费档（Plus / Pro / Business / Enterprise）10/7 起生效，<strong>Free 与 Go 档 10/8 跟进</strong>。覆盖 <strong>12 亿+ 周活用户</strong>。付费层由 <strong>GPT-6 Sol</strong> 驱动，免费层由 <strong>GPT-6 Luna</strong> 驱动。</p>
+    <p>Intelligent UI 的核心变化：模型回答<strong>不再局限于文字</strong>，而是直接生成图表、表单、可交互组件甚至自定义小工具——你在对话框里就能操作生成结果，而不是复制出去再加工。</p>
+    <p><strong>工程视角的解读（这条对开发者最重要）：</strong>大模型输出正在从「纯文本流」演进为「结构化 DOM / 视图树」。这意味着前端要适配动态组件注入、富媒体懒加载、可交互表单嵌入与状态绑定；后端要处理组件契约而非字符串。凡是做 AI 产品界面的团队，这条都绕不过去。</p>
+  </div>
+
+  <div class="card">
+    <h3>3. 微软把 Windows 变成 Agent 操作系统：MXC 正式商用，Copilot 拿到本地文件与跨系统执行权</h3>
+    <div class="meta">
+      <span class="badge p">平台级 · 安全边界</span>
+      <span class="badge g">AI Working 主线</span>
+      <span>2026-10-07 Windows Experience Blog / GitHub Changelog</span>
+    </div>
+    <p>微软在 Windows &amp; Surface 十月活动上宣布 <strong>「混合智能（Hybrid Intelligence）」</strong>，由 Windows + Devices 执行副总裁 Pavan Davuluri 发布，基于 9/25 新 Copilot 的 Home / Code / Autopilot 三条线。三件事：</p>
+    <ul>
+      <li><strong>本地上下文</strong>：经用户授权，Copilot 可理解 PC 上的文件与近期活动。</li>
+      <li><strong>本地操作</strong>：跨操作系统替用户干活——整理文件、诊断设备、排障、写代码、跑工作流。</li>
+      <li><strong>本地模型</strong>：直接调用 PC 上跑的模型，该本地就本地、该上云就上云。</li>
+    </ul>
+    <p><strong>同日 MXC（Microsoft Execution Containers）在 Windows 11 正式商用</strong>，这才是重点。开发者用统一 JSON schema + 多语言 SDK 声明工作负载需要的文件与网络资源，MXC 把策略映射到各系统底层隔离后端（进程隔离 / session container / WSLc / 虚拟机 / Windows 365 for Agents）。<strong>关键设计：策略在 Agent 工作负载之外，Agent 及其生成的代码无法给自己提权。</strong>仅 Windows 支持 session container（独立 OS 会话 + 独立 agent 身份 + 隔离桌面/剪贴板/输入）与 agent activity report（回看 Agent 试图访问过哪些资源，用来做最小权限）。支持 Enforcement / Learning / Permissive 三档。</p>
+    <p><strong>生态已经站队：</strong>已支持 MXC 的包括 <strong>OpenAI Codex、GitHub Copilot、OpenClaw、Replit、LM Studio、NVIDIA OpenShell、Unsloth AI</strong>；计划支持的有 <strong>Claude Code、Box、Egnyte、Heidi Health、Nous Research 的 Hermes Agent、Manus、Perplexity、Raycast、Simular</strong>；Meta Muse 将以原生 Windows 应用 + MXC 集成上线。</p>
+    <p><strong>本地模型栈：</strong>MAI Code 1.1 Flash（137B 总参 / 6.8B 激活）做 <strong>3-bit 量化，体积缩近 80%</strong>，本地 256K 上下文；超 70B 的 NVIDIA Nemotron 2-bit 量化后仅占 <strong>20GB 出头</strong>；<strong>DeepSeek V4 Flash（284B）</strong>也能跑在 RTX Spark 上。GitHub 的 <strong>HydraFusion 路由扩展到 Windows</strong>，可把任务分给本地模型——10 月底进入 GitHub Copilot 应用、Copilot CLI 与 VS Code 的实验预览。Windows ML 新增 <strong>llama.cpp 支持</strong>。</p>
+    <p><strong>数字：</strong>所有 Copilot+ PC 每月本地推理 <strong>&gt;2 万亿次</strong>；面向商用市场出货的笔记本中 <strong>&gt;40%</strong> 是 Copilot+ PC。设备侧 Surface Laptop Ultra（RTX Spark、最高 128GB 统一内存、可跑 <strong>&gt;120B 参数</strong>模型）<strong>10/16 开卖</strong>；RTX Spark Dev Box 11 月；DGX Station 台式机年底到 Windows。</p>
+    <p><strong>编码侧同步动作：</strong><a href="https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available/">GitHub Copilot 本地沙箱正式 GA</a>，覆盖 Copilot CLI、Copilot 应用与 VS Code（Agent Host），由 MXC 驱动，可限制 Agent 能读写的文件、能否联网/访问本地网络、能否碰 Git 与 GitHub CLI 凭据，企业可强制策略且开发者无法削弱。<strong>含在 Copilot 席位内，不加价。</strong></p>
+  </div>
+
+  <div class="card">
+    <h3>4. Liquid AI 开源 Open d1 决策模型：3B 单次前向 8ms 出答案，端侧 Agent 护栏可零成本跑</h3>
+    <div class="meta">
+      <span class="badge">开源模型 · 决策模型</span>
+      <span>2026-10-07 Liquid AI 官方 / Hugging Face</span>
+    </div>
+    <p>Liquid AI 把此前只走 API 的 d1 决策模型家族开源为两款可本地部署的权重：<strong>d1-3B</strong>（文本 + 图像）与实验性 <strong>d1-omni-600M</strong>（文本 + 图像/音频）。</p>
+    <p><strong>它们不生成 token，单次前向直接输出校准后的概率化答案</strong>（是/否、选项、打分）。Agent 系统里大量环节其实不需要「写作文」——护栏要不要放行、RAG 挑哪个候选、工业质检过不过、语音指令路由到哪——用生成式大模型逐 token 输出既慢又贵，还得再解析文本。</p>
+    <p><strong>硬指标：</strong></p>
+    <ul>
+      <li>Decision Index v0.2.1 公开集：d1-3B <strong>48.57</strong>，<strong>10B 以下第一</strong>，比肩体量大 12 倍的 Decider 35B-A3B；d1-omni-600M 15.95。</li>
+      <li>7 项文本基准均分：d1-3B <strong>82.9</strong>（Decider 4B 为 81.1）；omni-600M 78.4（Decider 2B 为 77.1）；Civil Comments 毒性检测 <strong>95.8</strong>。</li>
+      <li>单问延迟：<strong>RTX 4090 8ms</strong>、AMD MI325X 9ms、Jetson AGX Thor 16ms、Apple M5 Pro 30ms、Jetson Orin Nano 50ms。4090 打包吞吐 <strong>475 状态/秒</strong>，MI325X 1,106/秒。</li>
+      <li>权重已上 Hugging Face（含 GGUF 与 w8a8），许可 <strong>LFM Open License v1.0</strong>，<strong>首日支持 llama.cpp 与 NVFP4</strong>。</li>
+    </ul>
+    <p><strong>同日决策模型生态还有一批动作：</strong>Perplexity 发布多模态嵌入 <strong>pplx-embed-v2-late</strong>（0.6B / 9B，ViDoRe v3 SOTA）；Musubi 开源审核决策模型 <strong>PolicyLM-1.7B</strong>（给一条消息 + 一份政策，100ms 内返回每个类别的分数）；<strong>Unsloth 支持本地自训决策模型</strong>——Clef head + LoRA，<strong>4GB 显存</strong>就能把 Qwen3.5 0.8B 的聚合准确率从 <strong>20.7% 拉到 74.3%</strong>；OpenRouter 上线决策模型实时排行榜，TypeSafe 的 Jev 目前各类别领先。</p>
+    <p><strong>结论很直接：</strong>如果你在做 Agent 产品，把高频分类/路由/护栏从大模型调用里拆出来、换成 3B 级决策模型，是当下性价比最高的一刀。</p>
+  </div>
+
+  <div class="card">
+    <h3>5. Nous Research 估值 15 亿美元：Hermes Agent 转企业版，占全球推理量 2.5%</h3>
+    <div class="meta">
+      <span class="badge p">融资 · 开源 Agent</span>
+      <span>2026-10-07 CryptoBriefing / TechCrunch</span>
+    </div>
+    <p>Nous Research 确认完成 <strong>9,000 万美元 B 轮</strong>，估值 <strong>15 亿美元</strong>。Robot Ventures 领投，<strong>NVIDIA、微软 M12、三星、Y Combinator、Union Square Ventures、Menlo Ventures</strong>参投；累计融资约 <strong>1.6 亿美元</strong>（此前含 Paradigm 领投的 5,000 万美元 A 轮及 SAFT 结构）。CEO Dillon Rolnick 发的内部信。</p>
+    <p><strong>Hermes Agent 的体量值得单独看：</strong>2026 年 2 月以 <strong>MIT 许可</strong>开源，<strong>累计下载/克隆超 2,400 万次</strong>，占<strong>全球 AI token 推理用量约 2.5%</strong>。它自带持久记忆，能在工作过程中<strong>自己生成可复用的技能</strong>。可本地跑，也可用托管版。</p>
+    <p><strong>本轮钱的用途：</strong>推 <strong>Hermes for Businesses</strong>——补上企业 IT 必查的三件事：<strong>SSO、详细审计、workspace 控制</strong>；外加一款规划中的移动 App。官方明确表态：<strong>Hermes 全程保持开源</strong>，用户自己选模型、自己决定部署方式。</p>
+    <p><strong>为什么这条对做 Agent 的人有意义：</strong>开源 Agent 一旦进企业，卖点不再是模型能力，而是<strong>治理能力</strong>——身份、审计、权限边界。这和微软今天推 MXC 讲的是同一件事。</p>
+  </div>
+
+  <!-- ============ 免费 API 专章 ============ -->
+  <div class="sec-title g">免费 OpenAI 兼容 API 专章（截至 2026-10-08）</div>
+
+  <div class="card">
+    <h3>A. 免卡速查表</h3>
+    <div class="meta"><span class="badge g">无需信用卡</span><span>⭐ = 首推</span></div>
+    <table>
+      <tr><th>平台</th><th>免费额度</th><th>代表模型 / 备注</th></tr>
+      <tr><td><b>Groq</b> ⭐</td><td>约 30 RPM / 14,400 请求/天</td><td>延迟最低，免卡免手机，OpenAI 兼容</td></tr>
+      <tr><td><b>Google AI Studio</b></td><td>约 10–15 RPM / 1,500 RPD</td><td>Gemini 3.8 Flash、Gemma 4；提供 OpenAI 兼容端点 <code>/v1beta/openai/</code></td></tr>
+      <tr><td><b>NVIDIA Build (NIM)</b> ⭐</td><td>约 40 RPM，100+ 模型</td><td>GLM-5.3、GLM-5.3-Flash、Kimi K3、Nemotron；免卡但<b>需手机验证</b></td></tr>
+      <tr><td><b>Cloudflare Workers AI</b></td><td>10,000 Neurons/天</td><td>多款开源模型，边缘推理</td></tr>
+      <tr><td><b>OpenRouter</b></td><td>20+ 个 <code>:free</code>，200 RPD（一次性充 $10 后 1,000/天）</td><td>Ling 3.1 Flash 等，聚合最全</td></tr>
+      <tr><td><b>OVHcloud AI Endpoints</b></td><td>2 RPM（匿名）</td><td>Qwen3.8-27B，欧洲主权节点</td></tr>
+      <tr><td><b>Kilo Code</b></td><td>200 请求/小时</td><td><code>qwen3.8-27b:free</code></td></tr>
+      <tr><td><b>LLM7.io</b></td><td>500 万 token/天</td><td>GLM-5.3-Flash、DeepSeek-V4-Flash-0731</td></tr>
+      <tr><td><b>Ollama Cloud</b></td><td>会话/周限额（未公开）</td><td>含 <code>deepseek-v4-pro</code></td></tr>
+      <tr><td><b>Nous Portal</b></td><td>限额</td><td>Solar Mini 4、Ling 3.0 Flash、Step 3.7 Flash</td></tr>
+      <tr><td><b>HF Inference</b></td><td>月度额度</td><td>社区开源模型最全</td></tr>
+      <tr><td><b>Cohere</b></td><td>约 1,000 次/月</td><td>Command 系</td></tr>
+      <tr><td><b>UnoRouter / OrcaRouter / TokenRouter</b></td><td>限时免费池</td><td>MiMo V2.6 Flash、GLM 5.3 Flash、Nemotron 3 Nano Omni</td></tr>
+      <tr><td><b>国内直连一档</b></td><td>永久免费 / 公测免费</td><td>智谱 GLM Flash（永久免费）、ModelScope、硅基流动、商汤 SenseNova、OpenCode Zen</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>B. 生态数据（今日核验）</h3>
+    <div class="meta"><span class="badge">freellm.net</span><span class="badge">llmperks</span></div>
+    <p><strong>freellm.net（10/8 核验）：</strong><strong>499+ 免费模型 / 30 家提供方 / 235 个实测可用 / 417+ 完全免卡</strong>。头部榜单：</p>
+    <table>
+      <tr><th>模型</th><th>提供方</th><th>评分</th><th>上下文 / 周用量</th></tr>
+      <tr><td>z-ai/glm-5.3</td><td>NVIDIA NIM</td><td><b>95</b></td><td>1.0M</td></tr>
+      <tr><td>z-ai/glm-5.3-flash</td><td>NVIDIA NIM</td><td><b>95</b></td><td>1.0M / 3.2T 周</td></tr>
+      <tr><td>deepseek-v4-pro</td><td>Ollama Cloud</td><td><b>91</b></td><td>1.0M</td></tr>
+      <tr><td>qwen3.8-27b:free</td><td>Kilo Code</td><td><b>91</b></td><td>262K / 200 请求·小时</td></tr>
+      <tr><td>Kimi K3</td><td>NVIDIA NIM</td><td><b>90</b></td><td>1.0M</td></tr>
+      <tr><td>Gemini 3.8 Flash</td><td>Google AI Studio</td><td><b>89</b></td><td>1.0M</td></tr>
+      <tr><td>GLM-5.3-Flash</td><td>LLM7.io</td><td><b>89</b></td><td>1.0M</td></tr>
+      <tr><td>Qwen3.8-27B</td><td>OVHcloud</td><td><b>89</b></td><td>262K / 2 RPM 匿名</td></tr>
+      <tr><td>Ling 3.1 Flash</td><td>OpenRouter</td><td><b>88</b></td><td>262K / 398.1B 周</td></tr>
+    </table>
+    <p style="margin-top:14px"><strong>llmperks（今日）：236 免费模型 / 324 端点 / 15 家全部在线 / 7 天新增 29。</strong>分类最佳：综合 <strong>GLM 5.3（AA 44.8）</strong>、编码 <strong>Kimi K3（43.6）</strong>、Agent <strong>GLM 5.3 Flash（41.8）</strong>、最长上下文 <strong>Llama 4 Scout（10.5M）</strong>、视觉 <strong>Gemini 3 Flash（26.3）</strong>、小而快 <strong>Ling 3.1 Flash（41.1 / 262K）</strong>。注意综合、编码、Agent 三个高价值分类全被 GLM 5.3 系列占据。</p>
+  </div>
+
+  <div class="card">
+    <h3>C. 变动 / 窗口期 / 踩坑</h3>
+    <div class="meta"><span class="badge w">窗口期</span><span class="badge w">踩坑</span></div>
+    <p><strong>今日新增可白嫖的本地权重（零 API 成本）：</strong></p>
+    <ul>
+      <li><strong>Liquid AI d1-3B / d1-omni-600M</strong> — Hugging Face，LFM Open License v1.0，首日支持 llama.cpp + NVFP4。</li>
+      <li><strong>Perplexity pplx-embed-v2-late</strong>（0.6B / 9B 多模态嵌入，HF）— 检索/RAG 可本地化。</li>
+      <li><strong>Musubi PolicyLM-1.7B</strong> — 开源权重审核决策模型，实时内容审核可用。</li>
+    </ul>
+    <p><strong>云端新增：</strong>Vercel AI Gateway 加入隐身推理模型 <strong>Glyph Cluster</strong>（面向编码与长上下文分析），隐身期内对购买 AI Gateway 额度的 Pro / Enterprise 团队免费，支持 function calling 与流式；<strong>但不提供零数据保留，提示词可能被用于模型改进</strong>——别拿它跑敏感代码。</p>
+    <p><strong>窗口期：</strong>Claude 免费额度重置至 <strong>10/22</strong>；<strong>智谱 ZCode 补偿 10/7 已到期</strong>（是否延续待观察）；MiMo-V2.6 Flash 在 OpenCode 仍限时免费。</p>
+    <p><strong>踩坑表：</strong>需手机验证 — Mistral / NVIDIA NIM / ModelScope / 硅基流动；需绑卡 — Nebius / Cerebras / Together（$5）/ Z.AI / DeepSeek / Fireworks / Novita / DeepInfra / Vercel AI Gateway；<strong>GitHub Models 已于 7/30 退役</strong>。</p>
+  </div>
+
+  <!-- ============ 关键数字 ============ -->
+  <div class="sec-title p">10 项关键数字</div>
+  <div class="grid">
+    <div class="num"><div class="v">-75% / -90%</div><div class="k">Claude Haiku 5.5 平均成本降幅 / 短请求降幅</div></div>
+    <div class="num"><div class="v">$0.10 / $0.50</div><div class="k">Haiku 5.5 每百万 token 输入 / 输出价（≤10 万 token 请求）</div></div>
+    <div class="num"><div class="v p">12 亿+</div><div class="k">GPT-6 + Intelligent UI 覆盖的 ChatGPT 周活用户</div></div>
+    <div class="num"><div class="v g">8ms</div><div class="k">Liquid AI d1-3B 在 RTX 4090 上的单问延迟</div></div>
+    <div class="num"><div class="v g">48.57</div><div class="k">d1-3B 在 Decision Index v0.2.1 的得分（10B 以下第一）</div></div>
+    <div class="num"><div class="v">2,400 万+</div><div class="k">Hermes Agent 累计下载 / 克隆次数</div></div>
+    <div class="num"><div class="v">2.5%</div><div class="k">Hermes 占全球 AI token 推理用量的比例</div></div>
+    <div class="num"><div class="v p">2 万亿次/月</div><div class="k">所有 Copilot+ PC 的本地推理量</div></div>
+    <div class="num"><div class="v w">100% vs 19%</div><div class="k">NVIDIA DOCA Agent Skills：用技能 vs 不用，代理满足清单项比例</div></div>
+    <div class="num"><div class="v w">53.6% vs 93.1%</div><div class="k">GPT-6 Astra 与人类在「第六感」直觉视觉基准上的通过率</div></div>
+  </div>
+
+  <!-- ============ 顺带一提 ============ -->
+  <div class="sec-title">顺带一提 · 16 条</div>
+  <div class="misc">
+    <ol>
+      <li><b>Z.AI 发布 GLM 5.3 Fast</b>（10/7）——本周最新模型，GLM 5.3 系列再补一档速度版；GLM 5.3-Flash 已明确跑在国产 AI 芯片上。</li>
+      <li><b>Perplexity pplx-embed-v2-late</b>——late-interaction 多模态嵌入，0.6B 与 9B 两档，文本/图像/视觉文档共享嵌入空间（小模型可查大模型建的索引），ViDoRe v3 等基准达 SOTA。</li>
+      <li><b>Musubi PolicyLM-1.7B</b>——开源权重审核分类器，给一条消息 + 一份政策，100ms 内返回每个类别的分数，专为实时审核流水线设计。</li>
+      <li><b>Scale Labs「Humanity's Sixth Sense」直觉视觉基准</b>——522 个图像/视频任务，测空间、因果与社交理解。人类通过率 <b>93.1%</b>，最强模型 GPT-6 Astra 仅 <b>53.6%</b>，中位模型 30.9%。视觉直觉这块差距还很大。</li>
+      <li><b>Scale AI 开源 AgentEnv</b>——支撑其内部 RL 环境的框架，48 种内置步骤类型搭建 agent 训练世界，走 MCP 与 A2A 协议，支持本地与 AWS / GCP。</li>
+      <li><b>NVIDIA DOCA AI Agent Skills</b>——在 GitHub 提供编码代理可验证的 API 签名、硬件要求与构建约束。65 个提示评测中，用技能的代理 <b>100% 满足</b>清单项（不用仅 19%）；在 BlueField-3 上写 RDMA 应用时手写代码减少 <b>73%</b>。</li>
+      <li><b>NVIDIA PivotOPD</b>——on-policy 蒸馏框架，训多轮 Agent 识别并纠正早期关键错误，用教师的 gold 与恢复动作引导回归，SWE-Bench Verified 解决率 <b>+3.2%</b>。</li>
+      <li><b>Google Research 专利律师 RCT</b>——133 名专利律师、三个月。AI 辅助让所有人的起草效率都提升，但<b>判断力增益按资历分化</b>：资深律师超对照组 <b>0.45 个标准差</b>，初级律师平均无提升且成绩分化更极端。</li>
+      <li><b>Warp 多代理软件工厂</b>——用「工头 + 实现者（macOS 云机）+ 代码审查者（Linux）」协作构建其 iOS 应用，代理跑在隔离 Docker 里、用 Slack 接单、用 iOS 模拟器截图验证，大量改动无需本地 Xcode。</li>
+      <li><b>GitHub Copilot 本地沙箱 GA</b>（10/7）——MXC 驱动，覆盖 Copilot CLI / 应用 / VS Code Agent Host；可限制文件读写、联网、本地网络、Git 与 GH CLI 凭据，企业可强制策略且开发者无法削弱，<b>含在席位内不加价</b>。</li>
+      <li><b>Cloudflare Agentic Security Harness</b>——Managed Defense 用的证据接地安全 harness，推理前在代码层强制范围边界，先用 Clef 做初步分类，再协调四个专业代理（基于 GPT-5.6 Cyber 与 Anthropic Mythos）。</li>
+      <li><b>LangChain Managed Deep Agents v0.9</b>——新增 Schedules SDK（Agent 自建的提醒与循环任务）与「每次运行配置」（单次部署可为每次执行单独选模型/技能/工具）。</li>
+      <li><b>Replit 预览 Windows 桌面应用</b>——本地构建与运行，每次构建在隔离沙箱内，基于 MXC 与 NVIDIA OpenShell，走早期访问等候名单。</li>
+      <li><b>Jev Router 被 Arena 实测</b>——覆盖 4,700 个 agentic 会话，未能改善帕累托前沿：成本高 <b>38%</b>、延迟高 <b>1.7 倍</b>；但可控性明显更强，得分 <b>+10%</b>，接近 Claude Opus 5.5。</li>
+      <li><b>Swarmchasers 追踪到一支中国 AI agent fleet</b>——9/28 起，经<b>腾讯云香港</b>节点持续查询<b>阿里高德地图</b>的门禁/入口数据；10/4 峰值单日 1,810 份报告、覆盖 213 个地点，最多 14 个实例并发，共记录 428 个 Agent 生成的程序与 1,100+ 反缓存标签。研究方称 Agent 绕过了高德反爬 token。诡异细节：211 份输出标着 "claude"，但代码与响应模式更像<b>腾讯混元 Hy3 / Hy4 与智谱 GLM</b>。这是首次公开记录的「跨云」agent fleet 行为。研究者强调是 fleet（并行不通信），不是 swarm（互相协调）。</li>
+      <li><b>日程提醒（未来 45 天）：</b>10/14 GPT-5.5 退出 ChatGPT / ChatGPT Work / Codex（<b>官方明确不适用于 OpenAI API</b>）；10/15 是 Haiku 4.5 退役的「不早于」下限（非关停日）；10/19 GitHub Copilot 下线 6 个模型（含 GPT-5.5、Gemini 3.7 Flash、Grok 4.5）；10/22 Google 几款 Veo 3.1 预览与 gemini-omni-flash-preview 最早关停；10/23 OpenAI 关停一批旧型号（gpt-4o / gpt-4-turbo / o1 / o3-mini / o4-mini 等，清单里<b>没有</b> GPT-6 系）；10/27 Mistral Large 4 放权重；10/28–29 GitHub Universe。</li>
+    </ol>
+  </div>
+
+  <footer>
+    AI 日报 · 2026-10-08 · 侧重 AI Coding / Working、新模型与开源模型、免卡 OpenAI 兼容免费 API<br>
+    信息源：Anthropic、OpenAI、Microsoft Windows Blog、GitHub Changelog、Liquid AI、Hugging Face、Nous Research、CryptoBriefing、TechCrunch、IT之家、freellm.net、llmperks、Artificial Analysis 等公开报道
+  </footer>
+
+</div>
+</body>
+</html>
