@@ -51,12 +51,12 @@ tbody tr:last-child td{border-bottom:0}
 .tbl td:first-child,.tbl th:first-child{min-width:104px}
 .tbl td:nth-child(2){min-width:142px}
 .tbl code{white-space:normal}
-.sitebar{max-width:880px;margin:18px auto 0;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:0 2px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:11px 2px 10px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;position:sticky;top:0;z-index:30;background:#f4f1ea;border-bottom:1px solid #eae4d9}
 .sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}
 .sitebar a:hover{color:#136a7a}
 .sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}
 .foot{font-size:13px;color:#6a7783;margin-top:36px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
-.secnav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;margin:0 0 8px}
+.secnav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;margin:0 0 10px;position:sticky;top:45px;z-index:20;background:#fffdf9;padding:10px 0 8px;box-shadow:0 1px 0 #eeeae2}
 .secnav a{border-bottom:0;padding:3px 10px;background:#eff4f4;border-radius:3px;color:#26606d;font-weight:600}
 .secnav a:hover{background:#e2eded}
 .secnav .on{background:#1f6f7e;color:#fff}
@@ -80,8 +80,9 @@ NAV = ('<div class="sitebar"><a href="{p}index.html">日报归档</a>'
        '<a href="{p}api.html">免费 API 速查表</a>'
        '<a href="https://github.com/yidasanqian/ai-daily">GitHub</a>'
        '<span class="sp">{tag}</span></div>')
-NAV_CSS = (".sitebar{max-width:880px;margin:18px auto 0;display:flex;gap:18px;align-items:baseline;"
-           "font-size:13.5px;padding:0 2px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}"
+NAV_CSS = (".sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-items:baseline;"
+           "font-size:13.5px;padding:11px 2px 10px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;"
+           "position:sticky;top:0;z-index:30;background:#f4f1ea;border-bottom:1px solid #eae4d9}"
            ".sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}.sitebar a:hover{color:#136a7a}"
            ".sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}"
            "@media(max-width:760px){.sitebar{margin:14px 16px 0;gap:14px}}")
@@ -353,7 +354,8 @@ def build_index(items):
         side_months.append(
             f'<div class="mo"><a class="mt" href="#m-{ym}">{y} 年 {int(m)} 月'
             f'<span>{len(groups[ym])}</span></a><div class="days">{days}</div></div>')
-    side = ('<aside class="side"><div class="sh">按月浏览</div>' + "".join(side_months) + "</aside>")
+    side = ('<aside class="side"><div class="side-inner"><div class="sh">按月浏览</div>'
+            + "".join(side_months) + "</div></aside>")
 
     months = []
     for ym in sorted(groups, reverse=True):
@@ -372,8 +374,9 @@ def build_index(items):
 <style>{BASE_CSS}
 main{{max-width:1120px}}
 .sitebar{{max-width:1120px}}
-.wrap{{display:grid;grid-template-columns:184px minmax(0,1fr);gap:44px;align-items:start}}
-.side{{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding-right:4px;font-size:13px;scrollbar-width:thin}}
+.wrap{{display:grid;grid-template-columns:184px minmax(0,1fr);gap:44px;align-items:stretch}}
+.side{{font-size:13px}}
+.side-inner{{position:sticky;top:52px;max-height:calc(100vh - 72px);overflow:auto;padding-right:4px;scrollbar-width:thin}}
 .side .sh{{font-size:11px;letter-spacing:.14em;color:#9aa7b1;margin:0 0 12px}}
 .side .mo{{margin:0 0 15px}}
 .side .mt{{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:13px;color:#35505c;border-bottom:0;padding:3px 0}}
@@ -397,7 +400,8 @@ main{{max-width:1120px}}
 .list a:hover .t{{color:#136a7a}}
 .list .d{{font-size:13px;color:#9aa7b1;font-variant-numeric:tabular-nums;flex:0 0 84px;padding-top:2px}}
 .list .t{{color:#1b2836;font-size:16px;line-height:1.6}}
-@media(max-width:900px){{main{{max-width:880px}}.wrap{{grid-template-columns:1fr;gap:0}}.side{{position:static;max-height:none;display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid #e3e7e8}}.side .sh{{width:100%;margin:0}}.side .mo{{margin:0}}.side .mt{{display:inline-flex;gap:5px}}.side .mt span::before{{content:'· '}}.side .days{{display:none}}}}
+@media(max-width:900px){{main{{max-width:880px}}.wrap{{grid-template-columns:1fr;gap:0}}.side{{margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid #e3e7e8}}
+.side-inner{{position:static;max-height:none;display:flex;flex-wrap:wrap;gap:10px 18px}}.side .sh{{width:100%;margin:0}}.side .mo{{margin:0}}.side .mt{{display:inline-flex;gap:5px}}.side .mt span::before{{content:'· '}}.side .days{{display:none}}}}
 @media(max-width:760px){{.list a{{flex-direction:column;gap:2px}}.list .d{{flex:none}}}}
 </style></head><body>
 {NAV.format(p="", tag=f"{len(items)} 期")}
