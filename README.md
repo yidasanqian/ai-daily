@@ -49,13 +49,22 @@ build_site.py              一键构建：md 转 HTML、切分节、生成归档
 ./publish.sh
 ```
 
-`publish.sh` 做三件事：跑 `build_site.py` 重建站点、`git add -A` 并提交（消息用当期日期）、推送到 GitHub。
-没有变更时自动跳过提交。手动分步等价于：
+`publish.sh` 一条命令干完全部：重建站点 → 提交（消息用当期日期）→ 推送 →
+轮询 Pages 直到构建到当前 commit → 校验目标页返回 200。没有变更时自动跳过提交。
+
+输出只有两种结果：
+
+```
+PUBLISHED 2026-12-03 pages=built http=200
+URL https://yidasanqian.github.io/ai-daily/site/2026-12-03.html
+```
+
+`PUSHED_UNVERIFIED` 表示推送成功但 Pages 两分钟内没就绪，需要人工看一眼。
+
+手动分步（调试用）：
 
 ```bash
-python3 build_site.py
-git add -A && git commit -m "日报 YYYY-MM-DD"
-git push
+python3 build_site.py && git add -A && git commit -m "日报 YYYY-MM-DD" && git push
 ```
 
 GitHub Pages 从 `main` 分支根目录发布，`.nojekyll` 已就位。推送后约 30 秒生效。
