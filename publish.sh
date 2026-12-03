@@ -1,5 +1,7 @@
 #!/bin/zsh
-# 一键发布：构建站点 → 提交 → 推送。日报写完、速查表更新后运行。
+# 一键发布：构建 → 提交 → 推送 → 等 Pages 构建 → 验证页面可访问。
+# 用法：./publish.sh
+# 成功时最后一行输出 PUBLISHED <日期> pages=built http=200 与 URL。
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -8,11 +10,38 @@ python3 build_site.py
 git add -A
 if git diff --cached --quiet; then
   echo "无变更，跳过提交"
-  exit 0
+else
+  LATEST=$(ls -1 site/*.html | sort | tail -1 | xargs basename | sed 's/\.html$//')
+  git commit -q -m "日报 ${LATEST}"
 fi
 
-LATEST=$(ls -1 site/*.html | sort | tail -1 | xargs basename | sed 's/\.html$//')
-git commit -m "日报 ${LATEST}"
-git push
+SHA=$(git rev-parse HEAD)
 
-echo "已推送 ${LATEST} → https://yidasanqian.github.io/ai-daily/site/${LATEST}.html"
+if ! out=$(git push 2>&1); then
+  echo "$out"
+  echo "PUSH_FAILED"
+  exit 1
+fi
+echo "$out" | grep -q "main -> main" && echo "已推送 $(git log --oneline -1)"
+
+LATEST=$(ls -1 site/*.html | sort | tail -1 | xargs basename | sed 's/\.html$//')
+URL="https://yidasanqian.github.io/ai-daily/site/${LATEST}.html"
+
+# 等 Pages 构建到当前提交（最多约 2 分钟）
+status=unknown
+for i in {1..24}; do
+  line=$(gh api repos/yidasanqian/ai-daily/pages/builds/latest --jq '.status + " " + .commit' 2>/dev/null || echo "unknown -")
+  status=${line%% *}
+  built_sha=${line##* }
+  [[ "$status" == "built" && "$built_sha" == "$SHA" ]] && break
+  sleep 5
+done
+
+code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$URL")
+
+if [[ "$code" == "200" && "$status" == "built" ]]; then
+  echo "PUBLISHED ${LATEST} pages=built http=200"
+else
+  echo "PUSHED_UNVERIFIED ${LATEST} pages=${status} http=${code}"
+fi
+echo "URL ${URL}"
