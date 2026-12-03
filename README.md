@@ -16,8 +16,8 @@
 
 ```
 index.html                 归档页（生成物）
-api.html                   速查表首页：数字概览 + 六个分节入口（生成物）
-api/1-providers.html       分节页：免卡提供方主表
+api.html                   速查表首页 = 主表（43 家提供方），其余五节从表头胶囊跳转（生成物）
+api/1-providers.html       旧链接跳转存根，指向 ../api.html
 api/2-top-models.html      分节页：免费池里的高分模型
 api/3-credits.html         分节页：签到 / 赠额与到期时间
 api/4-pitfalls.html        分节页：坑与边界
@@ -30,9 +30,12 @@ build_site.py              一键构建：md 转 HTML、切分节、生成归档
 
 日报只有一套文件：`site/` 下的 ASCII 名。仓库里不再保留中文名副本。
 
-速查表按 `##` 分节，一节一个 HTML，首页只放概览和入口——单页最大约 55KB，
-不会一次把 128KB 全塞进上下文。新增或改名分节时，同步改 `build_site.py`
-里的 `SECTION_META`（slug、短标题、一句话说明）。
+速查表按 `##` 分节：主表放在 `api.html` 首屏（打开就能查），其余五节各自成页，
+单页最大约 55KB，不会一次把 128KB 全塞进上下文。新增或改名分节时，同步改
+`build_site.py` 里的 `SECTION_META`（slug、短标题、一句话说明）。
+
+归档页 `index.html` 左侧是 month/day 导航：按月分组、日期做成芯片，当前最新一期高亮；
+窄屏折叠成月份胶囊。
 
 如果每日自动化在根目录生成了 `AI日报-YYYY-MM-DD.html`，`build_site.py` 会把它搬进
 `site/` 并删除根目录那份——所以 `.gitignore` 里挡掉了这个模式，避免两套文件被一起提交。

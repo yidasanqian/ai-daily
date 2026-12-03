@@ -222,53 +222,73 @@ def build_api_pages():
     pre, secs = split_sections(md)
     os.makedirs(API, exist_ok=True)
 
-    # 首页：折叠摘要 + 数字 + 分节入口
-    pre_html = md_to_html(pre)
-    pre_html = re.sub(r"<h1>.*?</h1>\s*", "", pre_html, count=1)
+    def pills(cur, root=False):
+        parts = ['<div class="secnav">']
+        for j, sec in enumerate(secs):
+            if j == 0:
+                href = "api.html" if root else "../api.html"
+            else:
+                href = (f"api/{j+1}-{SECTION_META[j][0]}.html" if root
+                        else f"{j+1}-{SECTION_META[j][0]}.html")
+            cls = ' class="on"' if j == cur else ""
+            parts.append(f'<a{cls} href="{href}">{label_for(j, sec)}</a>')
+        parts.append("</div>")
+        return "".join(parts)
+
+    def body_of(sec):
+        h = md_to_html("## " + sec["title"] + "\n" + "\n".join(sec["lines"]))
+        return re.sub(r"<h2[^>]*>.*?</h2>\s*", "", h, count=1)
+
+    # 首页 = 主表（section 1），其余五节作为入口卡放在表后
+    pre_html = re.sub(r"<h1>.*?</h1>\s*", "", md_to_html(pre), count=1)
     m = re.search(r"<blockquote>.*?</blockquote>", pre_html, re.S)
     upd = ""
     if m:
         upd = ('<details class="upd"><summary>' + UPDATED +
                ' 更新摘要（口径变更、新增与排除项）</summary>' + m.group(0) + "</details>")
         pre_html = pre_html[:m.start()] + pre_html[m.end():]
-    upd_css = (".upd{margin:18px 0;border:1px solid #dfe6e6;border-left:3px solid #1f6f7e;background:#f6f9f9;"
+    upd_css = (".upd{margin:16px 0 20px;border:1px solid #dfe6e6;border-left:3px solid #1f6f7e;background:#f6f9f9;"
                "border-radius:0 4px 4px 0}.upd summary{cursor:pointer;padding:12px 18px;font-size:14px;"
                "font-weight:700;color:#1f6f7e;list-style:none}.upd summary::-webkit-details-marker{display:none}"
                ".upd summary::before{content:'＋ ';font-weight:700}.upd[open] summary::before{content:'－ '}"
                ".upd blockquote{margin:0;border-left:0;background:transparent;border-top:1px solid #dfe6e6}")
 
-    cards = []
-    for i, s in enumerate(secs):
-        slug, label, desc = SECTION_META[i] if i < len(SECTION_META) else (f"s{i+1}", "", "")
-        cards.append(f'<a class="card" href="api/{i+1}-{slug}.html"><b>{html.escape(label)}</b>'
-                     f'<span>{html.escape(desc)}</span><em>第 {i+1} / {len(secs)} 节</em></a>')
-    body = (f'<div class="stats"><div><b>43</b><span>免卡提供方</span></div>'
-            f'<div><b>{len(secs)}</b><span>分节</span></div>'
-            f'<div><b>{UPDATED}</b><span>最后更新</span></div></div>'
-            + upd + f'<div class="cards">{"".join(cards)}</div>')
+    cards = "".join(
+        f'<a class="card" href="api/{j+1}-{SECTION_META[j][0]}.html"><b>{label_for(j, secs[j])}</b>'
+        f'<span>{SECTION_META[j][2] if j < len(SECTION_META) else ""}</span>'
+        f'<em>第 {j+1} / {len(secs)} 节</em></a>'
+        for j in range(1, len(secs)))
+
+    stats = (f'<div class="stats"><div><b>43</b><span>免卡提供方</span></div>'
+             f'<div><b>{len(secs)}</b><span>分节</span></div>'
+             f'<div><b>{UPDATED}</b><span>最后更新</span></div></div>')
+
+    body = (stats + pills(0, root=True) + upd + body_of(secs[0])
+            + '<h2>其余章节</h2><div class="cards">' + cards + "</div>")
     page = page_shell("免费 / 免卡 OpenAI 兼容 API 速查表",
-                      "免信用卡、免充值、当前可调用。43 家提供方的 base_url、额度、限流与门槛，拆成六节，按需查看。",
-                      "Cheat sheet · index", body, "", f"更新于 {UPDATED}", upd_css).replace("{p}", "")
+                      "免信用卡、免充值、当前可调用。主表在前，其余五节按需跳转。",
+                      "Cheat sheet · main sheet", body, "", f"更新于 {UPDATED}", upd_css)
+    page = page.replace('href="{p}index.html"', 'href="index.html"').replace('href="{p}api.html"', 'href="api.html"')
     open(os.path.join(ROOT, "api.html"), "w", encoding="utf-8").write(page)
 
-    # 分节页
-    nav_tpl = '<div class="secnav"><a href="../api.html">速查表首页</a>{links}</div>'
-    for i, s in enumerate(secs):
-        slug, label, desc = SECTION_META[i] if i < len(SECTION_META) else (f"s{i+1}", "", "")
-        body_md = "## " + s["title"] + "\n" + "\n".join(s["lines"])
-        body_html = md_to_html(body_md)
-        body_html = re.sub(r"<h2[^>]*>.*?</h2>\s*", "", body_html, count=1)
-        links = "".join(
-            f'<a class="{"on" if j == i else ""}" href="{j+1}-{SECTION_META[j][0]}.html">'
-            f'{label_for(j, t)}</a>'
-            for j, t in enumerate(secs))
-        prev_l = (f'<a href="{i}-{SECTION_META[i-1][0]}.html">← {label_for(i-1, secs[i-1])}</a>'
-                  if i > 0 else "")
+    # 1-providers.html 变成跳转存根，保住旧链接
+    stub = ('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
+            '<title>免卡提供方主表 · 已移到首页</title><link rel="canonical" href="../api.html">'
+            '<meta http-equiv="refresh" content="0;url=../api.html"></head>'
+            '<body style="font:17px/1.8 -apple-system,sans-serif;padding:40px">'
+            '<p>主表已移到 <a href="../api.html">速查表首页</a>，正在跳转…</p></body></html>')
+    open(os.path.join(API, "1-providers.html"), "w", encoding="utf-8").write(stub)
+
+    # 其余分节页
+    for i in range(1, len(secs)):
+        slug, label, desc = SECTION_META[i]
+        prev_i = i - 1
+        prev_l = (f'<a href="../api.html">← 免卡提供方主表</a>' if prev_i == 0 else
+                  f'<a href="{prev_i+1}-{SECTION_META[prev_i][0]}.html">← {label_for(prev_i, secs[prev_i])}</a>')
         next_l = (f'<a class="r" href="{i+2}-{SECTION_META[i+1][0]}.html">{label_for(i+1, secs[i+1])} →</a>'
                   if i + 1 < len(secs) else "")
-        body = nav_tpl.format(links=links) + body_html + f'<div class="pager">{prev_l}{next_l}</div>'
-        p = page_shell(label, desc, f"Cheat sheet · {i+1}/{len(secs)}", body,
-                       "", f"速查表 · {UPDATED}")
+        body = pills(i) + body_of(secs[i]) + f'<div class="pager">{prev_l}{next_l}</div>'
+        p = page_shell(label, desc, f"Cheat sheet · {i+1}/{len(secs)}", body, "", f"速查表 · {UPDATED}")
         p = p.replace('href="{p}index.html"', 'href="../index.html"').replace('href="{p}api.html"', 'href="../api.html"')
         open(os.path.join(API, f"{i+1}-{slug}.html"), "w", encoding="utf-8").write(p)
 
@@ -322,6 +342,19 @@ def build_index(items):
     groups = {}
     for d, t in items:
         groups.setdefault(d[:7], []).append((d, t))
+
+    # 左侧导航：按月分组 + 日期芯片
+    side_months = []
+    for ym in sorted(groups, reverse=True):
+        y, m = ym.split("-")
+        days = "".join(
+            f'<a class="{"now" if d == latest_d else ""}" href="site/{d}.html" title="{html.escape(t)}">{d[8:]}</a>'
+            for d, t in groups[ym])
+        side_months.append(
+            f'<div class="mo"><a class="mt" href="#m-{ym}">{y} 年 {int(m)} 月'
+            f'<span>{len(groups[ym])}</span></a><div class="days">{days}</div></div>')
+    side = ('<aside class="side"><div class="sh">按月浏览</div>' + "".join(side_months) + "</aside>")
+
     months = []
     for ym in sorted(groups, reverse=True):
         rows = "".join(
@@ -329,20 +362,34 @@ def build_index(items):
             f'<span class="t">{html.escape(t) or "（无标题）"}</span></a></li>'
             for d, t in groups[ym])
         y, m = ym.split("-")
-        months.append(f'<section class="m"><h2>{y} 年 {int(m)} 月<span class="c">{len(groups[ym])} 期</span></h2>'
-                      f'<ol class="list">{rows}</ol></section>')
+        months.append(f'<section class="m" id="m-{ym}"><h2>{y} 年 {int(m)} 月'
+                      f'<span class="c">{len(groups[ym])} 期</span></h2><ol class="list">{rows}</ol></section>')
+
     page = f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI 日报归档 · 每日 AI Coding 与免费 API</title>
 <meta name="description" content="每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流，附免卡免充值 OpenAI 兼容 API 与中文 TTS 清单。">
 <style>{BASE_CSS}
+main{{max-width:1120px}}
+.sitebar{{max-width:1120px}}
+.wrap{{display:grid;grid-template-columns:184px minmax(0,1fr);gap:44px;align-items:start}}
+.side{{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding-right:4px;font-size:13px;scrollbar-width:thin}}
+.side .sh{{font-size:11px;letter-spacing:.14em;color:#9aa7b1;margin:0 0 12px}}
+.side .mo{{margin:0 0 15px}}
+.side .mt{{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:13px;color:#35505c;border-bottom:0;padding:3px 0}}
+.side .mt span{{font-size:11.5px;color:#a8b2bb;font-weight:600}}
+.side .mt:hover{{color:#136a7a}}
+.side .days{{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-top:6px}}
+.side .days a{{display:block;text-align:center;padding:3px 0;border-radius:3px;background:#f1f4f4;color:#5c6b78;border-bottom:0;font-variant-numeric:tabular-nums;font-size:12.5px}}
+.side .days a:hover{{background:#e2eded;color:#136a7a}}
+.side .days a.now{{background:#1f6f7e;color:#fff}}
 .hero{{display:block;border:1px solid #dfe6e6;border-left:3px solid #1f6f7e;background:#f6f9f9;padding:18px 22px;margin:0 0 14px;border-radius:0 4px 4px 0}}
 .hero .lab{{font-size:12px;letter-spacing:.12em;color:#1f6f7e;font-weight:700}}
 .hero .dt{{font-size:13px;color:#6a7783;margin-top:6px;display:block}}
 .hero strong{{display:block;font-size:20px;line-height:1.5;margin-top:6px;color:#0f1a26;font-weight:800}}
 .hero:hover strong{{color:#136a7a}}
 .meta{{font-size:14px;color:#6a7783;margin:18px 0 0;padding-top:14px;border-top:1px solid #e3e7e8}}
-.m h2{{font-size:15px;letter-spacing:.06em;color:#35505c;margin:34px 0 0;padding-bottom:9px;border-bottom:1px solid #e3e7e8;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;border-top:0}}
+.m h2{{font-size:15px;letter-spacing:.06em;color:#35505c;margin:34px 0 0;padding-bottom:9px;border-bottom:1px solid #e3e7e8;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;border-top:0;scroll-margin-top:16px}}
 .m h2 .c{{font-size:12px;color:#93a0ab;font-weight:600;letter-spacing:0}}
 .list{{list-style:none;padding:0;margin:0}}
 .list li{{border-bottom:1px solid #eef1f1;margin:0}}
@@ -350,6 +397,7 @@ def build_index(items):
 .list a:hover .t{{color:#136a7a}}
 .list .d{{font-size:13px;color:#9aa7b1;font-variant-numeric:tabular-nums;flex:0 0 84px;padding-top:2px}}
 .list .t{{color:#1b2836;font-size:16px;line-height:1.6}}
+@media(max-width:900px){{main{{max-width:880px}}.wrap{{grid-template-columns:1fr;gap:0}}.side{{position:static;max-height:none;display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid #e3e7e8}}.side .sh{{width:100%;margin:0}}.side .mo{{margin:0}}.side .mt{{display:inline-flex;gap:5px}}.side .mt span::before{{content:'· '}}.side .days{{display:none}}}}
 @media(max-width:760px){{.list a{{flex-direction:column;gap:2px}}.list .d{{flex:none}}}}
 </style></head><body>
 {NAV.format(p="", tag=f"{len(items)} 期")}
@@ -357,12 +405,17 @@ def build_index(items):
 <div class="kicker">Archive · {len(items)} issues</div>
 <h1>AI 日报归档</h1>
 <p class="sub">每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流；同时跟踪免卡、免充值、OpenAI 兼容的免费模型 API 与支持中文音色的 TTS。每条都标注一手来源与口径边界。</p>
+<div class="wrap">
+{side}
+<div class="col">
 <a class="hero" href="site/{latest_d}.html"><span class="lab">最新一期</span><strong>{html.escape(latest_t)}</strong><span class="dt">{latest_d}</span></a>
 <p class="meta">配套速查表：<a href="api.html">免费 API 速查表</a> · 43 家免卡提供方，分六节，按需查看。</p>
 {''.join(months)}
 <div class="foot">
 <p>纯静态站点，GitHub Pages 托管；页面均为自包含 HTML，无外部脚本与字体依赖。</p>
 <p>内容以官方发布、官方 API 直查与一手报道为准；标注「厂商口径」「未复现」的数字不作为承诺。</p>
+</div>
+</div>
 </div>
 </main>
 </body></html>"""
