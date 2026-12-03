@@ -87,6 +87,60 @@ NAV_CSS = (".sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-i
            ".sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}"
            "@media(max-width:760px){.sitebar{margin:14px 16px 0;gap:14px}}")
 
+
+TOP_CSS = ("/*totop*/html{scroll-behavior:smooth}"
+           ".totop{position:fixed;right:18px;bottom:22px;z-index:40;width:40px;height:40px;border-radius:50%;"
+           "background:rgba(31,111,126,.92);color:#fff;display:flex;align-items:center;justify-content:center;"
+           "font-size:17px;line-height:1;text-decoration:none;border:0;box-shadow:0 6px 18px rgba(52,70,91,.22)}"
+           ".totop:hover{background:#1f6f7e;color:#fff}"
+           "@media(max-width:760px){.totop{right:12px;bottom:14px;width:36px;height:36px;font-size:15px}}/*/totop*/")
+
+TOP_HTML = ('<!--totop--><a class="totop" href="#" aria-label="返回顶部" title="返回顶部" '
+            'onclick="window.scrollTo({top:0,behavior:\'smooth\'});return false;">↑</a><!--/totop-->')
+
+
+RAIL_CSS = ("/*mnav*/.mnav{position:fixed;left:10px;top:64px;z-index:35;font-size:12.5px;"
+            "font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}"
+            ".mnav-t{width:38px;height:38px;border:1px solid #e0dad0;background:#fffdf9;border-radius:4px;"
+            "cursor:pointer;font-size:11px;line-height:1.15;color:#35505c;font-weight:700;padding:0}"
+            ".mnav-t:hover{border-color:#1f6f7e;color:#1f6f7e}"
+            ".mnav-b{display:none;margin-top:8px;width:152px;background:#fffdf9;border:1px solid #e6e1d7;"
+            "border-radius:4px;padding:10px 11px;max-height:calc(100vh - 130px);overflow:auto;"
+            "box-shadow:0 10px 28px rgba(52,70,91,.13)}"
+            ".mnav.open .mnav-b{display:block}"
+            ".mnav .sh{font-size:10.5px;letter-spacing:.12em;color:#9aa7b1;margin:0 0 9px}"
+            ".mnav .mo{margin:0 0 12px}"
+            ".mnav .mt{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;"
+            "font-size:12px;color:#35505c;margin-bottom:5px}"
+            ".mnav .mt span{font-size:11px;color:#a8b2bb;font-weight:600}"
+            ".mnav .days{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}"
+            ".mnav .days a{display:block;text-align:center;padding:2px 0;border-radius:3px;background:#f1f4f4;"
+            "color:#5c6b78;text-decoration:none;border-bottom:0;font-variant-numeric:tabular-nums;font-size:11.5px}"
+            ".mnav .days a:hover{background:#e2eded;color:#136a7a}"
+            ".mnav .days a.on{background:#1f6f7e;color:#fff}"
+            "@media(min-width:1280px){.mnav{width:152px}.mnav-t{display:none}.mnav-b{display:block}}"
+            "@media(max-width:900px){.mnav{top:56px;left:8px}}"
+            "@media(max-width:760px){.mnav{display:none}}/*/mnav*/")
+
+RAIL = ('<!--mnav--><nav class="mnav" id="mnav">'
+        '<button class="mnav-t" type="button" onclick="document.getElementById(\'mnav\').classList.toggle(\'open\')">'
+        '月<br>日</button><div class="mnav-b"><div class="sh">按月浏览</div>{body}</div></nav><!--/mnav-->')
+
+
+def rail_html(items, current, prefix):
+    groups = {}
+    for d, _ in items:
+        groups.setdefault(d[:7], []).append(d)
+    out = []
+    for ym in sorted(groups, reverse=True):
+        y, m = ym.split("-")
+        chips = "".join(
+            f'<a class="{"on" if d == current else ""}" href="{prefix}{d}.html">{d[8:]}</a>'
+            for d in sorted(groups[ym], reverse=True))
+        out.append(f'<div class="mo"><div class="mt">{y} 年 {int(m)} 月<span>{len(groups[ym])}</span></div>'
+                   f'<div class="days">{chips}</div></div>')
+    return RAIL.format(body="".join(out))
+
 UPDATED = "2026-12-03"
 
 # 分节页的副标题与 slug，顺序与 md 的 ## 顺序一致
@@ -203,7 +257,7 @@ def page_shell(title, desc, kicker, body, nav, tag, extra_css=""):
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<style>{BASE_CSS}{extra_css}</style></head><body>
+<style>{BASE_CSS}{TOP_CSS}{extra_css}</style></head><body>
 {NAV.format(p="{p}", tag=tag)}
 <main>
 <div class="kicker">{kicker}</div>
@@ -215,10 +269,11 @@ def page_shell(title, desc, kicker, body, nav, tag, extra_css=""):
 <p>最后更新：{UPDATED} · 主表 43 条</p>
 </div>
 </main>
+{TOP_HTML}
 </body></html>"""
 
 
-def build_api_pages():
+def build_api_pages(items):
     md = open(MD, encoding="utf-8").read()
     pre, secs = split_sections(md)
     os.makedirs(API, exist_ok=True)
@@ -270,6 +325,9 @@ def build_api_pages():
                       "免信用卡、免充值、当前可调用。主表在前，其余五节按需跳转。",
                       "Cheat sheet · main sheet", body, "", f"更新于 {UPDATED}", upd_css)
     page = page.replace('href="{p}index.html"', 'href="index.html"').replace('href="{p}api.html"', 'href="api.html"')
+    if items:
+        page = page.replace("</style>", RAIL_CSS + "\n</style>", 1)
+        page = page.replace("<main>", rail_html(items, None, "site/") + "\n<main>", 1)
     open(os.path.join(ROOT, "api.html"), "w", encoding="utf-8").write(page)
 
     # 1-providers.html 变成跳转存根，保住旧链接
@@ -291,6 +349,9 @@ def build_api_pages():
         body = pills(i) + body_of(secs[i]) + f'<div class="pager">{prev_l}{next_l}</div>'
         p = page_shell(label, desc, f"Cheat sheet · {i+1}/{len(secs)}", body, "", f"速查表 · {UPDATED}")
         p = p.replace('href="{p}index.html"', 'href="../index.html"').replace('href="{p}api.html"', 'href="../api.html"')
+        if items:
+            p = p.replace("</style>", RAIL_CSS + "\n</style>", 1)
+            p = p.replace("<main>", rail_html(items, None, "../site/") + "\n<main>", 1)
         open(os.path.join(API, f"{i+1}-{slug}.html"), "w", encoding="utf-8").write(p)
 
 
@@ -298,6 +359,10 @@ def build_api_pages():
 
 def strip_nav(s):
     s = re.sub(r'<div class="sitebar">.*?</div>\s*', "", s, count=1, flags=re.S)
+    s = re.sub(r'<!--mnav-->.*?<!--/mnav-->\s*', "", s, flags=re.S)
+    s = re.sub(r"/\*mnav\*/.*?/\*/mnav\*/", "", s, flags=re.S)
+    s = re.sub(r'<!--totop-->.*?<!--/totop-->\s*', "", s, flags=re.S)
+    s = re.sub(r"/\*totop\*/.*?/\*/totop\*/", "", s, flags=re.S)
     return re.sub(r"\.sitebar\{[^\n]*\n?", "", s)
 
 
@@ -318,23 +383,27 @@ def sync_dailies():
         os.remove(f)
         moved += 1
 
-    items = []
+    # 第一遍：收集日期与标题（侧栏需要完整列表）
+    docs = []
     for f in sorted(glob.glob(os.path.join(SITE, "*.html"))):
         m = re.search(r"(\d{4}-\d{2}-\d{2})", os.path.basename(f))
         if not m:
             continue
-        d = m.group(1)
         s = strip_nav(open(f, encoding="utf-8").read())
-        title = daily_title(s)
+        docs.append((m.group(1), f, s, daily_title(s)))
+    items = sorted([(d, t) for d, _, _, t in docs], reverse=True)
+
+    # 第二遍：写入导航
+    for d, f, s, title in docs:
         num = re.search(r"第\s*(\d+)\s*期", s)
         tag = f"第 {num.group(1)} 期 · {d}" if num else d
         idx = s.find(">", s.find("<body")) + 1
-        s = s[:idx] + "\n" + NAV.format(p="../", tag=tag) + s[idx:]
+        block = ("\n" + NAV.format(p="../", tag=tag) + "\n" + rail_html(items, d, "")
+                 + "\n" + TOP_HTML)
+        s = s[:idx] + block + s[idx:]
         if "</style>" in s:
-            s = s.replace("</style>", NAV_CSS + "\n</style>", 1)
+            s = s.replace("</style>", NAV_CSS + "\n" + RAIL_CSS + "\n" + TOP_CSS + "\n</style>", 1)
         open(f, "w", encoding="utf-8").write(s)
-        items.append((d, title))
-    items.sort(reverse=True)
     return items, moved
 
 
@@ -371,7 +440,7 @@ def build_index(items):
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI 日报归档 · 每日 AI Coding 与免费 API</title>
 <meta name="description" content="每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流，附免卡免充值 OpenAI 兼容 API 与中文 TTS 清单。">
-<style>{BASE_CSS}
+<style>{BASE_CSS}{TOP_CSS}
 main{{max-width:1120px}}
 .sitebar{{max-width:1120px}}
 .wrap{{display:grid;grid-template-columns:184px minmax(0,1fr);gap:44px;align-items:stretch}}
@@ -422,13 +491,14 @@ main{{max-width:1120px}}
 </div>
 </div>
 </main>
+{TOP_HTML}
 </body></html>"""
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page)
 
 
 def main():
-    build_api_pages()
     items, moved = sync_dailies()
+    build_api_pages(items)
     if not items:
         sys.exit("site/ 下没有日报")
     build_index(items)

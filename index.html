@@ -55,7 +55,7 @@ tbody tr:last-child td{border-bottom:0}
 .stats b{display:block;font-size:22px;font-weight:800;color:#0f1a26;line-height:1.3}
 .stats span{font-size:12.5px;color:#6a7783}
 @media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.sitebar{margin:14px 16px 0;gap:14px}.stats{grid-template-columns:1fr 1fr}.pager{flex-direction:column}.pager a{max-width:100%}}
-
+/*totop*/html{scroll-behavior:smooth}.totop{position:fixed;right:18px;bottom:22px;z-index:40;width:40px;height:40px;border-radius:50%;background:rgba(31,111,126,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1;text-decoration:none;border:0;box-shadow:0 6px 18px rgba(52,70,91,.22)}.totop:hover{background:#1f6f7e;color:#fff}@media(max-width:760px){.totop{right:12px;bottom:14px;width:36px;height:36px;font-size:15px}}/*/totop*/
 main{max-width:1120px}
 .sitebar{max-width:1120px}
 .wrap{display:grid;grid-template-columns:184px minmax(0,1fr);gap:44px;align-items:stretch}
@@ -106,4 +106,5 @@ main{max-width:1120px}
 </div>
 </div>
 </main>
+<!--totop--><a class="totop" href="#" aria-label="返回顶部" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a><!--/totop-->
 </body></html>
