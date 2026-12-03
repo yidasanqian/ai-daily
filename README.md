@@ -1,0 +1,34 @@
+# AI 日报
+
+每日 AI 领域重要动态，侧重 **AI coding 与 agent 工作流**；同时跟踪**免卡、免充值、OpenAI 兼容**的免费模型 API，以及支持**中文音色**的 TTS。
+
+- 站点：https://yidasanqian.github.io/ai-daily/
+- 速查表：https://yidasanqian.github.io/ai-daily/api.html
+
+## 内容口径
+
+- 每条都标一手来源；厂商自测分数不与第三方榜混排。
+- 「免费」= 免信用卡、免充值、当前可调用，以官方页面或官方 API 直查为准。
+- 索引站（freellm、llmperks）的数字只作对照，不作承诺。
+- 标注「未复现」「厂商口径」的数字不作为采购或上线依据。
+
+## 结构
+
+```
+index.html                 归档页（由 build_site.py 生成）
+api.html                   免费 API 速查表（由 免费API速查表.md 生成）
+site/YYYY-MM-DD.html       每期日报，ASCII 文件名便于分享
+AI日报-YYYY-MM-DD.html     日报源文件（自包含 HTML，无外部依赖）
+免费API速查表.md           速查表源文件
+build_site.py              一键构建：速查表转 HTML、生成归档、注入导航
+```
+
+## 发布
+
+```bash
+python3 build_site.py
+git add -A && git commit -m "日报 YYYY-MM-DD"
+git push
+```
+
+GitHub Pages 从 `main` 分支根目录发布，`.nojekyll` 已就位。
