@@ -28,20 +28,20 @@ LATEST=$(ls -1 site/*.html | sort | tail -1 | xargs basename | sed 's/\.html$//'
 URL="https://yidasanqian.github.io/ai-daily/site/${LATEST}.html"
 
 # 等 Pages 构建到当前提交（最多约 2 分钟）
-status=unknown
+pstate=unknown
 for i in {1..24}; do
   line=$(gh api repos/yidasanqian/ai-daily/pages/builds/latest --jq '.status + " " + .commit' 2>/dev/null || echo "unknown -")
-  status=${line%% *}
+  pstate=${line%% *}
   built_sha=${line##* }
-  [[ "$status" == "built" && "$built_sha" == "$SHA" ]] && break
+  [[ "$pstate" == "built" && "$built_sha" == "$SHA" ]] && break
   sleep 5
 done
 
 code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$URL")
 
-if [[ "$code" == "200" && "$status" == "built" ]]; then
+if [[ "$code" == "200" && "$pstate" == "built" ]]; then
   echo "PUBLISHED ${LATEST} pages=built http=200"
 else
-  echo "PUSHED_UNVERIFIED ${LATEST} pages=${status} http=${code}"
+  echo "PUSHED_UNVERIFIED ${LATEST} pages=${pstate} http=${code}"
 fi
 echo "URL ${URL}"
