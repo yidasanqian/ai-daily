@@ -15,13 +15,17 @@
 ## 结构
 
 ```
-index.html                 归档页（由 build_site.py 生成）
-api.html                   免费 API 速查表（由 免费API速查表.md 生成）
-site/YYYY-MM-DD.html       每期日报，ASCII 文件名便于分享
-AI日报-YYYY-MM-DD.html     日报源文件（自包含 HTML，无外部依赖）
+index.html                 归档页（生成物）
+api.html                   免费 API 速查表（生成物）
+site/YYYY-MM-DD.html       每期日报（唯一存放位置，ASCII 文件名）
 免费API速查表.md           速查表源文件
-build_site.py              一键构建：速查表转 HTML、生成归档、注入导航
+build_site.py              一键构建：md 转 HTML、生成归档、注入导航
 ```
+
+日报只有一套文件：`site/` 下的 ASCII 名。仓库里不再保留中文名副本。
+
+如果每日自动化在根目录生成了 `AI日报-YYYY-MM-DD.html`，`build_site.py` 会把它搬进
+`site/` 并删除根目录那份——所以 `.gitignore` 里挡掉了这个模式，避免两套文件被一起提交。
 
 ## 发布
 
@@ -31,4 +35,4 @@ git add -A && git commit -m "日报 YYYY-MM-DD"
 git push
 ```
 
-GitHub Pages 从 `main` 分支根目录发布，`.nojekyll` 已就位。
+GitHub Pages 从 `main` 分支根目录发布，`.nojekyll` 已就位。推送后约 30 秒生效。
