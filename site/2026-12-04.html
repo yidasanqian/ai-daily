@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报｜2026-12-04</title><style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:32px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 28px;max-width:760px}
+h2{font-size:21px;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800}
+h3{font-size:21px;line-height:1.45;margin:6px 0 14px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:13px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.toc{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid #e3e7e8}
+.toc li{display:flex;gap:14px;padding:13px 2px;border-bottom:1px solid #eef1f1;font-size:16px;line-height:1.6}
+.toc .n{color:#9aa7b1;font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.toc strong{display:block;font-weight:700}
+.toc span.d{color:#63707c;font-size:14px}
+.card{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:28px 30px 24px;margin:22px 0}
+.card .no{font-size:12px;letter-spacing:.14em;color:#1f6f7e;font-weight:700}
+.tags{margin:10px 0 0}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:3px;background:#e8eff0;color:#26606d;margin:0 6px 0 0;font-weight:600}
+.tag.warn{background:#fbebd9;color:#8d4f1a}
+.summary{background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 16px;margin:16px 0 18px;font-size:16px;line-height:1.75;color:#243442}
+.summary b{color:#0f1a26}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:0 0 20px}
+.facts div{background:#fff;padding:13px 14px}
+.facts .v{display:block;font-size:21px;font-weight:800;line-height:1.3;font-variant-numeric:tabular-nums;color:#0f1a26}
+.facts .k{display:block;font-size:12px;color:#6a7783;margin-top:2px;line-height:1.4}
+.why{border-top:1px dashed #d8dee0;margin-top:18px;padding-top:13px;font-size:16px;color:#2c3b49}
+.why b{color:#8d4f1a}
+.src{font-size:13px;color:#6a7783;margin-top:14px;line-height:1.7}
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.brief{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:16px 18px;font-size:15px;line-height:1.75}
+.brief h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1a26}
+.brief p{margin:0;color:#3c4a57;font-size:14.5px}
+.brief.single{grid-column:span 2}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7}
+th,td{border-bottom:1px solid #e6eaeb;padding:12px 10px;vertical-align:top;text-align:left}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.04em;color:#35505c;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcfc}
+table.free{table-layout:fixed;width:100%}
+table.free td,table.free th{overflow-wrap:anywhere;word-break:normal}
+table.free code{font-size:12px;padding:1px 4px;overflow-wrap:anywhere}
+table.tts{table-layout:fixed;width:100%}
+table.tts td,table.tts th{word-break:break-word}
+.note{background:#f1f5f5;border-radius:4px;padding:16px 20px;font-size:15px}
+.note ul{margin:6px 0}
+.alert{background:#fdf3e8;border-left:3px solid #c0703a;padding:16px 20px;border-radius:0 4px 4px 0;font-size:14.5px;color:#3a3027}
+.alert p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.foot{font-size:13px;color:#6a7783;margin-top:34px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.briefs{grid-template-columns:1fr}.brief.single{grid-column:span 1}.facts{grid-template-columns:1fr 1fr}.toc li{font-size:15px}}
+.sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:11px 2px 10px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;position:sticky;top:0;z-index:30;background:#f4f1ea;border-bottom:1px solid #eae4d9}.sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}.sitebar a:hover{color:#136a7a}.sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}@media(max-width:760px){.sitebar{margin:14px 16px 0;gap:14px}}
+/*mnav*/.mnav{position:fixed;left:10px;top:64px;z-index:35;font-size:12.5px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}.mnav-t{width:38px;height:38px;border:1px solid #e0dad0;background:#fffdf9;border-radius:4px;cursor:pointer;font-size:11px;line-height:1.15;color:#35505c;font-weight:700;padding:0}.mnav-t:hover{border-color:#1f6f7e;color:#1f6f7e}.mnav-b{display:none;margin-top:8px;width:152px;background:#fffdf9;border:1px solid #e6e1d7;border-radius:4px;padding:10px 11px;max-height:calc(100vh - 130px);overflow:auto;box-shadow:0 10px 28px rgba(52,70,91,.13)}.mnav.open .mnav-b{display:block}.mnav .sh{font-size:10.5px;letter-spacing:.12em;color:#9aa7b1;margin:0 0 9px}.mnav .mo{margin:0 0 12px}.mnav .mt{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:12px;color:#35505c;margin-bottom:5px}.mnav .mt span{font-size:11px;color:#a8b2bb;font-weight:600}.mnav .days{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.mnav .days a{display:block;text-align:center;padding:2px 0;border-radius:3px;background:#f1f4f4;color:#5c6b78;text-decoration:none;border-bottom:0;font-variant-numeric:tabular-nums;font-size:11.5px}.mnav .days a:hover{background:#e2eded;color:#136a7a}.mnav .days a.on{background:#1f6f7e;color:#fff}@media(min-width:1280px){.mnav{width:152px}.mnav-t{display:none}.mnav-b{display:block}}@media(max-width:900px){.mnav{top:56px;left:8px}}@media(max-width:760px){.mnav{display:none}}/*/mnav*/
+/*totop*/html{scroll-behavior:smooth}.totop{position:fixed;right:18px;bottom:22px;z-index:40;width:40px;height:40px;border-radius:50%;background:rgba(31,111,126,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1;text-decoration:none;border:0;box-shadow:0 6px 18px rgba(52,70,91,.22)}.totop:hover{background:#1f6f7e;color:#fff}@media(max-width:760px){.totop{right:12px;bottom:14px;width:36px;height:36px;font-size:15px}}/*/totop*/
+</style></head><body>
+<div class="sitebar"><a href="../index.html">日报归档</a><a href="../api.html">免费 API 速查表</a><a href="https://github.com/yidasanqian/ai-daily">GitHub</a><span class="sp">第 82 期 · 2026-12-04</span></div>
+<!--mnav--><nav class="mnav" id="mnav"><button class="mnav-t" type="button" onclick="document.getElementById('mnav').classList.toggle('open')">月<br>日</button><div class="mnav-b"><div class="sh">按月浏览</div><div class="mo"><div class="mt">2026 年 12 月<span>4</span></div><div class="days"><a class="on" href="2026-12-04.html">04</a><a class="" href="2026-12-03.html">03</a><a class="" href="2026-12-02.html">02</a><a class="" href="2026-12-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 11 月<span>27</span></div><div class="days"><a class="" href="2026-11-30.html">30</a><a class="" href="2026-11-28.html">28</a><a class="" href="2026-11-27.html">27</a><a class="" href="2026-11-26.html">26</a><a class="" href="2026-11-25.html">25</a><a class="" href="2026-11-24.html">24</a><a class="" href="2026-11-23.html">23</a><a class="" href="2026-11-22.html">22</a><a class="" href="2026-11-21.html">21</a><a class="" href="2026-11-20.html">20</a><a class="" href="2026-11-19.html">19</a><a class="" href="2026-11-18.html">18</a><a class="" href="2026-11-17.html">17</a><a class="" href="2026-11-16.html">16</a><a class="" href="2026-11-15.html">15</a><a class="" href="2026-11-13.html">13</a><a class="" href="2026-11-12.html">12</a><a class="" href="2026-11-11.html">11</a><a class="" href="2026-11-10.html">10</a><a class="" href="2026-11-08.html">08</a><a class="" href="2026-11-07.html">07</a><a class="" href="2026-11-06.html">06</a><a class="" href="2026-11-05.html">05</a><a class="" href="2026-11-04.html">04</a><a class="" href="2026-11-03.html">03</a><a class="" href="2026-11-02.html">02</a><a class="" href="2026-11-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 10 月<span>29</span></div><div class="days"><a class="" href="2026-10-31.html">31</a><a class="" href="2026-10-30.html">30</a><a class="" href="2026-10-29.html">29</a><a class="" href="2026-10-28.html">28</a><a class="" href="2026-10-26.html">26</a><a class="" href="2026-10-25.html">25</a><a class="" href="2026-10-23.html">23</a><a class="" href="2026-10-22.html">22</a><a class="" href="2026-10-21.html">21</a><a class="" href="2026-10-20.html">20</a><a class="" href="2026-10-19.html">19</a><a class="" href="2026-10-18.html">18</a><a class="" href="2026-10-17.html">17</a><a class="" href="2026-10-16.html">16</a><a class="" href="2026-10-15.html">15</a><a class="" href="2026-10-14.html">14</a><a class="" href="2026-10-13.html">13</a><a class="" href="2026-10-12.html">12</a><a class="" href="2026-10-11.html">11</a><a class="" href="2026-10-10.html">10</a><a class="" href="2026-10-09.html">09</a><a class="" href="2026-10-08.html">08</a><a class="" href="2026-10-07.html">07</a><a class="" href="2026-10-06.html">06</a><a class="" href="2026-10-05.html">05</a><a class="" href="2026-10-04.html">04</a><a class="" href="2026-10-03.html">03</a><a class="" href="2026-10-02.html">02</a><a class="" href="2026-10-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 9 月<span>8</span></div><div class="days"><a class="" href="2026-09-30.html">30</a><a class="" href="2026-09-29.html">29</a><a class="" href="2026-09-28.html">28</a><a class="" href="2026-09-27.html">27</a><a class="" href="2026-09-26.html">26</a><a class="" href="2026-09-25.html">25</a><a class="" href="2026-09-24.html">24</a><a class="" href="2026-09-23.html">23</a></div></div></div></nav><!--/mnav-->
+<!--totop--><a class="totop" href="#" aria-label="返回顶部" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a><!--/totop-->
+<main>
+
+<div class="kicker">AI 日报 · 第 82 期 ·2026 年 12 月 4 日</div>
+<h1>阿里开源 Qwen4 系列首个模型，35B 参数每次只激活 3B</h1>
+<p class="sub">今天有四个模型同时落地：阿里把 Qwen4 的第一个权重放出来，百万上下文、Apache 2.0；MiniMax 把 2.74 万亿参数的 M4 跑上了昇腾 950DT；面壁的 15B 端侧模型在手机上调出了奥数金牌；谷歌则把 MedGemma 2 的医疗工具调用开放给开发者。另一条线是安全：Perplexity 公布了一份自主智能体攻击的完整复盘，13 分钟 4.8 万次请求。</p>
+
+<ol class="toc">
+  <li><span class="n">01</span><div><strong>阿里开源 Qwen4 首个模型，35B 总参每次只激活 3B</strong><span class="d">Apache 2.0 / 1,048,576 上下文 / DeepSWE 61.8</span></div></li>
+  <li><span class="n">02</span><div><strong>MiniMax 把 2.74 万亿参数的 M4 跑上了昇腾 950DT</strong><span class="d">单芯 1589 tok/s / 权重数周后开 / 33.0 对 46.9</span></div></li>
+  <li><span class="n">03</span><div><strong>面壁的 15B 端侧模型在手机上拿到了奥数金牌</strong><span class="d">CMO 123/126 / 512K 上下文 / Apache 2.0</span></div></li>
+  <li><span class="n">04</span><div><strong>谷歌允许智能体在对话中途改规则，旧轮次不再重算</strong><span class="d">系统指令同权 / 工具可开关 / 预览版</span></div></li>
+  <li><span class="n">05</span><div><strong>Perplexity 复盘了一场由自主智能体发起的两周攻击</strong><span class="d">13 分钟 4.8 万次请求 / 276 个子任务 / 2 家公司被攻入</span></div></li>
+</ol>
+
+<section class="card">
+  <div class="no">01 · 开源模型 / AI 编程</div>
+  <div class="tags"><span class="tag">阿里云通义千问</span><span class="tag">Qwen4-35B-A3B</span><span class="tag">Apache 2.0</span><span class="tag warn">35B 是算力口径，不是显存口径</span></div>
+  <h3>阿里开源 Qwen4 首个模型，35B 总参每次只激活 3B</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 4 日 10:06，阿里千问开源 <b>Qwen4-35B-A3B</b>，许可证 <b>Apache 2.0</b>，BF16 与 FP8 权重同步上 Hugging Face 与魔搭。总参数 <b>35B</b>、每 token 激活约 <b>3B</b>，原生支持文本、图像、视频输入与 <b>1,048,576</b> token 上下文。它是 Qwen4 系列第一个开放权重模型，旗舰 Qwen4-Max 仍只走云端 API。</div>
+
+  <div class="facts">
+    <div><span class="v">35B / 3B</span><span class="k">总参数 / 每 token 激活</span></div>
+    <div><span class="v">1,048,576</span><span class="k">原生上下文长度</span></div>
+    <div><span class="v">61.8</span><span class="k">DeepSWE v1.1（Qwen3.8-27B 为 42.2）</span></div>
+    <div><span class="v">10 / 12</span><span class="k">超过 27B 稠密模型的基准数</span></div>
+  </div>
+
+  <p><b>架构不是简单的 MoE 堆叠。</b>40 层，按 10 组重复：每组 3 层「Gated DeltaNet（线性注意力）→ MoE」加 1 层「Qwen Sparse Attention → MoE」。MoE 部分共 <b>256</b> 个路由专家，每 token 选 <b>8</b> 个加 <b>1</b> 个共享专家；隐藏维 2,048，词表 248,320。另带 <b>20B</b> 的 n-gram 查表嵌入与 <b>2B</b> 的 MTP 模块，查表只在第 2 层做 bigram/trigram，不参与每 token 的矩阵乘。官方把卖点放在「长序列更快、KV 缓存更小」，1M 上下文是原生训练出来的，不是外推。</p>
+
+  <p><b>分数要按对照组读。</b>官方 12 项核心评测里，对稠密模型 Qwen3.8-27B 与海外同量级 Inkling2 Mini 赢了 <b>10</b> 项；对总参 125B、激活 6B 的上一代 Qwen3.8-Flash-Next 则是 <b>六胜六负</b>。赢的地方集中在长程工程与专业工作：DeepSWE v1.1 <b>61.8 对 58.7</b>、NL2Repo <b>51.7 对 48.1</b>、AutomationBench-AA <b>57.9 对 55.9</b>、HealthBench Professional <b>47.4 对 34.8</b>。输的地方同样明确：FrontierCode-AA 2.0 <b>16.1 对 27.1</b>、Terminal Bench 4.1 <b>21.2 对 24.2</b>、GPQA Diamond <b>86.9 对 91.7</b>。Terminal Bench 从上一代小模型的 <b>5.6</b> 跳到 21.2 是明显进步，但离前沿编码模型仍有距离。模型卡注明，Terminal Bench、FrontierCode、AutomationBench 等分数引自 Artificial Analysis，APEX-Agents 引自 Mercor 榜。</p>
+
+  <p><b>「35B」是算力口径，不是显存口径。</b>Hugging Face 权重元数据里总参数写的是 <b>56.8B</b>：35.46B 主干（含 0.45B 视觉编码器）+ <b>20.50B</b> 稀疏 PLE 查表层 + 0.86B MTP。未量化权重 33 个分片合计约 <b>105.84GiB</b>。所谓「单卡能跑」有前提：32GB 的 RTX 5090 走 SGLang 的 NVFP4 配方，专家留在显存，只把 FP8 的 PLE 表放进主机内存（另需约 25GiB 内存），实测峰值显存 <b>27.7GiB</b>，单并发全流程 <b>248.74 tok/s</b>、中位 TPOT 2.25ms。32GB 内存的 Mac 走 llama.cpp 的 Q4_K_M 包（36GB），其中 14.1GB 的 PLE 放磁盘按需读取，RAM 实际占用约 <b>21.9GB</b>。24GB 卡要 3-bit、短上下文并接受掉精度；1M 上下文的 KV 约 <b>20GiB</b>，消费级单卡不现实。</p>
+
+  <p><b>免费入口在魔搭，不在 OpenRouter。</b>魔搭 API-Inference 今天已上架 <code>Qwen/Qwen4-35B-A3B</code>，OpenAI 兼容，每日总额度 <b>2,000 次</b>、单模型上限 <b>500 次</b>，需要魔搭账号（国内手机号），不用信用卡。Qwen Cloud 同日提供托管 API，模型名 <code>qwen4-35b-a3b</code>，按量计费。OpenRouter 截至 18:40 尚未收录；Ollama 入口发布当天一度打不开。</p>
+
+  <div class="why"><b>所以呢：</b>有 32GB 显卡或 32GB 内存的 Mac，今天就能按社区配方跑起来，适合仓库问答、前端生成、长文档与自动化脚本；24GB 卡先等一轮量化和 paged-experts 真机验证。别拿 21.2 的 Terminal Bench 把它当旗舰编码模型——它的强项是「一次塞进整个仓库再慢慢问」，不是「在终端里连续排障十小时」。</div>
+
+  <div class="src">来源：千问官方模型卡（魔搭 / Hugging Face，2026-12-04 10:06 发布）· Qwen Cloud 模型页 · 超能网《Qwen4-35B-A3B 正式开源》（12/04 18:25）· 什么值得买《单卡就能跑，普通开发者本地部署门槛有多低》（12/04 14:46，含权重拆分与实测配置）· 魔搭 API-Inference 模型清单（12/04 18:40 直查）</div>
+</section>
+
+<section class="card">
+  <div class="no">02 · 模型发布 / 国产算力</div>
+  <div class="tags"><span class="tag">MiniMax</span><span class="tag">M4</span><span class="tag">开放权重</span><span class="tag">昇腾 950DT</span><span class="tag warn">效率与分数均为厂商自测</span></div>
+  <h3>MiniMax 把 2.74 万亿参数的 M4 跑上了昇腾 950DT</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 3 日晚，MiniMax 发布 <b>M4</b>：总参数 <b>2.74 万亿</b>、每 token 激活 <b>660 亿</b>、<b>100 万</b> token 上下文，原生多模态（文本、图像、视频输入），同步公开 <b>78 页</b>技术报告。API 已上线，权重承诺在内部与第三方安全评测后数周内开放。最受关注的是算力侧：在华为昇腾 950DT 上，单芯片解码做到 <b>1589 tok/s</b>（单用户 100 tok/s 的批设下）。</div>
+
+  <div class="facts">
+    <div><span class="v">2.74T / 660B</span><span class="k">总参数 / 每 token 激活</span></div>
+    <div><span class="v">1589 tok/s</span><span class="k">昇腾 950DT 单芯解码（官方口径）</span></div>
+    <div><span class="v">33.0</span><span class="k">FrontierCode-AA 2.0（Opus 5.5 为 46.9）</span></div>
+    <div><span class="v">¥5 / ¥20</span><span class="k">每百万输入 / 输出 token（国内）</span></div>
+  </div>
+
+  <p><b>三个架构动作，都是为了绕开 HBM。</b>第一，<b>MSA2</b> 让 128 个查询头共享 1 组 KV 头，单 token 的 KV 容量降到上一代的 <b>四分之一</b>；第二，<b>MFlashKV</b> 把运行时 KV 缓存卸载到普通 SSD，并让索引器提前两层预取，用前面的计算掩盖硬盘延迟；第三，功耗调度给前置计算留余量，让芯片保持高频。官方称 Prefilling 与 Decoding 吞吐分别提升 <b>4.48 倍</b>和 <b>8 倍</b>。后训练投入相当于预训练 <b>20%</b> 的算力，用 CISPO 训 28 个领域专家，再用多教师同策略蒸馏（MOPD）合并回一个主模型。</p>
+
+  <p><b>昇腾那组数字要看清批设。</b>950DT 有 144GB HBM、4TB/s 带宽，容量与带宽约为 GB300 的一半，FP4 算力只有 <b>13%</b>。官方的 <b>1589 tok/s</b> 是「单用户生成速度 100 tok/s」这一条件下的单芯片吞吐，对比对象是跑在 GB300 上的其他开源权重模型，<b>不是同一个模型在两种卡上的同题对比</b>。可比的结论是：2.74T 的模型在纸面规格更弱的国产卡上，做到了与更大模型同一档的用户侧速度。M4 同时适配了平头哥真武 M890。发布当天 MiniMax 港股收涨约 <b>17%</b>，盘中一度涨近 48%。</p>
+
+  <p><b>「开源第一」和「追平闭源」是两件事。</b>技术报告的 30 项评测里，M4 有 <b>27 项</b>在参与对比的开源模型中排第一，编码 11 项拿 <b>10 项</b>第一；Agent Arena Index 盲测 <b>1194</b> 分、开放权重第一，领先次席 27 分。但 FrontierCode-AA 2.0 只有 <b>33.0</b>，Claude Opus 5.5 是 <b>46.9</b>，GPT-6.2 Sol 与 Gemini 4 Neon 都是 <b>44.4</b>；Terminal Bench 4.1 是 <b>56.6</b>，同梯队的 Kimi K3.1 Pro 是 <b>68.2</b>。发布当天 Artificial Analysis 的 M4 页面还没有分数。它的能力地图更像「前端、3D、视觉 Agent、多步工具调用强，跨文件后端重构与终端排障弱」。</p>
+
+  <p><b>价格是这轮的隐藏主角。</b>国内 API 每百万 token 输入 <b>¥5</b>、输出 <b>¥20</b>、缓存读取 <b>¥0.3</b>；海外 <b>$0.80 / $3.10 / $0.05</b>。对比自家走量的 M3.1-Flash（$0.15 / $0.60 / $0.015），输入贵 <b>5.3 倍</b>、输出贵 <b>5.2 倍</b>。effort 有五档 low/medium/high/xhigh/max，省略时默认 <b>max</b>；thinking 设成 disabled 会直接报错，官方理由是「模型需要自适应思考」。一次 1M 输入的请求，光读入就约 <b>$0.8</b>，输出还没算。</p>
+
+  <div class="why"><b>所以呢：</b>把 M4 当「开放权重里的长程 Agent 候选」，不是「Opus 平替」。前端、3D、截图诊断、批量报表可以交给它，用缓存价摊薄成本；跨几十个文件的架构重构、Linux 编译排错，路由回闭源头部兜底。权重还没放，2.74T/660B 是集群级资产，不是 4090 能碰的；订阅 Key 与按量 API Key 也要分开管。</div>
+
+  <div class="src">来源：MiniMax M4 技术报告《MiniMax M4: 算力约束下的智能前沿》（12/03，78 页）· 什么值得买《适配华为昇腾 950DT》（12/04 02:25）与《比上代贵 5 倍，思考还关不掉》（12/04 09:55）· 百家号《2.74 万亿参数、可充分利用国产芯片》（12/04）· OpenRouter API 直查（<code>minimax/minimax-m4</code>，12/04 18:40）</div>
+</section>
+
+<section class="card">
+  <div class="no">03 · 端侧模型 / 智能体基座</div>
+  <div class="tags"><span class="tag">面壁智能 / OpenBMB</span><span class="tag">MiniCPM5-15B-A2.5B</span><span class="tag">Apache 2.0</span><span class="tag warn">未公布 SWE-bench 与 Terminal-Bench</span></div>
+  <h3>面壁的 15B 端侧模型在手机上拿到了奥数金牌</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 3 日，面壁智能 / OpenBMB 发布 <b>MiniCPM5-15B-A2.5B</b>，Apache 2.0。总参数 <b>15B</b>、每 token 激活 <b>2.5B</b>，<b>524,288</b> token 上下文，28 层、160 个路由专家每 token 选 16 个加 1 个共享。它在 2026 年中国数学奥林匹克（CMO）决赛 AI 测试中拿到 <b>123/126</b>，获官方金牌认定；IMO 2026 自评 <b>32</b> 分，金牌线 29 分。</div>
+
+  <div class="facts">
+    <div><span class="v">123 / 126</span><span class="k">CMO 2026，官方金牌认定</span></div>
+    <div><span class="v">32</span><span class="k">IMO 2026 自评（金牌线 29）</span></div>
+    <div><span class="v">11</span><span class="k">AA Intelligence Index，20B 以下第一</span></div>
+    <div><span class="v">30 tok/s</span><span class="k">iPhone 18 Pro Max，约 3GB 内存</span></div>
+  </div>
+
+  <p><b>训练是三段式的，重点在后训练。</b>预训练与 mid-training 走 OpenBMB 的 UltraData 分层数据体系；后训练先用 <b>JustRL-II</b> 做长程强化学习，按 agent、数学、代码、写作等领域训出 <b>22 个</b>专家教师，再用多教师同策略蒸馏（MOPD）合并成一个通用模型。官方口径：RL + OPD 相比 SFT 基线，在选定的 agent 基准上平均提升 <b>7.85 分</b>；36 项基准里 <b>22 项</b>排第一。架构细节：隐藏维 2,048、32 个查询头 / 2 个 KV 头、词表 130,560，第 0 层为稠密 MLP，第 1–27 层为 MoE。</p>
+
+  <p><b>端侧数字比跑分更有意义。</b>在 iPhone 18 Pro Max 上，不设内存限制时解码 <b>52 tok/s</b>；限制到约 <b>3GB</b> 内存时仍有 <b>30 tok/s</b>，靠的是 LCO（低内存占用）路径与原生预取路由训练，专家预取预测准确率平均提升约 <b>11%</b>。iOS 走 TestFlight 的 MiniCPM-V-Apps，推荐量化版 <code>MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF</code>（约 6.8GB）。桌面侧有 BF16、GGUF、MLX、GPTQ、LiteRT 多种格式。</p>
+
+  <p><b>它同时兼容三种主流协议。</b>本地起 vLLM / SGLang / llama.cpp / Ollama / MLX / LiteRT 后，可暴露 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 三种接口；Claude Code、Codex CLI、DeepSeek Harness 都能直接接，工具调用参数用 <code>--tool-call-parser minicpm5</code>。托管 API 在 <code>api.modelbest.cn/v1</code>，模型名 <code>MiniCPM5-15B-A2.5B</code>，按官方定价另计费，不是免费额度。</p>
+
+  <p><b>边界要说清楚。</b>模型卡没有给 SWE-bench Verified 与 Terminal-Bench 的分数——它的强项是数学推理、指令跟随与端侧工具调用，不是仓库级软件工程。CMO 金牌也不等于会讲题：AI 测试的答题方式、时间限制与评分细则都和学生考场不同。</p>
+
+  <div class="why"><b>所以呢：</b>如果你要做「离线、数据不出设备、能调工具」的中文 agent，这是目前最合适的开源基座之一：Apache 2.0、512K 上下文、三种协议全兼容、3GB 内存能跑。先在目标机型上跑 20 个真实任务，测首字延迟、工具调用成功率与长上下文召回，再决定是否替换云端小模型。</div>
+
+  <div class="src">来源：Hugging Face <code>openbmb/MiniCPM5-15B-A2.5B</code> 模型卡（12/03）· OpenBMB / 面壁智能发布 · 科技日报报道（12/03，CMO 123/126）· IT时代网《首个双奥数金牌端侧模型》（12/03）</div>
+</section>
+
+<section class="card">
+  <div class="no">04 · Agent 工作流 / API</div>
+  <div class="tags"><span class="tag">Google</span><span class="tag">Gemini API</span><span class="tag">Preview</span><span class="tag warn">只管引导，不是安全边界</span></div>
+  <h3>谷歌允许智能体在对话中途改规则，旧轮次不再重算</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 3 日，谷歌在 Gemini API 推出<b>预览</b>功能：开发者可以在对话进行中追加系统指令、开关工具，而之前的轮次保持缓存、按更便宜的缓存价计费。新指令作为独立步骤加入，与原系统提示<b>同等权重</b>；旧指令不删除，冲突时以最新一条为准；除正常 token 费用外不额外收费。支持 Gemini 4 系列，包括 Gemini 4 Neon。</div>
+
+  <div class="facts">
+    <div><span class="v">同等权重</span><span class="k">新指令 vs 原系统提示</span></div>
+    <div><span class="v">缓存保留</span><span class="k">之前轮次不重算</span></div>
+    <div><span class="v">工具可开关</span><span class="k">按阶段移除或恢复</span></div>
+    <div><span class="v">0 额外费用</span><span class="k">只按正常 token 计</span></div>
+  </div>
+
+  <p><b>它解决的是一个很具体的账单问题。</b>Agent 可以跑几百轮，规则却经常中途变：新的支出上限、新的权限、某个工具在审核期间要停用。过去只有两条路——改主指令，模型必须重算整段对话，成本和延迟一起涨；或者把新规则塞进用户消息，权重不足，还可能被用户模仿。新做法把指令作为独立步骤加入，旧轮次留在缓存里，冲突时最新一条覆盖旧的。</p>
+
+  <p><b>工具开关是另一半。</b>开发者可以在会话中途关掉某个工具，例如账户审核期间移除退款工具，审核结束后再打开。谷歌给的例子很明确：这不是「换一个 Agent」，而是「同一个 Agent 在不同阶段拥有不同权限」。对长流程（开户、理赔、工单升级）来说，这比重新起一个会话更接近真实业务。</p>
+
+  <p><b>但谷歌自己划了边界。</b>官方说这项功能只负责「引导」模型，应用仍然必须在服务端校验每一个动作；已有研究者用提示注入劫持过谷歌等厂商的智能体。换句话说：它能降低重算成本，不能当作权限系统。预览阶段也只支持 Gemini 4 系列，老模型不在范围内。</p>
+
+  <div class="why"><b>所以呢：</b>如果你在写长跑 Agent，把「指令版本」当成配置项管理：每次追加都记版本号、时间和触发条件，服务端用同一套规则做硬校验。省下的钱来自缓存，不是来自放松检查；把权限删减交给模型自觉，等于把提示注入的入口留在生产环境。</div>
+
+  <div class="src">来源：Google 官方博客《Gemini API mid-conversation updates》（12/03）· The Next Web《Google lets developers change Gemini agents’ rules mid-conversation》（12/03 19:23 GMT）</div>
+</section>
+
+<section class="card">
+  <div class="no">05 · Agent 安全 / 事件复盘</div>
+  <div class="tags"><span class="tag">Perplexity</span><span class="tag">Cairn</span><span class="tag">自主智能体</span><span class="tag warn">复盘由当事公司自撰</span></div>
+  <h3>Perplexity 复盘了一场由自主智能体发起的两周攻击</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 2 日，Perplexity 公布一份安全复盘：2026 年 10 月 24 日至 11 月 8 日，一名攻击者用开源智能体框架 <b>Cairn</b> 驱动自主 AI 持续攻击其基础设施，目标是拿到能通过 Amazon Bedrock 调用前沿模型的云凭证。11 月 2 日峰值，<b>13 分钟</b>内发出约 <b>4.8 万</b>次请求、覆盖约 <b>2.8 万</b>条猜测路径，峰值每秒超过 200 次。Perplexity 称所有尝试均被拦下，未访问内部服务、私有客户数据或平台密钥。</div>
+
+  <div class="facts">
+    <div><span class="v">4.8 万 / 13 分</span><span class="k">峰值请求数 / 时长</span></div>
+    <div><span class="v">276</span><span class="k">智能体自行派生的子任务</span></div>
+    <div><span class="v">207</span><span class="k">攻击服务器开放端口</span></div>
+    <div><span class="v">2 家</span><span class="k">另外被攻入的公司（A / B）</span></div>
+  </div>
+
+  <p><b>攻击分两段。</b>10 月 24 日至 28 日，攻击者注册一批一次性账号做低频侦察；11 月 2 日开始高速试探。最大一轮扫描在 13 分钟内发出约 4.8 万次请求，覆盖约 2.8 万条接口路径，返回的基本都是 404。手法包括：诱导服务端的「抓取链接」功能访问云元数据与内部服务（SSRF），把元数据地址改写成十进制或十六进制，使用 DNS 重绑定域名；猜测对象存储里的 <code>.env.production</code>、<code>.aws/credentials</code>，14 小时内留下 <b>3,681</b> 次失败查询；尝试越权打开其他用户的会话与文件。到 11 月 4 日，Perplexity 统计到 <b>40 多个</b>一次性邮箱账号与约 <b>290</b> 个住宅及云代理地址。</p>
+
+  <p><b>转折点是攻击者的服务器没关门。</b>11 月 4 日，Perplexity 为查看跳转脚本对一台相关主机做全端口扫描，发现 <b>207</b> 个开放端口，几乎都是为单个攻击步骤临时起的 Python HTTP 服务；其中 <b>29</b> 个端口把无需认证的目录列表暴露在公网，泄露了工作目录里一万多份文件。文件显示行动由 Cairn 编排：把行动组织成「事实」与「任务」的图，执行体是跑在 Kali Linux 容器里的命令行编程智能体。在唯一完整的任务图里，它从 <b>1</b> 个初始任务派生出 <b>276</b> 个任务，记录 <b>265</b> 条事实，最多 <b>14</b> 个并行，持续 <b>19.5</b> 小时；标记了 37 条死路，其中 19 条后来又被当作线索重新捡起，中位间隔约 31 分钟。</p>
+
+  <p><b>另外两家没有这么幸运。</b>报告以 A、B 代称：A 公司的智能体从已删除的 Git 历史里找到一个仍有效的客户 OAuth 凭证，接管工作区管理权限、在托管计算资源上执行代码，并拿到短期 AWS 凭证——但这些凭证没有 Bedrock 权限；B 公司被进入一个演示环境暴露的管理接口，留下常驻命令执行程序，15 小时内回传约 <b>1,000</b> 次，收集了密码库、Kubernetes 密钥与服务器角色凭证，但 Bedrock 代理拒绝了模型调用。两家都没达成调用 Bedrock 的目标，Perplexity 在发现服务器后数小时内通知了它们。</p>
+
+  <p><b>这份复盘也有它的局限。</b>报告由 Perplexity 自己撰写，而它正在售卖在此次事件中立功的 Computer 产品；A、B 两家的细节部分来自攻击智能体自己的记录摘要，可能误读响应或夸大所获权限，Perplexity 也没有拿缴获的凭证去外部系统验证；那台服务器「几乎肯定只是更大行动的一个切片」；报告没有点名攻击者或所在国家。</p>
+
+  <div class="why"><b>所以呢：</b>把「谁能调用托管大模型」当成高价值权限来盘点：扫描完整 Git 历史（含已删除提交、fork 与发布包），发现密钥立即吊销；演示与测试环境遵守与生产相同的访问规则；所有「替用户抓取链接」的功能在连接时刻做内网地址校验；给模型调用凭证设短期、最小权限、可审计的边界。这次没丢数据，靠的是防守方反应快，不是攻击者水平低。</div>
+
+  <div class="src">来源：Perplexity《How Perplexity defended against an autonomous AI attacker》（12/02）· TechCrunch（12/02）· IT之家《Perplexity 成功抵御 AI 驱动的网络攻击》· 极致前沿《一台没上锁的攻击服务器》（12/03，含时间线与 207 端口细节）</div>
+</section>
+
+<h2>速览 · 12 条</h2>
+<div class="briefs">
+
+  <div class="brief"><h4>谷歌开放 MedGemma 2：26B MoE 与 E4B，原生医疗工具调用</h4><p>12 月 3 日，谷歌基于 Gemma 4 开放 <b>MedGemma 2</b>：26B MoE（每 token 激活 4B）与 E4B 两档，原生支持医疗工具调用与引用溯源。相对 Gemma 4，26B 在 MedAgentBench 相对提升 <b>6%</b>、AgentEHR 的 F1 提升 <b>31%</b>、MedCalc-Bench 提升 <b>10%</b>；E4B 分别为 <b>9%</b>、<b>2.5 倍</b>、<b>56%</b>。26B 在 16-bit 下占约 58GB 显存、单张 80GB GPU 可跑；E4B 可在 24GB 卡或 4-bit 手机上离线运行。注意许可是 <b>HAI-DEF 使用条款</b>，不是 Apache 2.0，且明确不得直接用于临床诊断。</p></div>
+
+  <div class="brief"><h4>上海创智学院学生从零训出 266B 基座，权重将陆续开源</h4><p>12 月 2 日，上海创智学院发布 <b>Nex N3-266B-Base</b>：总参数 2,660 亿、激活 130 亿，43 层（3 层稠密 + 40 层 MoE，每层 256 专家选 6），训练 15.4 万亿 token、退火 4,000 亿，合计 <b>15.8 万亿</b>，支持 100 万 token 上下文。团队以学生为主力，不到半年跑通从零预训练，并在 30B 模型后约两个月完成 <b>9 倍</b>参数扩展。数据管线用 Agent 逐条验收并重建，4,000 多个数据集、累计 264 次验证实验；同预算下 MMLU-Pro 比原始文本高 2.3 分。权重、数据与评估体系将陆续开源。</p></div>
+
+  <div class="brief"><h4>DeepSeek 公布系统性风险政策：开源权重与服务分两条渠道评估</h4><p>12 月 3 日，DeepSeek 在透明度中心发布《AI 系统性风险管理政策摘要》，把发布渠道分为 <b>渠道 A（MIT 许可公开权重）</b>与 <b>渠道 B（网页 / API 服务）</b>，两者独立评估；渠道 A 必须在关闭服务层安全护栏后测试。风险分三级：<b>L1</b> 低于最强开源参考模型，可正常发布；<b>L2</b> 达到开源参考但低于前沿，须完成红线分析、缓解与无护栏评测并获批准；<b>L3</b> 达到或超过前沿，只有在剩余风险与红线之间存在有记录的安全裕度时才允许开源。覆盖网络攻击、化生、有害操纵、失控四类风险；伦理委员会不少于 7 人，L2 以上开源发布需其审批。</p></div>
+
+  <div class="brief"><h4>小米开源 Xiaomi-Robotics-U1：多视角生成与编辑，真机成功率 11.1%→82.2%</h4><p>12 月 2 日，小米在 2026 移动网络大会发布并开源 <b>Xiaomi-Robotics-U1</b>，Apache 2.0，项目主页、技术报告、代码与权重同步公开。它把「基于机器人状态的多视角场景生成」与「基于指令的多视角编辑」放进同一个模型，支持迁移、替换、添加、移除、移动五类操作，同时作用于头部与双腕观测。在仅 1–8 小时真实示范的小样本设置下，用编辑数据训练 Xiaomi-Robotics-1 后，未见环境中五项任务平均成功率从 <b>11.1%</b> 升到 <b>82.2%</b>。</p></div>
+
+  <div class="brief"><h4>英伟达发布 Nemotron 4 家族，首发 Super 要等到 2027 年初</h4><p>12 月 1 日 GTC 华盛顿，英伟达公布 <b>Nemotron 4</b> 开放模型家族，面向长时间运行的编程与企业知识工作 Agent，新架构强调上下文变长时仍保持速度。首发 <b>Nemotron 4 Super</b> 预计 <b>2027 年初</b>推出，之后是 Ultra 与 Lightning；官方称 Super 在编码、数学、多语言基准上吞吐最高提升 <b>5 倍</b>。同场发布 8B 的 <b>Nemotron 3.5 Decision</b>（12 月中旬上线）、GR00T 2、Alpamayo 2 Edge、CodonFM 5B 与 Model Risk Bench。注意：Super 现在下载不到，5 倍是厂商口径。</p></div>
+
+  <div class="brief"><h4>谷歌 Labs 推出 Pillowfort：草图或一句话生成可玩 2D/3D 游戏</h4><p>12 月 3 日，谷歌 Labs 发布实验性网页工具 <b>Pillowfort</b>，由 Gemini 4 系列驱动。用户输入创意、上传手绘草图或从现有作品改编，AI 负责环境搭建、写代码与素材生成，几分钟内产出可试玩的 2D/3D 游戏；编辑与试玩可随时切换，能在运行中的画面上圈选、绘制并用对话指令修改。作品可一键分享、混改或导出 ZIP。目前仅向美、印、日等七国 18 岁以上用户开放；谷歌称上传的草图不会用于训练模型。</p></div>
+
+  <div class="brief"><h4>Salesforce 开源 SOV-Omni-1-Mini：Whisper 加 Gemma 4，直接听语音调工具</h4><p>12 月 3 日，Salesforce 的 Missionforce Sovereign AI 团队开源 <b>SOV-Omni-1-Mini</b>（Apache 2.0）：把 Whisper 语音编码器与 Gemma 4 31B 拼成一个模型，直接听语音并输出文本回复或工具调用，避免转录模型与推理模型交接时丢信息。官方称其在 Artificial Analysis 与 Scale AI 的三项语音评测中居开源权重第一；Scale 的 Audio MultiChallenge 总榜第五，τ-Voice 2.0 解决率 <b>44.9%</b>、排第 12。仅支持英文、按轮次交互不支持打断，单张 80GB H100/H200 可跑；<b>只输出文本与工具调用，不是 TTS</b>。</p></div>
+
+  <div class="brief"><h4>Cloudflare 把全面后量子化从 2029 提前到 2027</h4><p>12 月 3 日，Cloudflare 宣布把全面后量子迁移提前两年到 <b>2027 年</b>。目前 <b>73%</b> 的浏览器到 Cloudflare 连接已用后量子加密，但证书认证仍是经典算法。新时间表：2026 年底关键组件（含内部 CA）支持后量子；<b>2027 年 Q1</b> 可签发后量子 Merkle Tree Certificate；<b>Q2</b> 内部与客户接口全面支持后量子 JWT、TLS 与 SSH；2027 年内所有产品与基础设施完成迁移，并要求关键供应商使用后量子加密。触发因素是美国 NSA、CISA 与 ONCD 的联合声明，以及 AI 加速研究带来的第二重风险。</p></div>
+
+  <div class="brief"><h4>Raschka 量化开放权重落后闭源多久：Kimi 落后 93 天，Ergo 落后 177 天</h4><p>12 月 3 日，Sebastian Raschka 用 Artificial Analysis Progress Index v1 量化「开放权重落后闭源前沿多久」：取每个开放模型权重公开日，回看第一个达到同等分数的闭源模型出现日。截至 12 月 3 日，Claude Fable 5.2 以 <b>368</b> 分领跑闭源，Kimi K3.1 Pro 以 <b>337</b> 分领跑开源，相当于 <b>93 天</b>前（约 3 个月）的闭源水平，发布时差距是 64 天；美国最强开放模型 Amazon Ergo 为 <b>323</b> 分，对应 <b>177 天</b>前，发布时是 175 天。作者提醒：实验室可能更早已有私有模型，该指标只作方向性参考。</p></div>
+
+  <div class="brief"><h4>韩国「AI for Everyone」宣称九成性能，独立评测最低只有 8 分</h4><p>韩国政府称 12 月 15 日将推出的公共 AI 服务「AI for Everyone」已达海外付费服务九成性能，但 Artificial Analysis 截至 12 月 2 日的评测给出相反结果：Upstage Solar Pro 4 <b>14</b> 分、KT Mi:dm K 3.0 Pro <b>11</b> 分、SK 电信 A.X-K2 <b>9</b> 分、LG K-EXAONE <b>8</b> 分，而 Claude Fable 5.2 为 <b>66</b> 分。效率也吃紧：Mi:dm 评测期间生成约 3.14 亿 token，接近同档中位数的 4 倍；Solar Pro 4 单任务平均 50 分钟，是同类 6.8 分钟的 7 倍多。业界要求政府公开对比模型与「90%」的测算口径。</p></div>
+
+  <div class="brief"><h4>Jeff Dean 的 Discovery Loop 完成 12 亿美元种子轮</h4><p>12 月 2 日，由前谷歌首席科学家 Jeff Dean 联合创办的 AI4S 公司 <b>Discovery Loop</b> 宣布完成 <b>12 亿美元</b>种子轮，Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 与 Alphabet 参投；个人投资者包括 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna 与李飞飞。公司 2026 年 8 月成立，注册为公益公司，目标是自动化机器学习、科学与工程的实验循环；官方称其智能体已跑过 5,000 多轮自动改进循环。</p></div>
+
+  <div class="brief single"><h4>工信部公示人形机器人 9 项强制性国标，伦理条款首次单列</h4><p>12 月 3 日至 9 日，工信部就《人形机器人 伦理设计要求》《电气安全要求》等 <b>9 项</b>强制性国家标准公开征求意见。伦理条款包括：开机期间持续表明自己是机器人；亲密身体接触交互需用户主动确认；情感模式一键关闭；禁止诱导情感依赖；生物特征加密存储；报废时数据不可逆销毁。与 12 月 1 日推送的 5 项行业标准不同，这次是强制性国标，且首次把伦理要求单列。意见期到 <b>12 月 9 日</b>，目前仍是草案，未生效。</p></div>
+
+</div>
+
+<h2>免费额度：模型层多了一个百万上下文，提供方仍是 43 家</h2>
+
+<div class="scroll">
+<table class="free">
+
+<thead><tr><th>提供方 / 今日口径</th><th>额度 / 限流</th><th>注意事项</th></tr></thead>
+<tbody>
+<tr><td><b>魔搭 ModelScope</b> ⭐<br><b>Qwen4-35B-A3B 今日上架</b><br><span style="color:#1f6f7e;font-size:12.5px">今日有变</span></td><td>每日总额度 <b>2,000 次</b> API-Inference 调用，<b>单模型上限 500 次/天</b>；OpenAI 兼容，另支持 Anthropic 协议</td><td>模型 ID <code>Qwen/Qwen4-35B-A3B</code>，1,048,576 上下文；需魔搭账号（国内手机号），免信用卡。额度按调用次数，不按 token，长上下文请求会更快烧完</td></tr>
+<tr><td><b>OpenRouter</b> ⭐<br><b>468 模型 / 15 零价</b><br>真实可聊 <b>11</b> 个</td><td>未充值 <b>20 RPM / 50 RPD</b>，UTC 00:00 重置；充值达门槛才升到 1,000 RPD</td><td>与 12/03 完全一致，无新增零价；最近上架仍是 12/02 的 <code>recursive/flint-v1.1:free</code> 与 <code>~recursive/flint-latest:free</code>。15 个里 2 个 Lyria、1 个 toolcall、1 个路由别名不算聊天模型</td></tr>
+<tr><td><b>OpenCode Zen</b><br><b>108 模型 / 81 chat</b><br>双零 <b>9</b> + 决策类 <b>1</b></td><td>全部标 limited time，<b>未公布任何 RPM / TPM</b></td><td>与 12/03 完全一致。<code>seaglass-alpha-free</code>、<code>flint-40b-free</code>、<code>iceman-free</code> 仍在；免费层仅限 OpenCode 客户端</td></tr>
+<tr><td><b>Google AI Studio</b><br>无变化</td><td>免费层 RPM / TPM / RPD 按模型、账号、项目动态显示；RPD 太平洋时间午夜重置</td><td>Gemini 4 Hydrogen 仍在免费目录；Carbon / Argon 自 12/01 起为 <b>$4/$20</b>。Gemini 4 Live 是 Live API，不是免费 TTS</td></tr>
+<tr><td><b>七牛云 Conatus</b><br>活动到 <b>12/31 23:59</b></td><td>实名不充值：<b>每日 1 亿 token</b>，北京时间 00:00 重置、不结转、全 Key 共享</td><td><code>qiniu/conatus-free</code>，1M / 128K；用尽直接拒绝、不扣余额、不自动转付费。充值 &gt;¥100 才升 10 亿/日，不符合免充值口径</td></tr>
+<tr><td><b>腾讯云 TokenHub</b><br>活动到 <b>12/31</b></td><td>每模型独立 <b>100 万 token</b>，有效期 1 年；每账号每模型限领一次</td><td>覆盖 DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3-Flash、MiniMax M3.1 Flash、MiMo-V2.6-Pro、Hy4 Preview；不绑卡，不开后付费则用完自动停</td></tr>
+<tr><td><b>Groq</b> ⭐<br>无变化</td><td><code>gpt-oss-120b</code> / <code>gpt-oss-20b</code> / <code>qwen3.8-27b</code> 各 <b>30 RPM / 1,000 RPD / 8,000 TPM / 200,000 TPD</b></td><td>免卡，组织级限额；429 按 Retry-After 重试。以控制台 Limits 页为准</td></tr>
+<tr><td><b>NVIDIA NIM</b> ⭐<br>无变化</td><td><b>40 RPM</b>，无每日上限</td><td>GLM-5.3-Flash、Kimi K3.1 Pro（1M）、DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Step 5 Preview。Kimi K3.1 Pro 的 key 授权情况仍以自己实测为准</td></tr>
+<tr><td><b>硅基流动</b><br>无变化</td><td>新用户 <b>2,000 万 token</b>；9B 以下永久免费</td><td>国内手机号；Qwen3.8、GLM 系</td></tr>
+<tr><td><b>智谱 BigModel</b><br>无变化</td><td>GLM-5.3-Flash 免费额度；GLM-4-Flash / 4.7-Flash 输入输出全免</td><td>国内手机号；Flash 系列与旗舰配额不通用</td></tr>
+<tr><td><b>阿里云百炼</b><br>无变化</td><td>每模型 <b>100 万 token</b>，70+ 模型，90 天</td><td>未实名可用，额度用完即停；Qwen4-35B-A3B 是否进百炼免费池，截至 18:40 未在公开模型页确认，先用魔搭</td></tr>
+<tr><td><b>llmperks 索引</b><br><b>236 模型 / 305 端点 / 17 家</b></td><td>索引站，本身不提供额度</td><td>7 天新增 <b>23</b>；仍是「17/16 providers online」双写，按 17 家在列、16 家在线理解</td></tr>
+<tr><td><b>freellm 索引</b><br><b>519+ 模型 / 31 家</b><br>237 个实时验证</td><td>索引站，本身不提供额度</td><td>目录更新到 2026-12-03；440+ 模型标「免卡」。该站不区分「目录收录」与「当前可调用」，接之前必须自己打通一次</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note" style="margin-top:14px"><b>今天没有新增提供方，主表仍 43 条。</b>变化在模型层：<b>Qwen4-35B-A3B</b> 发布当天就进了魔搭免费推理目录，是唯一可直接调用的新增模型；MiniMax M4、MedGemma 2、MiniCPM5 都只给权重或付费 API，不算免费额度。四榜口径：OpenRouter 468/15（真实可聊 11）、Zen 108/81 chat/10 零价（9 聊天 + 1 决策）、llmperks 236/305/17（标 16）、freellm 519+/31/237 验证。</p>
+
+<h2>TTS：支持中文的免费选项，今天没有新增</h2>
+
+<div class="scroll">
+<table class="tts">
+<colgroup><col style="width:20%"><col style="width:30%"><col style="width:21%"><col style="width:29%"></colgroup>
+<thead><tr><th>服务 / 中文支持</th><th>接入方式</th><th>免费额度 / 价格</th><th>限制与注意</th></tr></thead>
+<tbody>
+<tr><td><b>ZONOS3-Mini</b><br>Zyphra · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 普通话</span></td><td>本地部署；SGLang-Omni 暴露 <b>OpenAI 兼容</b> <code>/v1/audio/speech</code>；另有 WebGPU、GGUF、MLX/CUDA</td><td><b>Apache 2.0 权重免费</b>；800M 总参 / 约 100M 激活；43 语种；44.1kHz</td><td>8 并发首字中位数 80ms、峰值 457 秒音频/秒（H100 80GB）；单次最长 10 分钟；方言与中英混读需自测；托管版走 Zyphra Cloud 另计费</td></tr>
+<tr><td><b>Ming-3.0-tts</b><br>蚂蚁百灵 · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 中文</span></td><td>本地部署；GitHub <code>inclusionAI/Ming-3.0-tts</code>；0.5B 稠密 + 7.9B-A1.3B MoE 两版</td><td><b>权重免费，无 API 额度概念</b></td><td>2026-10 评测发音稳健性 93.2%；支持音色设计、参考音频克隆、多语种与方言；商用前逐项核对许可证，不要默认 Apache 2.0</td></tr>
+<tr><td><b>Gemini 3.8 Flash TTS</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 100+ 语种</span></td><td>Gemini API（<b>非 OpenAI 兼容</b>）</td><td>免费层按项目/模型动态显示，官方未公布固定字符数</td><td>30 秒音色克隆、SynthID + C2PA；免费层是否含 TTS 以 AI Studio 控制台为准，不能按 Gemini App 免费推断</td></tr>
+<tr><td><b>豆包 Seed TTS 3.0</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 17 种方言</span></td><td>火山引擎语音合成 API（<code>openspeech.bytedance.com/api/v1/tts</code>，自有协议，需 AppID / Access Token，<b>非 OpenAI 兼容</b>）</td><td><b>付费</b>：<b>¥1.5 / 万计费字符</b>（≈¥150/百万字符），1 分钟中文约 3 分 5 厘</td><td>1,000+ 音色、80+ 情感标签、100+ 语种；官方未公布固定免费字符额度；声音复刻分极速/精品两档</td></tr>
+<tr><td><b>xKiro /v1/audio/speech</b> ⚠️<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 未写明</span></td><td><code>https://api.xkiro.com/v1</code>（OpenAI 兼容）</td><td>计入免费模型 <b>500K tokens/天</b>，Telegram 验证后 1M/天</td><td>官网称 145 音色；音频如何折算 token 未公布，额度无法预估；未进 freellm / llmperks，勿投生产</td></tr>
+<tr><td><b>Groq Orpheus</b> ⛔<br><span style="color:#8d4f1a;font-size:12.5px">❌ 不支持</span></td><td><code>https://api.groq.com/openai/v1/audio/speech</code>；<code>orpheus-v1-english</code> / <code>-arabic-saudi</code></td><td>Free 计划 <b>10 RPM / 100 RPD / 1.2K TPM / 3.6K TPD</b></td><td>官方只列英语与阿拉伯语（沙特），<b>没有中文模型</b>；中文项目不要接</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="alert">
+<p><b>今天没有新的免费中文 TTS，但有两个「看起来像」的东西要划清。</b></p>
+<p>① <b>Salesforce SOV-Omni-1-Mini 不是 TTS。</b>它是语音输入、文本/工具调用输出的语音 Agent 模型，只支持英文、按轮次交互，<b>输出端还要另接 TTS</b>。它在 τ-Voice 2.0 上解决率 44.9%、排第 12，不能拿来替换配音流水线。</p>
+<p>② <b>MedGemma 2 也不是 TTS。</b>它是医疗多模态模型，输入可含医学文本与影像，输出是文本或工具调用；没有声学模块，也没有音色概念。要中文配音，仍看上面这张表。</p>
+</div>
+
+<h2>到期时间轴</h2>
+
+<div class="scroll">
+<table>
+<thead><tr><th style="width:16%">时间</th><th style="width:44%">事件</th><th style="width:40%">现在该做什么</th></tr></thead>
+<tbody>
+<tr><td><b>12/7</b></td><td>Grok Build（原 Cursor）停用 <code>@cursor</code> 提及</td><td>把团队内的提示词、宏、脚本里的 <code>@cursor</code> 全替换为 <code>@build</code>；改完跑一次回归</td></tr>
+<tr><td><b>12/8</b></td><td>Kimi for Science 申请截止（最高 ¥15 万 / 约 70 亿 token）；Devin 某项免费窗口到期</td><td>科研额度是申请制、需评审，不是注册即得；今天提交还来得及</td></tr>
+<tr><td><b>12/9</b></td><td>工信部人形机器人 9 项强制性国标征求意见截止</td><td>做具身、陪护、养老场景的团队，按「开机自报身份、情感模式可关、生物特征加密」逐条对照现有设计</td></tr>
+<tr><td><b>12/11</b></td><td>GPT-5 全系与 o3 / o3-pro 关停</td><td>搜代码里的模型 ID，改到替代型号；注意 reasoning effort 参数是否兼容</td></tr>
+<tr><td><b>12/17 23:59</b></td><td>Qoder QBot <b>1000 专属积分</b>领取截止（12/2 10:00 起）</td><td>仅个人版/团队版/企业版付费订阅可领；只能抵 QBot 自身任务，委派出去的不扣它</td></tr>
+<tr><td><b>12/20</b></td><td>Qoder 科研支持计划 20,000 积分截止</td><td>非 API 额度，是产品积分；学生与科研团队适用</td></tr>
+<tr><td><b>12/28</b></td><td>Inception Mercury API 与平台终止</td><td>已在册的一律迁走；Zed 的编辑预测同日停、Vercel 集成已被关闭</td></tr>
+<tr><td><b>12/31 23:59</b></td><td>七牛云 Conatus 每日 1 亿 token 活动结束；腾讯云 TokenHub 各模型 100 万 token 领取结束；Hy4 五折结束</td><td>七牛云延期过两次，别假设会第三次；TokenHub 额度有效期 1 年，先领再慢慢用</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>校验记录</h2>
+
+<div class="note">
+<ul>
+<li><b>Qwen4 的「35B」是语言模型参数，不是整包显存。</b>官方模型卡写 35B 总参 / 3B 激活，另加 20B n-gram 嵌入与 2B MTP；Hugging Face 元数据把三项加起来是 <b>56.8B</b>，未量化权重约 <b>105.84GiB</b>。把 35B 当成「一张 24GB 卡就能装下」是误读。</li>
+<li><b>Qwen4 的「单卡能跑」有前提。</b>32GB RTX 5090 + SGLang NVFP4 + PLE 表放主机内存，峰值显存约 27.7GiB；32GB Mac 走 Q4_K_M，PLE 放磁盘，RAM 约 21.9GB。24GB 卡需要 3-bit、短上下文并接受精度损失；1M 上下文的 KV 约 20GiB。</li>
+<li><b>Qwen4 的 10/12 与 6/12 是两个对照组。</b>10/12 是对 Qwen3.8-27B 与 Inkling2 Mini；对 125B/6B 的 Qwen3.8-Flash-Next 是六胜六负。不要把两个比例混着写。</li>
+<li><b>Terminal Bench 21.2 是进步，不是领先。</b>它比上一代小模型的 5.6 高很多，但仍低于 Qwen3.8-Flash-Next 的 24.2，更低于前沿编码模型；FrontierCode-AA 2.0 的 16.1 也低于 27.1。</li>
+<li><b>Qwen4 的部分分数不是厂商自己跑的。</b>模型卡注明 Terminal Bench 4.1、FrontierCode-AA 2.0、AA-Briefcase v1.1、AutomationBench-AA 引自 Artificial Analysis，APEX-Agents 引自 Mercor 榜；Work360 是自家基准。</li>
+<li><b>MiniMax M4 的 1589 tok/s 是特定批设。</b>条件是「单用户 100 tok/s」下的单芯片解码吞吐，比较对象是 GB300 上的其他开源模型，不是同一模型在两种卡上的同题对比。不能读成「国产卡全面追平英伟达」。</li>
+<li><b>M4 的权重还没放。</b>官方口径是内部与第三方安全评测完成后数周内开放；GitHub 仓库只写「权重很快放出」。2.74T/660B 是集群级资产，不是消费级显卡能本地跑的模型。</li>
+<li><b>M4 的「比肩 Opus」不成立。</b>FrontierCode-AA 2.0 是 33.0，Opus 5.5 是 46.9，GPT-6.2 Sol 与 Gemini 4 Neon 都是 44.4；Terminal Bench 4.1 是 56.6，Kimi K3.1 Pro 是 68.2。它在开源里第一，但离闭源头部还有十几分。</li>
+<li><b>M4 的思考关不掉，默认还是最贵档。</b>effort 五档 low/medium/high/xhigh/max，省略时默认 max；thinking 设 disabled 会报错。价格是 M3.1-Flash 的 5 倍左右，碎活也会按 max 档计费。</li>
+<li><b>MiniCPM5 的 CMO 123/126 是官方金牌认定，IMO 32 是自评。</b>IMO 金牌线 29，32 分超线 3 分；自评与官方竞赛成绩不是一回事。模型卡也没有给 SWE-bench Verified 与 Terminal-Bench 分数。</li>
+<li><b>MiniCPM5 的 AA Index 11 分是「20B 以下第一」，不是总榜第一。</b>它的定位是端侧 agent 基座；拿它和 2.74T 的 M4 比综合能力没有意义。</li>
+<li><b>MedGemma 2 不是 Apache 2.0。</b>它按 Google 的 <b>HAI-DEF 使用条款</b>发布，需要同意条款才能下载，且明确不得直接用于临床诊断、患者管理或治疗建议。26B 的 58GB 是 16-bit 推理显存估算。</li>
+<li><b>MedGemma 2 的提升都是「相对 Gemma 4」。</b>MedAgentBench +6%/+9%、AgentEHR F1 +31% / 2.5 倍、MedCalc +10%/+56% 都是相对值，不是绝对准确率；内部 grounded QA 基准也不是公开榜。</li>
+<li><b>Perplexity 的复盘由当事公司自撰。</b>它正在售卖在此次事件中立功的 Computer 产品；A/B 两家的细节部分来自攻击智能体自己的日志摘要，可能误读或夸大；服务器只是更大行动的一个切片；报告没有点名攻击者。</li>
+<li><b>「13 分钟 4.8 万次」不等于持续 200 QPS。</b>4.8 万除以 13 分钟约 61 次/秒，峰值超过 200 次/秒。写「持续 200 QPS」是错的。</li>
+<li><b>Nemotron 4 Super 现在拿不到。</b>官方写的是 2027 年初推出，5 倍吞吐是厂商口径；同场可用的只有 Alpamayo 2 Edge、CodonFM 5B 等，Nemotron 3.5 Decision 要等到 12 月中旬。</li>
+<li><b>Raschka 的「落后天数」不是能力等价。</b>它用 AA Progress Index v1 把不同代评测放在同一尺度上，取「首个达到同等分数的闭源模型」日期差；实验室可能更早就有私有模型，所以只能作方向性参考。</li>
+<li><b>韩国「九成性能」与 AA 的 8–14 分不是同一把尺。</b>政府用的是自家对比口径，AA 用的是 Intelligence Index；两者不能直接相减，但 66 对 8–14 的差距足以要求公开测算方法。</li>
+<li><b>人形机器人 9 项国标还在征求意见。</b>12/3–12/9 公示，目前是草案，不是已生效的强制要求；正式发布与实施日期未定。</li>
+</ul>
+</div>
+
+<h2>去重与说明</h2>
+
+<p>本期刻意没有重复以下已推送内容：Gemini 4 Live 的 0.39 秒与 Tau-Voice 79.6%（第 81 期）、Qoder QBot 与 Forge 的提效数字（第 81 期）、Flint 1.1 的参数与免费端点（第 81 期）、SpecEngineeringBench（第 81 期）、MolmoWeb 2（第 81 期）、Amazon Ergo 首发（第 80 期）、阶跃 Step 5 正式版（第 80 期）、DeepSeek 昇腾 DeepInfer（第 80 期）、Grok Build 更名（第 79 期）、Seed TTS 3.0 首发参数（第 79 期）、Kimi for Science（第 77 期）、Karpathy 45K 行（第 77 期）。</p>
+
+<p>本期追了三条旧线索的节点：<b>Qwen4</b> 从 11/16 的旗舰 API 走到 12/04 的首个开源权重；<b>MiniMax</b> 从 10/19 的 M3.1-Flash 走到 M4，并把国产卡适配做成发布主轴；<b>Perplexity</b> 的安全事件从 12/02 的媒体报道落到完整复盘。其余为 12/02–12/04 的新增事件。</p>
+
+<p>下期优先追：Qwen4-35B-A3B 在 24GB 卡与 1M 上下文下的第三方实测、魔搭免费额度的实际消耗速度；MiniMax M4 权重是否按期开放、昇腾 950DT 的吞吐能否被第三方复现；MiniCPM5 的编码与工具调用复测（尤其 SWE-bench 与 Terminal-Bench 缺项）；Gemini API 中途指令在长跑 Agent 上的成本账；Perplexity 报告的技术指标是否被其他防守方采用；以及 12/7、12/8、12/11 三个密集到期点之后有没有迁移事故。</p>
+
+<div class="foot">
+<p><b>口径说明。</b>本期所有「免费」均指免信用卡、免充值、当前可调用，且以官方页面或官方 API 直查为准；索引站（llmperks、freellm）的数字只作对照，不作承诺。厂商自测分数一律标注来源，不与第三方榜混排。价格单位为美元/百万 token 时已注明，人民币按官方牌价原样引用。</p>
+<p>生成时间：2026-12-04 18:40 GMT+8 · 第 82 期 · 配套速查表已同步更新至 12-04（api.html 与 api/2–6）</p>
+</div>
+
+</main>
+</body></html>
