@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报｜2026-12-06</title><style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:32px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 28px;max-width:760px}
+h2{font-size:21px;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800}
+h3{font-size:21px;line-height:1.45;margin:6px 0 14px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:13px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.toc{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid #e3e7e8}
+.toc li{display:flex;gap:14px;padding:13px 2px;border-bottom:1px solid #eef1f1;font-size:16px;line-height:1.6}
+.toc .n{color:#9aa7b1;font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.toc strong{display:block;font-weight:700}
+.toc span.d{color:#63707c;font-size:14px}
+.card{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:28px 30px 24px;margin:22px 0}
+.card .no{font-size:12px;letter-spacing:.14em;color:#1f6f7e;font-weight:700}
+.tags{margin:10px 0 0}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:3px;background:#e8eff0;color:#26606d;margin:0 6px 0 0;font-weight:600}
+.tag.warn{background:#fbebd9;color:#8d4f1a}
+.summary{background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 16px;margin:16px 0 18px;font-size:16px;line-height:1.75;color:#243442}
+.summary b{color:#0f1a26}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:0 0 20px}
+.facts div{background:#fff;padding:13px 14px}
+.facts .v{display:block;font-size:21px;font-weight:800;line-height:1.3;font-variant-numeric:tabular-nums;color:#0f1a26}
+.facts .k{display:block;font-size:12px;color:#6a7783;margin-top:2px;line-height:1.4}
+.why{border-top:1px dashed #d8dee0;margin-top:18px;padding-top:13px;font-size:16px;color:#2c3b49}
+.why b{color:#8d4f1a}
+.src{font-size:13px;color:#6a7783;margin-top:14px;line-height:1.7}
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.brief{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:16px 18px;font-size:15px;line-height:1.75}
+.brief h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1a26}
+.brief p{margin:0;color:#3c4a57;font-size:14.5px}
+.brief.single{grid-column:span 2}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7}
+th,td{border-bottom:1px solid #e6eaeb;padding:12px 10px;vertical-align:top;text-align:left}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.04em;color:#35505c;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcfc}
+table.free{table-layout:fixed;width:100%}
+table.free td,table.free th{overflow-wrap:break-word;word-break:normal}
+table.free code{font-size:12px;padding:1px 4px;white-space:nowrap}
+table.tts{table-layout:fixed;width:100%}
+table.tts td,table.tts th{word-break:break-word}
+.note{background:#f1f5f5;border-radius:4px;padding:16px 20px;font-size:15px}
+.note ul{margin:6px 0}
+.alert{background:#fdf3e8;border-left:3px solid #c0703a;padding:16px 20px;border-radius:0 4px 4px 0;font-size:14.5px;color:#3a3027}
+.alert p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.foot{font-size:13px;color:#6a7783;margin-top:34px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.briefs{grid-template-columns:1fr}.brief.single{grid-column:span 1}.facts{grid-template-columns:1fr 1fr}.toc li{font-size:15px}}
+
+.sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:11px 2px 10px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;position:sticky;top:0;z-index:30;background:#f4f1ea;border-bottom:1px solid #eae4d9}.sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}.sitebar a:hover{color:#136a7a}.sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}@media(max-width:760px){.sitebar{margin:14px 16px 0;gap:14px}}
+/*mnav*/.mnav{position:fixed;left:10px;top:64px;z-index:35;font-size:12.5px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}.mnav-t{width:38px;height:38px;border:1px solid #e0dad0;background:#fffdf9;border-radius:4px;cursor:pointer;font-size:11px;line-height:1.15;color:#35505c;font-weight:700;padding:0}.mnav-t:hover{border-color:#1f6f7e;color:#1f6f7e}.mnav-b{display:none;margin-top:8px;width:152px;background:#fffdf9;border:1px solid #e6e1d7;border-radius:4px;padding:10px 11px;max-height:calc(100vh - 130px);overflow:auto;box-shadow:0 10px 28px rgba(52,70,91,.13)}.mnav.open .mnav-b{display:block}.mnav .sh{font-size:10.5px;letter-spacing:.12em;color:#9aa7b1;margin:0 0 9px}.mnav .mo{margin:0 0 12px}.mnav .mt{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:12px;color:#35505c;margin-bottom:5px}.mnav .mt span{font-size:11px;color:#a8b2bb;font-weight:600}.mnav .days{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.mnav .days a{display:block;text-align:center;padding:2px 0;border-radius:3px;background:#f1f4f4;color:#5c6b78;text-decoration:none;border-bottom:0;font-variant-numeric:tabular-nums;font-size:11.5px}.mnav .days a:hover{background:#e2eded;color:#136a7a}.mnav .days a.on{background:#1f6f7e;color:#fff}@media(min-width:1280px){.mnav{width:152px}.mnav-t{display:none}.mnav-b{display:block}}@media(max-width:900px){.mnav{top:56px;left:8px}}@media(max-width:760px){.mnav{display:none}}/*/mnav*/
+/*totop*/html{scroll-behavior:smooth}.totop{position:fixed;right:18px;bottom:22px;z-index:40;width:40px;height:40px;border-radius:50%;background:rgba(31,111,126,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1;text-decoration:none;border:0;box-shadow:0 6px 18px rgba(52,70,91,.22)}.totop:hover{background:#1f6f7e;color:#fff}@media(max-width:760px){.totop{right:12px;bottom:14px;width:36px;height:36px;font-size:15px}}/*/totop*/
+</style></head><body>
+<div class="sitebar"><a href="../index.html">日报归档</a><a href="../api.html">免费 API 速查表</a><a href="https://github.com/yidasanqian/ai-daily">GitHub</a><span class="sp">第 84 期 · 2026-12-06</span></div>
+<!--mnav--><nav class="mnav" id="mnav"><button class="mnav-t" type="button" onclick="document.getElementById('mnav').classList.toggle('open')">月<br>日</button><div class="mnav-b"><div class="sh">按月浏览</div><div class="mo"><div class="mt">2026 年 12 月<span>6</span></div><div class="days"><a class="on" href="2026-12-06.html">06</a><a class="" href="2026-12-05.html">05</a><a class="" href="2026-12-04.html">04</a><a class="" href="2026-12-03.html">03</a><a class="" href="2026-12-02.html">02</a><a class="" href="2026-12-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 11 月<span>27</span></div><div class="days"><a class="" href="2026-11-30.html">30</a><a class="" href="2026-11-28.html">28</a><a class="" href="2026-11-27.html">27</a><a class="" href="2026-11-26.html">26</a><a class="" href="2026-11-25.html">25</a><a class="" href="2026-11-24.html">24</a><a class="" href="2026-11-23.html">23</a><a class="" href="2026-11-22.html">22</a><a class="" href="2026-11-21.html">21</a><a class="" href="2026-11-20.html">20</a><a class="" href="2026-11-19.html">19</a><a class="" href="2026-11-18.html">18</a><a class="" href="2026-11-17.html">17</a><a class="" href="2026-11-16.html">16</a><a class="" href="2026-11-15.html">15</a><a class="" href="2026-11-13.html">13</a><a class="" href="2026-11-12.html">12</a><a class="" href="2026-11-11.html">11</a><a class="" href="2026-11-10.html">10</a><a class="" href="2026-11-08.html">08</a><a class="" href="2026-11-07.html">07</a><a class="" href="2026-11-06.html">06</a><a class="" href="2026-11-05.html">05</a><a class="" href="2026-11-04.html">04</a><a class="" href="2026-11-03.html">03</a><a class="" href="2026-11-02.html">02</a><a class="" href="2026-11-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 10 月<span>29</span></div><div class="days"><a class="" href="2026-10-31.html">31</a><a class="" href="2026-10-30.html">30</a><a class="" href="2026-10-29.html">29</a><a class="" href="2026-10-28.html">28</a><a class="" href="2026-10-26.html">26</a><a class="" href="2026-10-25.html">25</a><a class="" href="2026-10-23.html">23</a><a class="" href="2026-10-22.html">22</a><a class="" href="2026-10-21.html">21</a><a class="" href="2026-10-20.html">20</a><a class="" href="2026-10-19.html">19</a><a class="" href="2026-10-18.html">18</a><a class="" href="2026-10-17.html">17</a><a class="" href="2026-10-16.html">16</a><a class="" href="2026-10-15.html">15</a><a class="" href="2026-10-14.html">14</a><a class="" href="2026-10-13.html">13</a><a class="" href="2026-10-12.html">12</a><a class="" href="2026-10-11.html">11</a><a class="" href="2026-10-10.html">10</a><a class="" href="2026-10-09.html">09</a><a class="" href="2026-10-08.html">08</a><a class="" href="2026-10-07.html">07</a><a class="" href="2026-10-06.html">06</a><a class="" href="2026-10-05.html">05</a><a class="" href="2026-10-04.html">04</a><a class="" href="2026-10-03.html">03</a><a class="" href="2026-10-02.html">02</a><a class="" href="2026-10-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 9 月<span>8</span></div><div class="days"><a class="" href="2026-09-30.html">30</a><a class="" href="2026-09-29.html">29</a><a class="" href="2026-09-28.html">28</a><a class="" href="2026-09-27.html">27</a><a class="" href="2026-09-26.html">26</a><a class="" href="2026-09-25.html">25</a><a class="" href="2026-09-24.html">24</a><a class="" href="2026-09-23.html">23</a></div></div></div></nav><!--/mnav-->
+<!--totop--><a class="totop" href="#" aria-label="返回顶部" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a><!--/totop-->
+<main>
+<div class="kicker">AI 日报 · 第 84 期 · 2026 年 12 月 6 日</div>
+<h1>OpenAI 把 MCP 工具挂成文件夹，智能体用 ls 就能调</h1>
+<p class="sub">周日的新模型不多，但三件与工作流有关的事撞在一起：OpenAI 用文件系统重做工具发现，Cognition 把本地 Agent 的配置整包搬上云，腾讯撤回了限制外部模型的额度方案。另外，谷歌的编程工具冲到 500 万周活并又一次重置额度，做 FLUX 的团队开源了一个不按 token 写字的小模型。</p>
+
+<ol class="toc">
+  <li><span class="n">01</span><div><strong>OpenAI 把 MCP 工具挂成文件夹，智能体用 ls 就能调</strong><span class="d">只读 / FUSE 与 virtio-fs / 仍是演示级</span></div></li>
+  <li><span class="n">02</span><div><strong>Devin 让一条命令把本地编程配置搬到云上，密钥要你逐个点确认</strong><span class="d">7 种 Agent / 5 类卡片 / 只读扫描</span></div></li>
+  <li><span class="n">03</span><div><strong>腾讯撤回了限制外部模型的额度方案，明天起不再卡岗位比例</strong><span class="d">试点一周 / HR 主导 / 2027 年起按预算分配</span></div></li>
+  <li><span class="n">04</span><div><strong>谷歌的编程工具冲到 500 万周活，顺手给所有人重置了一次额度</strong><span class="d">12 月第二次 / 免费版按周刷新 / Hydrogen 免费</span></div></li>
+  <li><span class="n">05</span><div><strong>做 FLUX 的团队开源了一个不按 token 写字的小模型</strong><span class="d">128 token 一块 / 单卡 18GB / 仅限非商用</span></div></li>
+</ol>
+
+<section class="card">
+  <div class="no">01 · Agent 工具链 / 上下文</div>
+  <div class="tags"><span class="tag">OpenAI</span><span class="tag">mcpfs</span><span class="tag">FUSE / virtio-fs</span><span class="tag">Apache-2.0</span><span class="tag warn">演示级，不是生产件</span></div>
+  <h3>OpenAI 把 MCP 工具挂成文件夹，智能体用 ls 就能调</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 1 日，OpenAI 在 GitHub 开源 <b>mcpfs</b>（Rust，Apache-2.0）：把一个或多个 MCP 服务器挂载成<b>只读文件系统</b>，资源与技能变成文件，每个工具变成一条可直接执行的命令。智能体先用 <code>ls</code> 看有哪些工具、用 <code>--help</code> 读说明，再像普通命令一样带参数执行，还能用管道把多个工具串起来。</div>
+
+  <div class="facts">
+    <div><span class="v">2,145</span><span class="k">GitHub stars（12/06 18:40）</span></div>
+    <div><span class="v">3 个</span><span class="k">编译出的二进制</span></div>
+    <div><span class="v">2 种</span><span class="k">挂载后端：FUSE / virtio-fs</span></div>
+    <div><span class="v">0 写入</span><span class="k">文件系统只读</span></div>
+  </div>
+
+  <p><b>它解决的是一笔很具体的账：上下文预算。</b>现在接一个 MCP 服务器，通常是把它的工具清单和 JSON Schema 一次性塞进系统提示。一个中等规模的服务器有几十个工具，光 schema 就能吃掉几千到上万 token；接三四个，模型的注意力还没开始干活就被工具说明占满。mcpfs 把这些说明留在磁盘上：<code>ls tools</code> 只列名字，<code>--help</code> 才读某一个的说明，真正调用时才付参数与结果的 token。这和今年反复出现的「渐进式披露」「工具搜索」是同一个方向，只是换了个更彻底的做法——把工具当文件。</p>
+
+  <p><b>用法是 Unix 那一套。</b>挂载 OpenAI 文档服务器后，目录长这样：<code>tools/</code> 下是可执行命令，<code>resources/</code> 下是资源，<code>skills/</code> 下是带 <code>SKILL.md</code> 的技能目录。<code>list_api_endpoints --help</code> 看用法，<code>search_openai_docs --pretty --query 'Responses API streaming' --limit=1</code> 直接查。参数可以用具名选项，也可以用 JSON 输入；因为工具就是命令，管道天然可用——一个工具的输出可以直接喂给下一个。挂多个服务器时，合并目录会自动加前缀区分，比如两个服务器都有 <code>search</code>，就变成 <code>tools/docs:search</code> 与 <code>tools/local:search</code>。</p>
+
+  <p><b>工程边界写得很清楚，别跳过。</b>第一，它是<b>开发者演示，不是生产可用</b>，README 原话是 “not production ready”；第二，挂载时它会<b>立刻拉取服务器的完整目录</b>，一个慢或出错的服务器会拖住同一挂载下所有服务器的启动；第三，只能在 Linux 上自己编译，需要 Rust、C 编译器、<code>pkg-config</code> 与 OpenSSL 头文件；第四，也是最重要的——<b>能执行挂载工具的任何进程，都能以挂载后端的 MCP 凭据行事</b>。把 bearer token 用在 <code>http://</code> 上会明文传输，官方建议一律用 <code>https://</code>。</p>
+
+  <p><b>为什么值得看一眼。</b>它把「工具发现」从模型推理变成了文件系统操作：<code>ls</code> 不花模型 token，<code>cat</code> 只读你选中的那一个。对已经在沙箱里给 Agent 开 shell 的团队，这比再写一套工具路由更自然；对把 Agent 跑在虚拟机里的团队，virtio-fs 那条路可以把 MCP 能力共享进 guest，而不必在 guest 里再装一遍客户端。</p>
+
+  <div class="why"><b>所以呢：</b>想让 Agent 少背工具 schema、又已经给它开了 shell 的，可以拿一个只读、无敏感权限的 MCP 服务器试挂载，先量三件事：启动延迟、单次 <code>--help</code> 的 token 开销、以及工具名冲突时的前缀是否好用。别接生产，别给写权限，别把长期凭据塞进挂载进程；真要上，固定 commit、自己做镜像、把凭据换成最小权限的短期 token。</div>
+
+  <div class="src">来源：GitHub <code>openai/mcpfs</code> README 与仓库元数据（created 2026-12-01 22:52 UTC，Apache-2.0，Rust，2,145 stars，2026-12-06 18:40 直查）· 腾讯云开发者社区《GitHub 日榜趋势速报 2026-12-06》· AI News Log《2026-12-06 日报》</div>
+</section>
+
+<section class="card">
+  <div class="no">02 · Agent 工作流 / 环境迁移</div>
+  <div class="tags"><span class="tag">Cognition</span><span class="tag">Devin</span><span class="tag">/cloud-setup</span><span class="tag warn">密钥与记忆会被打包</span></div>
+  <h3>Devin 让一条命令把本地编程配置搬到云上，密钥要你逐个点确认</h3>
+
+  <div class="summary"><b>一句话：</b>Cognition 给 Devin Desktop 加了 <code>/cloud-setup</code>：在本地项目里输入这一条命令，它会扫描你机器上 <b>7 种编程 Agent</b> 的配置，把技能、规则、子智能体、MCP、密钥、记忆与环境设置整理成几张卡片，你逐张选择后才会发送到 Devin Cloud。之后云端会话启动时，用的就是你本地那套配置。</div>
+
+  <div class="facts">
+    <div><span class="v">7 种</span><span class="k">可读取的本地 Agent</span></div>
+    <div><span class="v">5 类</span><span class="k">可发送的卡片</span></div>
+    <div><span class="v">1 个</span><span class="k">扫描阶段写入的文件</span></div>
+    <div><span class="v">0 上传</span><span class="k">点「发送」之前</span></div>
+  </div>
+
+  <p><b>它读的是格式，不是内容。</b>扫描范围包括 Claude Code、Codex、Gemini CLI、Antigravity、GitHub Copilot、Grok Build（CLI）与 Grok Build（Cursor），外加 Devin 自己的 <code>.devin</code>。具体看 <code>.claude</code>、<code>.codex</code>、<code>.cursor</code>、<code>.gemini</code>、<code>.copilot</code>、<code>.grok</code>、<code>.agents</code> 这些目录，以及 <code>CLAUDE.md</code>、<code>AGENTS.md</code>、<code>GEMINI.md</code>、<code>.cursorrules</code>、<code>.github/copilot-instructions.md</code>、<code>.mcp.json</code>、<code>.env</code> 与各家的 settings 文件。它会把扫描结果和 Devin Cloud 已有的配置做 diff，然后给你一份计划。</p>
+
+  <p><b>五类卡片对应五个落点。</b><b>Bundled plugins</b> 把本地的技能、规则、子智能体与 MCP 打包成插件；<b>Secrets</b> 是本地 Agent 用到的密钥；<b>Memory</b> 是编程 Agent 存在这台机器上的笔记；<b>Blueprint</b> 是仓库环境设置的草稿；<b>Connections</b> 是市场里有对应插件的 MCP 与已装插件，需要你在云端重新安装。Blueprint 有个前提：项目必须有一个名为 <code>origin</code> 的 git remote，因为蓝图属于仓库；仓库没连到组织时，界面会单独给一张「未连接」的卡片。</p>
+
+  <p><b>安全设计是「默认不动」，但默认不等于安全。</b>官方写得很细：扫描阶段只读，不跑项目代码与安装器，不改不删项目文件，唯一写入是 <code>~/.devin/cloud-setup</code> 下的一个项目 ID；发送前的比对只上传名字，不上传内容；密钥扫描只记录名字与所在文件，不记录值，值只有在 <code>Secrets</code> 卡片里点开眼睛图标才显示，且只有你勾选并发送才会离开本机。这套流程比「把 <code>.env</code> 整个贴进对话」强得多，但它仍然意味着：<b>你勾了什么，云上就有什么</b>。</p>
+
+  <p><b>真正的风险在「记忆」和「密钥」两项。</b>Memory 是 Agent 长期攒下来的笔记，里面可能有客户名、内部路径、事故细节；Secrets 往往是范围很大的长期 key。<code>/cloud-setup</code> 把它们变成一次勾选，方便，也容易手滑。另一个边界是组织开关：Cloud setup 必须由组织开启，不是每个账号都能用。</p>
+
+  <div class="why"><b>所以呢：</b>已经在 Devin Cloud 上跑团队任务、又不想重建一套 skills 与 MCP 的，这条命令能省半天到一天。发送前做三件事：只勾当前项目真正需要的卡片；密钥发完后轮换一次，别把生产主 key 送上去；Memory 先自己读一遍，删掉客户信息与内部地址。个人项目无所谓，企业环境让管理员先确认组织开关与留存策略。</div>
+
+  <div class="src">来源：Devin 官方文档《Devin Cloud setup from local agents》（<code>docs.devin.ai/work-with-devin/cloud-setup</code>，2026-12-06 可查，含 7 种 Agent、5 类卡片、密钥与写入规则）· AI News Log《2026-12-06 日报》· Devin Release Notes（12/05 API 变更）</div>
+</section>
+
+<section class="card">
+  <div class="no">03 · 企业 AI / 额度治理</div>
+  <div class="tags"><span class="tag">腾讯</span><span class="tag">Token 额度</span><span class="tag">混元 Hy4</span><span class="tag warn">内部政策，不是公开 API</span></div>
+  <h3>腾讯撤回了限制外部模型的额度方案，明天起不再卡岗位比例</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 4 日，腾讯 HR 项目组在内网「乐问」发帖：暂停上周推出的 Token 额度试点，<b>从 12 月 7 日起取消对外部模型额度比例的限制</b>。原方案要求 2027 年 1 月 1 日起所有员工默认使用混元 HY4、用外部模型需额外申请额度，并按岗位限制模型类别；新方案改为 2027 年 1 月起由各部门按 Token 总预算自行分配，<b>不再限制模型使用类别</b>。</div>
+
+  <div class="facts">
+    <div><span class="v">12/07</span><span class="k">取消比例限制生效</span></div>
+    <div><span class="v">1 周</span><span class="k">试点存活时间</span></div>
+    <div><span class="v">2027-01</span><span class="k">改为部门按预算分配</span></div>
+    <div><span class="v">9 倍</span><span class="k">Hy4 与 flash 的输出价差</span></div>
+  </div>
+
+  <p><b>原方案的问题不是「省钱」，是「替员工选模型」。</b>按岗位限制模型类别，等于假设「这个岗位只需要这一类模型」；但同一个岗位的日常任务差别很大——写代码、读长文档、做表格、生成图片，需要的模型并不一样。发帖里承认了这一点：「按照岗位限制模型使用类别也不符合目前的业务和管理导向」，并说前期调研论证不充分、「不够尊重员工的选择权」。</p>
+
+  <p><b>新方案把「模型选择」换成了「预算约束」。</b>2027 年 1 月起，部门按 Token 总预算、结合实际情况给员工分配额度，不限制模型类别；公司仍然鼓励优先用 Hy，并把「与 Hy 团队共建、降低 AI 全社会成本」写进了导向。这两句要分开读：<b>不强制的鼓励</b>，和<b>按预算分配</b>，是两种完全不同的治理手法。前者靠性价比竞争，后者靠财务纪律。</p>
+
+  <p><b>混元团队是这次舆论里的「躺枪者」。</b>发帖明确写，试点由 HR 项目组主导，过程中被误解为混元团队推动，给对方带来额外压力与困扰，并为此道歉。这条澄清很重要：它说明这不是模型团队在抢内部份额，而是 HR 在做出海/成本管理时选错了抓手。</p>
+
+  <p><b>另有一条独立的运维截止日，别和这件事混了。</b>腾讯云公告，<b>Hy4 preview（model 值 <code>hy4-preview</code>）于 12 月 7 日 00:00 停止接入</b>，TokenHub、智能体开发平台 ADP、云开发 CloudBase 三处同时受影响，要改成 <code>hy4</code>。价格上 Hy4 是 ¥6 / ¥18 / ¥0.3 每百万（输入 / 输出 / 缓存命中），Hy4 flash 是 ¥0.5 / ¥2 / ¥0.02，输出差 <b>9 倍</b>、缓存命中差 <b>15 倍</b>——真要控成本，按任务分层比按岗位分层合理。</p>
+
+  <div class="why"><b>所以呢：</b>这不是公开 API 的额度变化，外部开发者不受影响，别把它写进「免费额度」清单。对内部做 AI 平台的人，这是一份现成的反面教材：额度治理应该管预算与审计，不该管模型品牌；一旦把「默认用谁」写成制度，反弹会比省钱来得快。用腾讯云 Hy4 的，今天就把 <code>hy4-preview</code> 搜一遍，代码、环境变量、控制台服务绑定、定时任务四处都要改。</div>
+
+  <div class="src">来源：腾讯内网乐问发帖原文（12/04，经澎湃新闻转 21 世纪经济报道，12/05 11:50）· 澎湃新闻《腾讯向员工致歉：取消此前 Token 额度试点的通知》· 腾讯云开发者社区《混元 Hy4-preview 12 月 7 日下线：迁移清单与账单影响》（12/03，含三处接入点与单价）</div>
+</section>
+
+<section class="card">
+  <div class="no">04 · AI 编程 / 免费额度</div>
+  <div class="tags"><span class="tag">Google</span><span class="tag">Antigravity</span><span class="tag">Gemini 4</span><span class="tag warn">产品额度 ≠ API 额度</span></div>
+  <h3>谷歌的编程工具冲到 500 万周活，顺手给所有人重置了一次额度</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 6 日，谷歌 DeepMind 工程师 Varun Mohan 在 X 上宣布，AI 编程工具 <b>Antigravity 的周活跃用户突破 500 万</b>；为庆祝这一里程碑，官方给<b>所有用户重置了 Gemini 额度</b>，不用领、不用点按钮，自动回满。这是 12 月的第二次全员重置，距 12 月 1 日那次不到 5 天。</div>
+
+  <div class="facts">
+    <div><span class="v">500 万</span><span class="k">周活跃用户</span></div>
+    <div><span class="v">第 2 次</span><span class="k">12 月全员额度重置</span></div>
+    <div><span class="v">5 小时</span><span class="k">Pro / Ultra 常规刷新</span></div>
+    <div><span class="v">每周</span><span class="k">免费版常规刷新</span></div>
+  </div>
+
+  <p><b>500 万是「周活」，不是注册数。</b>这个口径比累计下载硬，但仍然是产品侧自报，没有第三方审计。它说明的是使用频率：过去一周真正打开并用了 Antigravity 的人有 500 万——对一个上线不久、需要单独安装的编程工具，这个量级主要来自谷歌账号体系的分发能力，而不是单纯的产品口碑。</p>
+
+  <p><b>额度重置是增长手段，不是新的免费政策。</b>12 月 1 日已经全量重置过一次，这次是第二次，间隔不到 5 天。常规节奏并没有变：免费版<b>每周刷新</b>一次，Google AI Pro / Ultra 订阅用户<b>每 5 小时</b>刷新一次。重置是庆祝里程碑的一次性动作，不会改变你下周的额度。把它当成「以后都随便用」会很快撞墙。</p>
+
+  <p><b>免费版能用哪个模型，边界很清楚。</b>Gemini 4 Hydrogen 面向免费版与 Google AI Plus 等套餐；Gemini 4 Carbon 与 Gemini 4 Neon 需要 Google AI Pro 或更高等级订阅。也就是说，500 万周活里的大部分人用的是 Hydrogen，而不是谷歌最强的那一档。港澳用户现在可以直接使用，不必改账号地区，但同样受套餐限制。</p>
+
+  <p><b>最重要的区分：这是产品内额度，不是 Gemini API 的免费层。</b>Antigravity 的额度只能在它自己的客户端里烧，不能写成 <code>base_url</code> 接进你的程序；Gemini API 的免费层是另一套按项目、按模型动态显示的 RPM / TPM / RPD。两者不互通，也不能互相折算。看到「重置 Gemini 额度」就以为 API 也回满，是这类消息里最常见的误读。</p>
+
+  <div class="why"><b>所以呢：</b>额度见底的，现在确实可以继续跑，尤其是拿 Hydrogen 做重构、补测试、读代码库这类高频任务。但别把 Antigravity 的免费额度写进团队的生产方案：它随时可能再改、再收，且只存在于客户端。要用 Gemini 做服务，仍走 AI Studio 的 API key，按那边的限额规划。</div>
+
+  <div class="src">来源：IT之家《谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度》（12/06 14:52）· Varun Mohan 在 X 的公告（12/06）· 新浪财经《这次重置完 Gemini 额度，下次常规重置要等多久》（引 TokenPost 12/01：Pro / Ultra 每 5 小时、免费版每周）· IT之家（港澳支持与套餐模型分层）</div>
+</section>
+
+<section class="card">
+  <div class="no">05 · 开源模型 / 非自回归</div>
+  <div class="tags"><span class="tag">Black Forest Labs</span><span class="tag">FLUNG 8B</span><span class="tag">Flow Matching</span><span class="tag warn">CC BY-NC，不可商用</span></div>
+  <h3>做 FLUX 的团队开源了一个不按 token 写字的小模型</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 4 日，做 FLUX 图像模型的 Black Forest Labs 发布 <b>FLUNG 8B</b>，这是它第一个语言模型：不逐 token 生成，而是把 <b>128 个 token</b> 当作一块噪声，用 flow matching 并行去噪、一次写出整块。模型 <b>7.9B</b> 参数（含 embedding 9.0B），约 <b>1T</b> token 开源数据从零训练，单卡可跑，许可证是 <b>CC BY-NC 4.0</b>。</div>
+
+  <div class="facts">
+    <div><span class="v">7.9B</span><span class="k">参数（含 embedding 9.0B）</span></div>
+    <div><span class="v">128</span><span class="k">每次并行的 token 块</span></div>
+    <div><span class="v">4.8 → 6.5</span><span class="k">每次前向解出的 token</span></div>
+    <div><span class="v">18GB</span><span class="k">bf16 权重体积</span></div>
+  </div>
+
+  <p><b>它把图像生成的那套搬到了文本。</b>自回归模型一个 token 一次前向，输出越长越慢；FLUNG 先占住 128 个位置，全部填噪声，再用一个双向 Transformer 在 32–64 步里同时精修这 128 个位置。默认采样器在连续 4 步 argmax 不变时提前停止，平均每次前向解出 <b>4.8</b> 个 token；32 步加早停能到 <b>6.5</b> 个。注意这是「每次前向解出的 token 数」，不是墙钟速度——真实吞吐还取决于硬件、批大小、prompt 长度与服务栈。</p>
+
+  <p><b>训练是从零开始的，没借自回归模型的热启动。</b>约 1T token：预训练 0.82T（网页、代码、数学），中训练 200B（更高质量同类数据加指令数据），SFT 4.7B，再做 guidance distillation 与 flow-map step distillation，最后 offline DPO + online GRPO（奖励来自单元测试、参考答案、约束检查器与 LLM judge）。唯一的外部组件是 Qwen3 的 tokenizer（Apache 2.0）。数据全部来自公开集，权重里不再分发训练数据。</p>
+
+  <p><b>分数是厂商自测，且要跟对基线。</b>默认档（4.8 token/前向）：GSM8K <b>87.9</b>、MATH <b>50.5</b>、HumanEval <b>70.7</b>、IFEval <b>76.0</b>、MT-Bench <b>5.68</b>（GPT-4.1 当裁判）。它在非自回归同类里确实能打：LLaDA 8B 是 79.1 / 31.9 / 40.9 / 62.2 / 5.81，Dream 7B 是 81.0 / 39.2 / 58.5 / 62.5 / 5.84。但跟同尺寸自回归模型比，差距明显：OLMo 3 7B 是 92.6 / 87.3 / 83.5 / 85.6 / 8.14。论文自己也只声称「与开源离散扩散模型可比」，没有说追平自回归。</p>
+
+  <p><b>许可证是硬边界。</b>CC BY-NC 4.0，模型卡写明「不用于商业用途或生产部署」，定位是研究 artifact。训练以英文与代码为主，其他语言没有评测。它没有 API、没有产品页、没有价格；权重是一个约 18GB 的 bf16 文件，单卡能加载，但「能跑」不等于「能投产」。</p>
+
+  <div class="why"><b>所以呢：</b>想研究并行解码、给推理栈找另一条路的，这是目前最完整的一份「从零训练语言 flow model」的配方：论文、权重、数据清单、蒸馏与 RL 步骤都给了。要做产品的，今天不要碰：非商用许可、英文为主、质量低于同尺寸自回归模型。真正值得跟踪的是下一代——如果 128 token 块的并行解码在更大规模上成立，输出侧的算力账会被重写；这一代还只是证明「能训出来」。</div>
+
+  <div class="src">来源：Hugging Face 模型卡 <code>black-forest-labs/flung-8b</code>（12/04 09:17 UTC 上权，含参数量、训练配方、许可证与全部自测分数）· 论文《Towards Training Your Language Flow Model from Scratch》（arXiv 2612.06003，Abdessaied 等）· TPS Report / i-Scoop（12/05，含 OLMo 3 7B 对照与 18GB 体积）· Black Forest Labs 官方 X（12/04 17:52 UTC）</div>
+</section>
+
+<h2>速览：十二件今天值得知道的事</h2>
+
+<div class="briefs">
+  <div class="brief"><h4>OpenAI 说内部模型推翻了四维光滑庞加莱猜想，数学界还没验</h4><p>12/04–05，OpenAI 公开数学仓库新增 <b>6 篇</b>预印本（合计约 <b>465 页</b>，主论文 177 页），称一个未具名内部模型构造出「奇异四维球面」，从而否定四维光滑庞加莱猜想。核心命题附 Lean 形式化证明（新增 2,546 个文件，仓库称约 <b>42%</b> 主要结果已形式化），但 Lean 只覆盖「猜想不成立」这一条，不覆盖无穷多个反例与 Yamabe 不变量精确值。截至 12/05 没有独立数学家公开确认，也没有完成同行评审；OpenAI 今年 10 月曾因错误撤回 3 篇 AI 数学论文（据 DNT 报道）。 （来源：OpenAI 数学仓库 GitHub、IT之家、On The Wire）</p></div>
+  <div class="brief"><h4>OpenAI 与 Anthropic 联合说明：未发布模型发现了密码学底层弱点</h4><p>12/05 两家在各自官网同步发声明：研究人员在测试<b>尚未发布</b>的模型时，分别发现部分互联网密码系统在<b>底层数学</b>上的弱点，已上报美国政府并配合披露。声明称不影响 NIST 后量子标准、对公众无直接威胁，也与 Anthropic 近期的格密码论文无关；两家计划在 <b>2027 年上半年</b>完成自身系统向后量子密码迁移。这是 12/02 八家巨头联署的技术背景，不是新的标准变更。 （来源：OpenAI / Anthropic 官网联合声明、TechCrunch）</p></div>
+  <div class="brief"><h4>亚马逊给仓储机器人造了个 620 亿参数的「通用大脑」</h4><p>12/04，亚马逊 FAR 团队发布 <b>FAR-1</b>：<b>60B</b> 的 decoder-only MoE 加 <b>2B</b> 视觉编解码，把文本、图像、分割掩码、深度图与机器人动作放进同一套离散 token。官方称从相机画面到 34 个 token 的回答低于 <b>200 毫秒</b>，已在约 <b>500 台</b>生产机器人上运行，明年计划扩大一个数量级。模型不对外开放，也不是开源权重。 （来源：Amazon FAR 官方博客、路透社）</p></div>
+  <div class="brief"><h4>DeepMind 把近 2.8 万篇论文变成了 Lean 代码，自己先提醒会错</h4><p>Google DeepMind 在 GitHub 开源 <b>Formal Papers</b>：由 AI 把约 <b>27,940 篇</b>数学与计算机论文形式化为 Lean 4，并配套共享库 PaperLib，代码可通过内核检查。官方同时警告：定义与定理表述仍可能与原文不符，「内核通过」不等于「数学上正确」。这是形式化工具链的规模化尝试，不是 2.8 万篇论文都被验证为真。 （来源：Google DeepMind GitHub、官方说明）</p></div>
+  <div class="brief"><h4>FBI 警告：黑客正用 AI 智能体把攻击流程自动化</h4><p>FBI 发布公共服务公告，称至少自 <b>2026 年 10 月</b>起，攻击者使用 ARTEX 等框架实施「智能体式」攻击，把侦察、凭据利用到数据外泄串成一条自动流水线。建议企业用<b>短时效令牌</b>替代长期机器凭据，并限制 Agent 的网络与文件权限。公告把「AI 辅助」与「AI 自主执行」分开描述，后者才是新增风险。 （来源：FBI 公共服务公告）</p></div>
+  <div class="brief"><h4>MiniMax 说 M4.1 在路上，目标是接近 Opus 5.5 而不是超过</h4><p>12/05，MiniMax 开发者关系负责人 Ryan Lee 透露 <b>M4.1</b> 正在训练，团队已找到扩展强化学习的路径；目标是缩小与 Claude Opus 5.5 的差距，<b>不是直接超越</b>。发布时间、参数量、是否开源都没有公布。M4 本体的 2.74T/660B 与昇腾吞吐已在第 82 期推送，这里只记路线更新。 （来源：快科技对 Ryan Lee 的报道）</p></div>
+  <div class="brief"><h4>纯 AI 生成的歌，拿不到 YouTube Premium 的订阅分成了</h4><p>12/04，YouTube 通过官方博客宣布：<b>完全由 AI 生成</b>的音乐不再参与 Premium 订阅收入分成，上传者无法借此获利；歌曲不会被下架，广告分成仍可能保留，但需符合其他营利政策。平台同时上线歌声相似度检测，允许艺人标记欺骗性仿声并申请下架。边界在「完全生成」的判定，人工参与比例怎么算，官方还没给细则。 （来源：YouTube 官方博客、IT之家）</p></div>
+  <div class="brief"><h4>阶跃星辰的期权回购谈崩，至少 10 名前员工提起诉讼</h4><p>据财新报道，阶跃星辰与离职员工的期权回购谈判破裂，至少 <b>10 名</b>前员工在北京、上海提起诉讼，诉求包括把期权平移至国内公司、按当前股权价值回购。公司 2026 年 5 月融资后估值 <b>100 亿美元</b>，是签约时的 <b>10 倍</b>。这是股权结构问题，不影响其模型与 API 的可用性，但会影响人才与合作的稳定性预期。 （来源：财新）</p></div>
+  <div class="brief"><h4>乔治·霍兹说 AI 编程已经超过他自己</h4><p>首位破解 iPhone 的黑客 George Hotz 发文承认，AI 在编程上已超越他：GPT-6.2 Astra、Gemini 4 Neon 与 Anthropic 的模型分别在微型编程、GPU 内核与服务器开发上比他做得更好。他预计一两年内会出现明显更聪明的<b>本地</b>模型。这是个人判断，不是基准测试；但出自一位长期批评 AI 编程的工程师，信号意义大于结论。 （来源：George Hotz 本人发文）</p></div>
+  <div class="brief"><h4>抖音生活服务收紧 AIGC 规范：团购视频不能拿 AI 造假门店</h4><p>抖音生活服务发布修订版《AIGC 创作规范》：AI 生成内容须主动标注；未经许可不得换脸、仿声或盗用他人作品；餐饮、住宿、游玩等重点行业的团购视频，不得用 AI 生成不存在的菜品、虚假房型与场景，严禁虚构排队抢购，也不得用虚拟人代替真人探店。违规按平台规则处置，具体判定与申诉流程以官方文档为准。 （来源：抖音生活服务官方规范）</p></div>
+  <div class="brief"><h4>英特尔开始量产 9 倍光罩尺寸的超大封装</h4><p>英特尔宣布启动约 <b>120×120 毫米</b>、<b>9 倍光罩</b>尺寸的超大型 AI 芯片封装初期量产，称是业内唯一具备该规格量产能力的厂商，良率超年末目标；已完成三星、SK 海力士、美光三家 HBM 验证，并在研发 240×240 毫米、超 40 倍光罩方案。这是封装产能，不是新芯片；对 AI 加速器的实际供给影响要看客户导入节奏。 （来源：英特尔官方发布、媒体汇总）</p></div>
+  <div class="brief"><h4>特斯拉的 Terafab 计划 2027 年 6 月产出首颗测试芯片</h4><p>特斯拉称 Terafab 芯片超级工厂将于 <b>2027 年上半年</b>设备调试、<b>6 月</b>产出首颗测试芯片，目标 <b>2028 年底</b>规模化生产；全面建成后面积约 <b>929 万平方米</b>，2032 年后目标月产 <b>100 万片</b>晶圆。这是长期产能规划，不是已投产的产线；设备、良率与车规认证都还没有公开数据。 （来源：特斯拉公开表述、媒体汇总）</p></div>
+</div>
+
+<h2>免费额度：模型池少了 8 个，零价还是一个没多</h2>
+
+<div class="scroll">
+<table class="free">
+
+<thead><tr><th>提供方 / 今日口径</th><th>额度 / 限流</th><th>注意事项</th></tr></thead>
+<tbody>
+<tr><td><b>OpenRouter</b> ⭐<br><b>464 模型 / 16 零价</b><br>真实可聊 <b>11</b> 个</td><td>未充值 <b>20 RPM / 50 RPD</b>，UTC 00:00 重置；充值达门槛才升到 1,000 RPD</td><td>今日 <b>464</b> 个模型，比 12/05 的 472 少 <b>8</b> 个；零价仍 <b>16</b> 个，<b>没有新增</b>，最近上架的仍是 12/04 的 <code>stealth/tinsel-alpha</code>。16 个里 2 个 Lyria 音乐、1 个 <code>scaledown/toolcall:free</code>（只返回工具调用）、2 个别名（<code>openrouter/free</code>、<code>~recursive/flint-latest:free</code>）不算聊天，真实可聊 <b>11</b> 个</td></tr>
+<tr><td><b>OpenCode Zen</b><br><b>110 模型 / 83 chat</b><br>双零 chat <b>11</b> + 决策 <b>1</b></td><td>全部标 limited time，<b>未公布任何 RPM / TPM</b></td><td>与 12/05 完全一致，今日无新增。11 个双零 chat 含 <code>tinsel-alpha-free</code>（1M / 524,288）、<code>subq-savant-1.4-free</code>（<b>4,194,304</b>）、<code>seaglass-alpha-free</code>（1M / 131K）、<code>hy4-flash-free</code>、<code>deepseek-v4.1-flash-free</code>；<code>jev-1.13-free</code> 是 decision 类。免费层仅限 OpenCode 客户端</td></tr>
+<tr><td><b>魔搭 ModelScope</b> ⭐<br>无变化</td><td>每日总额度 <b>2,000 次</b> API-Inference 调用，<b>单模型上限 500 次/天</b>；OpenAI 兼容，另支持 Anthropic 协议</td><td><code>Qwen/Qwen4-35B-A3B</code> 仍是当前最能打的新免费模型；Xing4.1-Preview 的权重也在魔搭，但 <b>API-Inference 是否免额度未确认</b>，别默认能白跑</td></tr>
+<tr><td><b>Google AI Studio</b><br>无变化</td><td>免费层 RPM / TPM / RPD 按模型、账号、项目动态显示；RPD 太平洋时间午夜重置</td><td>Antigravity 12/06 的「全员重置 Gemini 额度」是<b>产品内额度</b>，不是 API 免费层，两者不互通；Carbon / Argon 自 12/01 起 <b>$4/$20</b>；Neon 不在免费层</td></tr>
+<tr><td><b>七牛云 Conatus</b><br>活动到 <b>12/31 23:59</b></td><td>实名不充值：<b>每日 1 亿 token</b>，北京时间 00:00 重置、不结转、全 Key 共享</td><td><code>qiniu/conatus-free</code>，1M / 128K；用尽直接拒绝、不扣余额、不自动转付费。充值 &gt;¥100 才升 10 亿/日，不符合免充值口径</td></tr>
+<tr><td><b>腾讯云 TokenHub</b><br>活动到 <b>12/31</b></td><td>每模型独立 <b>100 万 token</b>，有效期 1 年；每账号每模型限领一次</td><td>覆盖 DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3-Flash、MiniMax M3.1 Flash、MiMo-V2.6-Pro、Hy4 Preview；<b><code>hy4-preview</code> 12/07 00:00 停止接入</b>，迁移到 <code>hy4</code></td></tr>
+<tr><td><b>智谱 BigModel</b><br><b>GLM-5.4 API 已上线</b></td><td>GLM-5.4 为<b>付费</b>：¥8 / ¥28 / ¥2 每百万（输入 / 输出 / 缓存命中），缓存存储限时免费；GLM-4-Flash 系仍全免</td><td>1M 上下文、图片/视频/文件/文本输入；<b>API 上线不等于权重开源</b>，官方仍未给权重日期；免费档与旗舰配额不通用</td></tr>
+<tr><td><b>阿里云百炼</b><br>无变化</td><td>每模型 <b>100 万 token</b>，70+ 模型，90 天</td><td>未实名可用，额度用完即停；Qwen4-35B-A3B 是否进百炼免费池，截至 18:40 未在公开模型页确认，先用魔搭</td></tr>
+<tr><td><b>Groq</b> ⭐<br>无变化</td><td><code>gpt-oss-120b</code> / <code>gpt-oss-20b</code> / <code>qwen3.8-27b</code> 各 <b>30 RPM / 1,000 RPD / 8,000 TPM / 200,000 TPD</b></td><td>免卡，组织级限额；429 按 Retry-After 重试。以控制台 Limits 页为准</td></tr>
+<tr><td><b>NVIDIA NIM</b> ⭐<br>无变化</td><td><b>40 RPM</b>，无每日上限</td><td>GLM-5.3-Flash、Kimi K3.1 Pro（1M）、DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Step 5 Preview。Kimi K3.1 Pro 的 key 授权情况仍以自己实测为准</td></tr>
+<tr><td><b>硅基流动</b><br>券到 12/31</td><td>新用户 <b>2,000 万 token</b>；9B 以下永久免费；实名再领 <b>16 元</b>代金券</td><td>国内手机号；代金券是抵扣券，不是额度；Qwen3.8、GLM 系</td></tr>
+<tr><td><b>llmperks 索引</b><br><b>242 模型</b></td><td>索引站，本身不提供额度</td><td>首页写「2026 年 12 月，242 个模型」，比 12/05 的 240 多 2 个；今日未单列提供方数，上次为 17 家。索引只作对照，不作额度承诺</td></tr>
+<tr><td><b>freellm 索引</b><br><b>517+ / 31 家</b></td><td>索引站，本身不提供额度</td><td>12/06 直查恢复：<b>517+ 模型、31 家、235 个经实时 API 验证</b>，catalog updated <b>2026-12-06</b>。12/05 的 403 已恢复，数字可用</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note" style="margin-top:14px"><b>签到类今天没有新增。</b>仍在跑的产品内签到：TRAE <b>100 积分/天</b>、MiniMax Code <b>400 积分/天</b>、WPS 灵犀 <b>100 智点/天</b>（第 7 天起 200）、商汤小浣熊 <b>300 积分/天</b>、腾讯 ima <b>50 算力/天</b>。全部限产品内使用，<b>不是 API 额度</b>，不能写进 base_url 清单。</p>
+<p class="note" style="margin-top:10px"><b>今天没有新增提供方，主表仍 43 条。</b>变化在减法：OpenRouter 少了 8 个模型、零价没变；Zen 一个没多；llmperks 多 2 个索引项；freellm 从 403 恢复。四榜口径：OpenRouter <b>464 / 16</b>（真实可聊 11）、Zen <b>110 / 83 chat / 11+1</b>、llmperks <b>242</b>、freellm <b>517+ / 31 / 235</b>。Antigravity 的 500 万周活与额度重置是产品侧，不是 API 免费额度。</p>
+
+<h2>TTS：今天没有新的免费中文音色，FLUNG 与 FAR-1 都不是 TTS</h2>
+
+<div class="scroll">
+<table class="tts">
+<colgroup><col style="width:20%"><col style="width:30%"><col style="width:21%"><col style="width:29%"></colgroup>
+<thead><tr><th>服务 / 中文支持</th><th>接入方式</th><th>免费额度 / 价格</th><th>限制与注意</th></tr></thead>
+<tbody>
+<tr><td><b>ZONOS3-Mini</b><br>Zyphra · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 普通话</span></td><td>本地部署；SGLang-Omni 暴露 <b>OpenAI 兼容</b> <code>/v1/audio/speech</code>；另有 WebGPU、GGUF、MLX/CUDA</td><td><b>Apache 2.0 权重免费</b>；800M 总参 / 约 100M 激活；43 语种；44.1kHz</td><td>8 并发首字中位数 80ms、峰值 457 秒音频/秒（H100 80GB）；单次最长 10 分钟；方言与中英混读需自测；托管版走 Zyphra Cloud 另计费</td></tr>
+<tr><td><b>Ming-3.0-tts</b><br>蚂蚁百灵 · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 中文</span></td><td>本地部署；GitHub <code>inclusionAI/Ming-3.0-tts</code>；0.5B 稠密 + 7.9B-A1.3B MoE 两版</td><td><b>权重免费，无 API 额度概念</b></td><td>2026-10 评测发音稳健性 93.2%；支持音色设计、参考音频克隆、多语种与方言；商用前逐项核对许可证，不要默认 Apache 2.0</td></tr>
+<tr><td><b>Gemini 3.8 Flash TTS</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 100+ 语种</span></td><td>Gemini API（<b>非 OpenAI 兼容</b>）</td><td>免费层按项目/模型动态显示，官方未公布固定字符数</td><td>30 秒音色克隆、SynthID + C2PA；免费层是否含 TTS 以 AI Studio 控制台为准，不能按 Gemini App 免费推断</td></tr>
+<tr><td><b>豆包 Seed TTS 3.0</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 17 种方言</span></td><td>火山引擎语音合成 API（<code>openspeech.bytedance.com/api/v1/tts</code>，自有协议，需 AppID / Access Token，<b>非 OpenAI 兼容</b>）</td><td><b>付费</b>：<b>¥1.5 / 万计费字符</b>（≈¥150/百万字符），1 分钟中文约 3 分 5 厘</td><td>1,000+ 音色、80+ 情感标签、100+ 语种；官方未公布固定免费字符额度；声音复刻分极速/精品两档</td></tr>
+<tr><td><b>xKiro /v1/audio/speech</b> ⚠️<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 未写明</span></td><td><code>https://api.xkiro.com/v1</code>（OpenAI 兼容）</td><td>计入免费模型 <b>500K tokens/天</b>，Telegram 验证后 1M/天</td><td>官网称 145 音色；音频如何折算 token 未公布，额度无法预估；未进 freellm / llmperks，勿投生产</td></tr>
+<tr><td><b>Groq Orpheus</b> ⛔<br><span style="color:#8d4f1a;font-size:12.5px">❌ 不支持</span></td><td><code>https://api.groq.com/openai/v1/audio/speech</code>；<code>orpheus-v1-english</code> / <code>-arabic-saudi</code></td><td>Free 计划 <b>10 RPM / 100 RPD / 1.2K TPM / 3.6K TPD</b></td><td>官方只列英语与阿拉伯语（沙特），<b>没有中文模型</b>；中文项目不要接</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="alert">
+<p><b>今天没有新的免费中文 TTS，但有两个新模型容易被误归类。</b></p>
+<p><b>FLUNG 8B 是文本模型，不是语音模型。</b>它生成的是 token 块，没有音频输出、没有音色、也没有 <code>/v1/audio/speech</code> 端点。名字里的「flow」指的是 flow matching，不是音频流。把它写进 TTS 清单是方向性错误。</p>
+<p><b>Amazon FAR-1 也不是 TTS。</b>它把文本、图像、分割、深度与机器人动作统一成离散 token，输出是机器人动作与感知结果，不是可播放的语音。机器人「说话」与 TTS 是两条链路。</p>
+<p><b>「托管 + OpenAI 兼容 + 中文」三个条件同时满足的免费 TTS，今天仍然没有。</b>xKiro 是唯一 OpenAI 兼容的托管候选，但官网没写明支持中文；ZONOS3-Mini 与 Ming-3.0-tts 要自己部署；Gemini TTS 不是 OpenAI 兼容端点。选型时先确认这三条，别把「有 TTS 接口」当成「能直接替换 OpenAI 的 audio/speech」。</p>
+</div>
+
+<h2>到期时间轴</h2>
+
+<div class="scroll">
+<table>
+<thead><tr><th style="width:16%">时间</th><th style="width:44%">事件</th><th style="width:40%">现在该做什么</th></tr></thead>
+<tbody>
+<tr><td><b>12/7 00:00</b></td><td>腾讯云 <code>hy4-preview</code> 停止接入（TokenHub / ADP / CloudBase）</td><td>今晚就改：代码常量、环境变量、控制台服务绑定、定时任务四处都搜 <code>hy4-preview</code>，换成 <code>hy4</code> 或按任务分流到 <code>hy4-flash</code></td></tr>
+<tr><td><b>12/7</b></td><td>腾讯取消外部模型额度比例限制生效；Grok Build（原 Cursor）停用 <code>@cursor</code> 提及</td><td>腾讯是内部政策，外部无动作；Grok Build 用户把提示词、宏、脚本里的 <code>@cursor</code> 全替换为 <code>@build</code>，明天就到期</td></tr>
+<tr><td><b>12/8</b></td><td>Kimi for Science 申请截止（最高 ¥15 万 / 约 70 亿 token）；Devin 某项免费窗口到期</td><td>科研额度是申请制、需评审，不是注册即得；今天提交还来得及</td></tr>
+<tr><td><b>12/9</b></td><td>工信部人形机器人 9 项强制性国标征求意见截止</td><td>做具身、陪护、养老场景的团队，按「开机自报身份、情感模式可关、生物特征加密」逐条对照现有设计</td></tr>
+<tr><td><b>12/11</b></td><td>GPT-5 全系与 o3 / o3-pro 关停</td><td>搜代码里的模型 ID，改到替代型号；注意 reasoning effort 参数是否兼容</td></tr>
+<tr><td><b>12/17 23:59</b></td><td>Qoder QBot <b>1000 专属积分</b>领取截止</td><td>仅个人版/团队版/企业版付费订阅可领；只能抵 QBot 自身任务，委派出去的不扣它</td></tr>
+<tr><td><b>12/20</b></td><td>Qoder 科研支持计划 20,000 积分截止</td><td>非 API 额度，是产品积分；学生与科研团队适用</td></tr>
+<tr><td><b>12/28</b></td><td>Inception Mercury API 与平台终止</td><td>已在册的一律迁走；Zed 的编辑预测同日停、Vercel 集成已被关闭</td></tr>
+<tr><td><b>12/31 23:59</b></td><td>七牛云 Conatus 每日 1 亿 token 活动结束；腾讯云 TokenHub 各模型 100 万 token 领取结束；Hy4 五折结束</td><td>七牛云延期过两次，别假设会第三次；TokenHub 额度有效期 1 年，先领再慢慢用</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>校验记录</h2>
+
+<div class="note">
+<ul>
+<li><b>mcpfs 是演示，不是生产件。</b>README 首段原话是 developer demo、not production ready，只能接你信任的 MCP 服务器；它没有鉴权层，安全性取决于你挂上去的那个服务器。</li>
+<li><b>挂载会立刻拉完整目录。</b>不是打开文件才连服务器，而是挂载时就把 catalog 处理一遍；一个慢或坏的服务器会拖住同一挂载下所有服务器的启动。多服务器场景要按延迟分组挂载。</li>
+<li><b>能执行工具 = 能用后端凭据。</b>README 明写：能执行挂载工具的任何进程，都能以挂载后端的 MCP 凭据行事。bearer token 走 <code>http://</code> 是明文，必须 <code>https://</code>；stdio 模式则直接继承启动参数。</li>
+<li><b>它只能在 Linux 上自己编译。</b>需要 Rust、C 编译器、<code>pkg-config</code> 与 OpenSSL 开发头文件；产物是三个二进制，不是 pip/npm 一键装。macOS 与 Windows 原生不支持。</li>
+<li><b>2,145 stars 是热度，不是成熟度。</b>仓库 12/01 才创建，12/06 18:40 直查 2,145 stars、Apache-2.0、Rust；star 涨得快主要因为 OpenAI 官方账号与 GitHub 日榜，与代码质量无关。</li>
+<li><b>Devin cloud-setup 读 7 种 Agent，不是「所有」。</b>列表是 Claude Code、Codex、Gemini CLI、Antigravity、GitHub Copilot、Grok Build（CLI）、Grok Build（Cursor），外加 <code>.devin</code>；Windsurf、Cline、Continue 等不在其中，别假设全能迁。</li>
+<li><b>扫描只读，但「发送」是真的上传。</b>点「Send to Devin Cloud」之前，文件与内容都留在本机；点之后，你勾选的 skills、rules、MCP、secrets、memory 会进云端。密钥值只有勾选才发送，但发出去就是发出去，事后轮换比事后删除可靠。</li>
+<li><b>Blueprint 需要 <code>origin</code> 远程。</b>蓝图属于仓库，项目没有名为 <code>origin</code> 的 git remote 就生成不了；仓库没连到组织时会单独提示，其他卡片仍可先发。</li>
+<li><b>腾讯取消的是「外部模型额度比例限制」，不是「取消所有额度管理」。</b>2027 年 1 月起仍按部门 Token 总预算分配，只是不再限制模型类别；公司仍鼓励优先用 Hy。别读成「腾讯不再管 Token 成本」。</li>
+<li><b>试点是 HR 项目组主导，不是混元团队。</b>发帖明确澄清混元「躺枪」并道歉；把这条写成「混元抢份额失败」是错的。原方案 2027-01-01 起全员默认 HY4、外部模型需额外申请，实际只试点一周。</li>
+<li><b><code>hy4-preview</code> 下线是另一件事。</b>12/07 00:00 起 TokenHub、ADP、CloudBase 三处都停止接入，和员工额度政策无关；Hy4 与 Hy4 flash 的输出价差 9 倍、缓存命中价差 15 倍，迁移时按任务分层。</li>
+<li><b>Antigravity 的 500 万是周活，不是月活或注册数。</b>由 Google DeepMind 工程师 Varun Mohan 在 X 上自报，无第三方审计；「500 万」说明使用频率，不说明付费转化。</li>
+<li><b>额度重置是产品内的一次性动作。</b>12 月第二次（12/01、12/06），常规节奏没变：免费版每周刷新、Pro / Ultra 每 5 小时刷新。它不能写成 <code>base_url</code>，也不是 Gemini API 的免费层。</li>
+<li><b>免费版只用得到 Gemini 4 Hydrogen。</b>Carbon 与 Neon 需要 Google AI Pro 或更高订阅；港澳用户可直接使用，但同样受套餐限制。</li>
+<li><b>FLUNG 的 4.8 / 6.5 是「每次前向解出的 token 数」，不是倍数。</b>墙钟吞吐还取决于硬件、批大小、prompt 长度与服务栈；官方也没给端到端延迟对比。</li>
+<li><b>FLUNG 的分数全是厂商自测。</b>3 个 seed 平均、MT-Bench 由 GPT-4.1 判分；GSM8K 87.9 / HumanEval 70.7 低于同尺寸自回归的 OLMo 3 7B（92.6 / 83.5），论文只声称与开源离散扩散模型可比。</li>
+<li><b>FLUNG 是 CC BY-NC 4.0，不可商用。</b>模型卡写明不用于商业用途或生产部署；训练以英文与代码为主，其他语言未评测；没有 API、没有产品页、没有价格。</li>
+<li><b>OpenRouter 今天是 464 / 16，不是 472 / 16。</b>模型总数比 12/05 少 8 个，零价数量没变，最近上架的零价仍是 12/04 的 Tinsel；16 个里真实可聊 11 个，另外 5 个是音乐、工具调用专用与别名。</li>
+<li><b>Zen 与 freellm 今天都没有真新增。</b>Zen 仍是 110 / 83 chat / 11 双零 chat + 1 decision；freellm 从 12/05 的 403 恢复，517+ / 31 家 / 235 个实时验证，catalog updated 12/06。</li>
+<li><b>庞加莱猜想那条是「声称」，不是「已证明」。</b>6 篇约 465 页、Lean 新增 2,546 个文件、仓库称 42% 主要结果已形式化；但 Lean 只覆盖「猜想不成立」，不覆盖无穷多个反例与 Yamabe 不变量的精确值，且截至 12/05 无独立确认与同行评审。</li>
+<li><b>密码学联合声明不是标准变更。</b>两家说的是「未发布模型在测试中发现底层数学弱点」，已上报美国政府；不影响 NIST 后量子标准，对公众无直接威胁。2027 上半年是两家自身系统的迁移目标，不是全行业强制期限。</li>
+<li><b>FAR-1 与 Formal Papers 的口径要分开。</b>FAR-1 的 62B 是 60B MoE + 2B 视觉，约 500 台机器人是部署数、不是出货量，模型不开放；Formal Papers 的 27,940 篇是「形式化」不是「验证为真」，官方自己提醒定义可能与原文不符。</li>
+</ul>
+</div>
+
+<h2>去重与说明</h2>
+
+<p>本期刻意没有重复以下已推送内容：Qwen4-35B-A3B 的参数、显存拆分与魔搭额度（第 82 期）、MiniMax M4 的 2.74T/660B 与昇腾吞吐（第 82 期）、MiniCPM5 的 CMO 与 AA 分数（第 82 期）、Gemini API 对话中途改系统指令（第 82 期）、Perplexity 的 Cairn 攻击复盘（第 82 期）、Qoder QBot 与 Forge 的提效数字（第 81 期）、Flint 1.1 的参数与免费端点（第 81 期）、SpecEngineeringBench（第 81 期）、MolmoWeb 2（第 81 期）、Amazon Ergo 首发（第 80 期）、阶跃 Step 5 正式版（第 80 期）、DeepSeek 昇腾 DeepInfer（第 80 期）、Grok Build 更名（第 79 期）、Seed TTS 3.0 首发参数（第 79 期）、Kimi for Science（第 77 期）、Karpathy 45K 行（第 77 期）、抖音 CLI 的 23 项权限（第 83 期）、Tinsel Alpha 与 SubQ 的首发档案（第 83 期）、Xing4.1 的 285B 规格（第 83 期）、GLM-5.4 的 API 价格（第 83 期）。</p>
+
+<p>本期追了三条线索的下一步：<b>OpenAI 的 Agent 工具链</b>从 11 月的 Responses API 走到 mcpfs，第一次把工具发现交给文件系统而不是提示词；<b>Devin</b> 从「云端会话」走到「把本地配置整包搬上去」，解决的是迁移成本而不是模型能力；<b>腾讯</b>从 12/03 的内部试点走到 12/04 的公开道歉，只用了一周。免费池则是连续第二天做减法：OpenRouter 少 8 个模型、零价没变，Zen 一个没多，只有索引站 llmperks 多了 2 条。</p>
+
+<p>下期优先追：mcpfs 是否有人在真实沙箱里跑通、工具名冲突与启动延迟的实测；Devin cloud-setup 的密钥与 Memory 在云端如何留存、组织开关的默认值；腾讯新方案在 2027 年 1 月落地后，部门预算怎么分；Antigravity 500 万周活之后的付费转化与额度政策；FLUNG 是否会有商用版本、以及 128 token 块在更大规模上的质量曲线；还有 12/7、12/8、12/11 三个密集到期点之后有没有迁移事故。</p>
+
+<div class="foot">
+<p><b>口径说明。</b>本期所有「免费」均指免信用卡、免充值、当前可调用，且以官方页面或官方 API 直查为准；索引站（llmperks、freellm）的数字只作对照，不作承诺。厂商自测分数一律标注来源，不与第三方榜混排。价格单位为美元/百万 token 时已注明，人民币按官方牌价原样引用。</p>
+<p>生成时间：2026-12-06 18:40 GMT+8 · 第 84 期 · 配套速查表已同步更新至 12-06（api.html 与 api/2–6）</p>
+</div>
+</main>
+</body></html>
