@@ -1,0 +1,7 @@
+file '/Users/linyu/WorkBuddy AI/automation-2026-09-11-21-15-28/_video/segs/seg0.mp4'
+file '/Users/linyu/WorkBuddy AI/automation-2026-09-11-21-15-28/_video/segs/seg1.mp4'
+file '/Users/linyu/WorkBuddy AI/automation-2026-09-11-21-15-28/_video/segs/seg2.mp4'
+file '/Users/linyu/WorkBuddy AI/automation-2026-09-11-21-15-28/_video/segs/seg3.mp4'
+file '/Users/linyu/WorkBuddy AI/automation-2026-09-11-21-15-28/_video/segs/seg4.mp4'
+file '/Users/linyu/WorkBuddy AI/automation-2026-09-11-21-15-28/_video/segs/seg5.mp4'
+file '/Users/linyu/WorkBuddy AI/automation-2026-09-11-21-15-28/_video/segs/seg6.mp4'
