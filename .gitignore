@@ -2,3 +2,14 @@
 lpnew.html
 .DS_Store
 AI日报-*.html
+_video/.venv/
+
+# 视频管线产物：build_frames.py / build_video.py 可重新生成，不入库
+AI日报-*.mp4
+_video/_concat.mp4
+_video/audio/
+_video/segs/
+
+# 调试残留：一次性验证截图与试听音频
+_video/check*.jpg
+_video/test.aiff

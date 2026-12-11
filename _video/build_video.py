@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成旁白并合成 AI 日报 2026-12-07 竖屏短视频"""
-import os, subprocess, json, sys
+"""生成旁白并合成 AI 日报 2026-12-07 竖屏短视频
+
+旁白 TTS 默认走 CapCut 逆向接口（见 tts_capcut.py，仅供个人使用，接口可能失效）；
+接口出问题时用 --tts say 退回 macOS 自带 say。
+"""
+import os, subprocess, json, sys, argparse
+
+import tts_capcut
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FR = os.path.join(HERE, "frames")
@@ -9,6 +15,15 @@ AUD = os.path.join(HERE, "audio")
 OUT = os.path.join(HERE, "segs")
 for d in (AUD, OUT):
     os.makedirs(d, exist_ok=True)
+
+ap = argparse.ArgumentParser(description="AI 日报竖屏视频合成")
+ap.add_argument("--tts", choices=("capcut", "say"), default="capcut",
+                help="旁白 TTS 引擎：capcut 走 CapCut 逆向接口（默认），say 退回 macOS 自带")
+ap.add_argument("--voice", default=None,
+                help="音色：capcut 填 CapCut 音色名（默认 zh_female_sistermango）；"
+                     "say 填系统音色（默认 Tingting）")
+args = ap.parse_args()
+VOICE = args.voice or (tts_capcut.DEFAULT_VOICE if args.tts == "capcut" else "Tingting")
 
 NAR = [
     "AI 日报第 85 期，2026 年 12 月 7 日。今天五条消息，都指向同一件事——决定权该放在哪一层。",
@@ -36,12 +51,22 @@ def dur(path):
     return float(out.strip())
 
 
+print(f"tts={args.tts} voice={VOICE}")
 for i, text in enumerate(NAR):
-    aiff = os.path.join(AUD, f"n{i}.aiff")
     wav = os.path.join(AUD, f"n{i}.wav")
-    run(["say", "-v", "Tingting", "-r", "185", "-o", aiff, text])
-    run(["ffmpeg", "-y", "-i", aiff, "-ar", "44100", "-ac", "2", wav])
-    print(i, "audio", round(dur(wav), 2), "s")
+    if args.tts == "capcut":
+        try:
+            d = tts_capcut.synthesize(text, wav, voice=VOICE)
+        except tts_capcut.CapCutTTSError as e:
+            print("FAIL:", e)
+            print("可改用 --tts say 退回 macOS 自带 TTS")
+            sys.exit(1)
+    else:
+        aiff = os.path.join(AUD, f"n{i}.aiff")
+        run(["say", "-v", VOICE, "-r", "185", "-o", aiff, text])
+        run(["ffmpeg", "-y", "-i", aiff, "-ar", "44100", "-ac", "2", wav])
+        d = dur(wav)
+    print(i, "audio", round(d, 2), "s")
 
 for i in range(len(NAR)):
     frame = os.path.join(FR, f"s{i}.png")

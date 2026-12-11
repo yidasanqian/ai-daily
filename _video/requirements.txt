@@ -1,0 +1,24 @@
+# AI 日报竖屏视频的旁白 TTS 依赖
+#
+# ⚠️ CapCut TTS 用的是**逆向接口**（第三方封装 capcut-tts-api），仅供个人使用，
+#    接口可能随时失效；失效时 build_video.py 可用 --tts say 退回 macOS 自带 say。
+#
+# 安装（在 _video 目录下执行）：
+#   python3 -m venv .venv
+#   .venv/bin/pip install -i https://pypi.tuna.tsinghua.edu.cn/simple requests "git+https://github.com/K07VN/capcut-tts-api"
+#
+# 上面这条已实测可用（macOS 系统 Python 3.9.6 + pip 21.2.4，装出 capcut-tts-api 1.5.0）。
+# 若 git 安装失败（网络/代理问题），改成 gh 拉源码本地装：
+#   gh repo clone K07VN/capcut-tts-api /tmp/capcut-tts-api
+#   .venv/bin/pip install -e /tmp/capcut-tts-api
+#
+# 或者直接用本文件（内容等价，已实测可用）：
+#   .venv/bin/pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
+#
+# 装完后用 venv 里的解释器跑管线（依赖只在 venv 里）：
+#   .venv/bin/python build_video.py --tts capcut
+#
+# 系统依赖：ffmpeg / ffprobe（brew install ffmpeg）
+
+requests>=2.25.0
+git+https://github.com/K07VN/capcut-tts-api
