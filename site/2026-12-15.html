@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报｜2026-12-15</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:32px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 28px;max-width:760px}
+h2{font-size:21px;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800}
+h3{font-size:21px;line-height:1.45;margin:6px 0 14px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:13px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.toc{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid #e3e7e8}
+.toc li{display:flex;gap:14px;padding:13px 2px;border-bottom:1px solid #eef1f1;font-size:16px;line-height:1.6}
+.toc .n{color:#9aa7b1;font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.toc strong{display:block;font-weight:700}
+.toc span.d{color:#63707c;font-size:14px}
+.card{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:28px 30px 24px;margin:22px 0}
+.card .no{font-size:12px;letter-spacing:.14em;color:#1f6f7e;font-weight:700}
+.tags{margin:10px 0 0}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:3px;background:#e8eff0;color:#26606d;margin:0 6px 0 0;font-weight:600}
+.tag.warn{background:#fbebd9;color:#8d4f1a}
+.summary{background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 16px;margin:16px 0 18px;font-size:16px;line-height:1.75;color:#243442}
+.summary b{color:#0f1a26}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:0 0 20px}
+.facts div{background:#fff;padding:13px 14px}
+.facts .v{display:block;font-size:21px;font-weight:800;line-height:1.3;font-variant-numeric:tabular-nums;color:#0f1a26}
+.facts .k{display:block;font-size:12px;color:#6a7783;margin-top:2px;line-height:1.4}
+.why{border-top:1px dashed #d8dee0;margin-top:18px;padding-top:13px;font-size:16px;color:#2c3b49}
+.why b{color:#8d4f1a}
+.src{font-size:13px;color:#6a7783;margin-top:14px;line-height:1.7}
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.brief{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:16px 18px;font-size:15px;line-height:1.75}
+.brief h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1a26}
+.brief p{margin:0;color:#3c4a57;font-size:14.5px}
+.brief.single{grid-column:span 2}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7}
+th,td{border-bottom:1px solid #e6eaeb;padding:12px 10px;vertical-align:top;text-align:left}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.04em;color:#35505c;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcfc}
+table.free{table-layout:fixed;width:100%}
+table.free td,table.free th{overflow-wrap:break-word;word-break:normal}
+table.free code{font-size:12px;padding:1px 4px;white-space:nowrap}
+table.tts{table-layout:fixed;width:100%}
+table.tts td,table.tts th{word-break:break-word}
+.note{background:#f1f5f5;border-radius:4px;padding:16px 20px;font-size:15px}
+.note ul{margin:6px 0}
+.alert{background:#fdf3e8;border-left:3px solid #c0703a;padding:16px 20px;border-radius:0 4px 4px 0;font-size:14.5px;color:#3a3027}
+.alert p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.foot{font-size:13px;color:#6a7783;margin-top:34px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.briefs{grid-template-columns:1fr}.brief.single{grid-column:span 1}.facts{grid-template-columns:1fr 1fr}.toc li{font-size:15px}}
+
+.sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:11px 2px 10px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;position:sticky;top:0;z-index:30;background:#f4f1ea;border-bottom:1px solid #eae4d9}.sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}.sitebar a:hover{color:#136a7a}.sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}@media(max-width:760px){.sitebar{margin:14px 16px 0;gap:14px}}
+/*mnav*/.mnav{position:fixed;left:10px;top:64px;z-index:35;font-size:12.5px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}.mnav-t{width:38px;height:38px;border:1px solid #e0dad0;background:#fffdf9;border-radius:4px;cursor:pointer;font-size:11px;line-height:1.15;color:#35505c;font-weight:700;padding:0}.mnav-t:hover{border-color:#1f6f7e;color:#1f6f7e}.mnav-b{display:none;margin-top:8px;width:152px;background:#fffdf9;border:1px solid #e6e1d7;border-radius:4px;padding:10px 11px;max-height:calc(100vh - 130px);overflow:auto;box-shadow:0 10px 28px rgba(52,70,91,.13)}.mnav.open .mnav-b{display:block}.mnav .sh{font-size:10.5px;letter-spacing:.12em;color:#9aa7b1;margin:0 0 9px}.mnav .mo{margin:0 0 12px}.mnav .mt{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:12px;color:#35505c;margin-bottom:5px}.mnav .mt span{font-size:11px;color:#a8b2bb;font-weight:600}.mnav .days{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.mnav .days a{display:block;text-align:center;padding:2px 0;border-radius:3px;background:#f1f4f4;color:#5c6b78;text-decoration:none;border-bottom:0;font-variant-numeric:tabular-nums;font-size:11.5px}.mnav .days a:hover{background:#e2eded;color:#136a7a}.mnav .days a.on{background:#1f6f7e;color:#fff}@media(min-width:1280px){.mnav{width:152px}.mnav-t{display:none}.mnav-b{display:block}}@media(max-width:900px){.mnav{top:56px;left:8px}}@media(max-width:760px){.mnav{display:none}}/*/mnav*/
+/*totop*/html{scroll-behavior:smooth}.totop{position:fixed;right:18px;bottom:22px;z-index:40;width:40px;height:40px;border-radius:50%;background:rgba(31,111,126,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1;text-decoration:none;border:0;box-shadow:0 6px 18px rgba(52,70,91,.22)}.totop:hover{background:#1f6f7e;color:#fff}@media(max-width:760px){.totop{right:12px;bottom:14px;width:36px;height:36px;font-size:15px}}/*/totop*/
+</style>
+</head>
+
+<body>
+<div class="sitebar"><a href="../index.html">日报归档</a><a href="../api.html">免费 API 速查表</a><a href="https://github.com/yidasanqian/ai-daily">GitHub</a><span class="sp">第 93 期 · 2026-12-15</span></div>
+<!--mnav--><nav class="mnav" id="mnav"><button class="mnav-t" type="button" onclick="document.getElementById('mnav').classList.toggle('open')">月<br>日</button><div class="mnav-b"><div class="sh">按月浏览</div><div class="mo"><div class="mt">2026 年 12 月<span>15</span></div><div class="days"><a class="on" href="2026-12-15.html">15</a><a class="" href="2026-12-14.html">14</a><a class="" href="2026-12-13.html">13</a><a class="" href="2026-12-12.html">12</a><a class="" href="2026-12-11.html">11</a><a class="" href="2026-12-10.html">10</a><a class="" href="2026-12-09.html">09</a><a class="" href="2026-12-08.html">08</a><a class="" href="2026-12-07.html">07</a><a class="" href="2026-12-06.html">06</a><a class="" href="2026-12-05.html">05</a><a class="" href="2026-12-04.html">04</a><a class="" href="2026-12-03.html">03</a><a class="" href="2026-12-02.html">02</a><a class="" href="2026-12-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 11 月<span>27</span></div><div class="days"><a class="" href="2026-11-30.html">30</a><a class="" href="2026-11-28.html">28</a><a class="" href="2026-11-27.html">27</a><a class="" href="2026-11-26.html">26</a><a class="" href="2026-11-25.html">25</a><a class="" href="2026-11-24.html">24</a><a class="" href="2026-11-23.html">23</a><a class="" href="2026-11-22.html">22</a><a class="" href="2026-11-21.html">21</a><a class="" href="2026-11-20.html">20</a><a class="" href="2026-11-19.html">19</a><a class="" href="2026-11-18.html">18</a><a class="" href="2026-11-17.html">17</a><a class="" href="2026-11-16.html">16</a><a class="" href="2026-11-15.html">15</a><a class="" href="2026-11-13.html">13</a><a class="" href="2026-11-12.html">12</a><a class="" href="2026-11-11.html">11</a><a class="" href="2026-11-10.html">10</a><a class="" href="2026-11-08.html">08</a><a class="" href="2026-11-07.html">07</a><a class="" href="2026-11-06.html">06</a><a class="" href="2026-11-05.html">05</a><a class="" href="2026-11-04.html">04</a><a class="" href="2026-11-03.html">03</a><a class="" href="2026-11-02.html">02</a><a class="" href="2026-11-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 10 月<span>29</span></div><div class="days"><a class="" href="2026-10-31.html">31</a><a class="" href="2026-10-30.html">30</a><a class="" href="2026-10-29.html">29</a><a class="" href="2026-10-28.html">28</a><a class="" href="2026-10-26.html">26</a><a class="" href="2026-10-25.html">25</a><a class="" href="2026-10-23.html">23</a><a class="" href="2026-10-22.html">22</a><a class="" href="2026-10-21.html">21</a><a class="" href="2026-10-20.html">20</a><a class="" href="2026-10-19.html">19</a><a class="" href="2026-10-18.html">18</a><a class="" href="2026-10-17.html">17</a><a class="" href="2026-10-16.html">16</a><a class="" href="2026-10-15.html">15</a><a class="" href="2026-10-14.html">14</a><a class="" href="2026-10-13.html">13</a><a class="" href="2026-10-12.html">12</a><a class="" href="2026-10-11.html">11</a><a class="" href="2026-10-10.html">10</a><a class="" href="2026-10-09.html">09</a><a class="" href="2026-10-08.html">08</a><a class="" href="2026-10-07.html">07</a><a class="" href="2026-10-06.html">06</a><a class="" href="2026-10-05.html">05</a><a class="" href="2026-10-04.html">04</a><a class="" href="2026-10-03.html">03</a><a class="" href="2026-10-02.html">02</a><a class="" href="2026-10-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 9 月<span>8</span></div><div class="days"><a class="" href="2026-09-30.html">30</a><a class="" href="2026-09-29.html">29</a><a class="" href="2026-09-28.html">28</a><a class="" href="2026-09-27.html">27</a><a class="" href="2026-09-26.html">26</a><a class="" href="2026-09-25.html">25</a><a class="" href="2026-09-24.html">24</a><a class="" href="2026-09-23.html">23</a></div></div></div></nav><!--/mnav-->
+<!--totop--><a class="totop" href="#" aria-label="返回顶部" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a><!--/totop-->
+<main>
+<div class="kicker">AI 日报 · 第 93 期 · 2026 年 12 月 15 日</div>
+<h1>OpenAI 让 ChatGPT 用语音直接接管整台 Mac</h1>
+<p class="sub">周二没有新的旗舰聊天模型，但今天这五条都在重新分配「谁来操作电脑、谁来写代码、谁付账单」。OpenAI 把 ChatGPT 的电脑操作改成持续视频流加语音输入，官方称比现有 computer use 快十倍以上，OSWorld 2.1 每任务从 11 分钟压到 2 分钟；DeepSeek 把 <code>deepseek-flash</code> 升到 1214 版，1M 上下文、价格不变，官方日志写明由英伟达 GPU 与昇腾 950DT 联合训练；GitHub 按一个月前的公告在 Copilot 里停用六个模型，最强的替补默认关着；Anthropic 给企业版加了按首条消息自动选模型的路由，但整段会话锁死一个模型；Fish Audio 放出 35B MoE 的语音到语音权重，指数 84.9 只输给两家闭源，可中文通话还没测。</p>
+
+<ol class="toc">
+  <li><span class="n">01</span><div><strong>OpenAI 让 ChatGPT 用语音直接接管整台 Mac</strong><span class="d">17× / 26× 响应提速 / 2 分钟 vs 11 分钟 / 25 小时只是推算</span></div></li>
+  <li><span class="n">02</span><div><strong>DeepSeek 把 1M 上下文的新 Flash 换上线，价格没动</strong><span class="d">TB 4.1 61.1 / OSWorld 83.3* / 空闲半价 / 英伟达 + 昇腾 950DT</span></div></li>
+  <li><span class="n">03</span><div><strong>GitHub 在 Copilot 里一次退役六个模型</strong><span class="d">Fable 5.2 默认关闭 / Kimi K3 无替补 / Argon 改 Carbon / 12/14 执行</span></div></li>
+  <li><span class="n">04</span><div><strong>Anthropic 让企业版按第一条消息挑模型，整段会话锁死</strong><span class="d">2,000 字符 / 三档 5.5 / 28 天保留 / 成本中性是自测</span></div></li>
+  <li><span class="n">05</span><div><strong>Fish Audio 开源语音到语音模型，中文通话还没测</strong><span class="d">84.9 AA 指数 / $1.20 每小时 / 35B MoE / 非 OSI 许可</span></div></li>
+</ol>
+
+<section class="card">
+  <div class="no">01 · Agent / 电脑操作</div>
+  <div class="tags"><span class="tag">OpenAI</span><span class="tag">Skydive</span><span class="tag">macOS</span><span class="tag warn">仅 Pro 与 Business Premium</span></div>
+  <h3>OpenAI 让 ChatGPT 用语音直接接管整台 Mac</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 14 日，OpenAI 发布 <b>Skydive</b>：ChatGPT macOS 桌面端里的一个新界面，说话或打字就能让它实时看屏、点击、输入、跨应用操作。官方称比现有 ChatGPT computer use 快 <b>10 倍以上</b>；与同一模型（GPT-6.1 Terra，Fast 档）的现有 computer use 相比，响应时间在 Default 档快 <b>17 倍</b>、Fastest 档快 <b>26 倍</b>；OSWorld 2.1 上每任务约 <b>2 分钟</b>，之前是 <b>11 分钟</b>，人类中位 1.6 小时。今天起向 EEA / UK / CH 以外的 Pro 与全球 Business Premium 推送。</div>
+
+  <div class="facts">
+    <div><span class="v">&gt;10×</span><span class="k">比现有 ChatGPT computer use 快</span></div>
+    <div><span class="v">17× / 26×</span><span class="k">同模型响应时间，Default / Fastest</span></div>
+    <div><span class="v">2 vs 11 分钟</span><span class="k">OSWorld 2.1 每任务耗时，人类中位 1.6 小时</span></div>
+    <div><span class="v">25 小时/周</span><span class="k">Pro 500 Default 把全部额度都给它的推算</span></div>
+  </div>
+
+  <p><b>这次提速不是模型换了一代，而是把「截图轮询」换成了「直播」。</b>过去的 computer use 是一个循环：请求截图、把截图发给模型、执行动作、再截一张看结果。Skydive 改成持续传输整个桌面的实时视频流，动作执行期间模型也能一直看到屏幕；说话时，声音以音频 token 流直接进模型。官方说这让模型对「时间流逝」有了感知，也能在你还没描述完时就开始做第一步。底层仍是 GPT-6 家族，官方评测对照的是同一模型 GPT-6.1 Terra。</p>
+
+  <p><b>交互上它更像一个能看见你屏幕的副驾。</b>文字和语音可以在同一段会话里切换；它能在屏幕上叠加文字、画图、做标注——比如教你在修图软件里用图层蒙版，直接圈出该点的位置；还能改叠加文字的颜色与背景。停止方式有三种：点屏幕上的停止按钮、连按两次 Esc、或再按一次启动快捷键。你移动鼠标就会立刻接管，官方说它永远优先用户输入而不是 agent 输入；鼠标速度也可以调慢或调快。</p>
+
+  <p><b>额度是这次最容易被误读的地方。</b>Skydive 不单独发额度，它在执行动作和收听时<b>从你现有的 ChatGPT 与 Codex 额度里扣</b>。官方给的数字是「假设你把全部额度都花在 Skydive 上」能撑多久：Pro 100 <b>5 小时/周</b>、Pro 200 <b>10 小时/周</b>、Pro 500（Default）<b>25 小时/周</b>、Pro 500（Fastest）<b>2.7 小时/周</b>、Business Premium <b>5 小时/周</b>。首发所有可用用户默认用 Default 档，只有 Pro 500 能用 Fastest；Plus 不在首发名单里，Windows 与 EEA / UK / CH 的 Pro 之后才开。</p>
+
+  <p><b>安全与隐私的口径要说准。</b>官方说安全系统会实时检查它「即将说或做」的内容，发现不安全可以拦截回复或在动作发生前叫停；对发送消息、永久删除文件这类动作，它会暂停几秒等待你复核。Skydive 应用不保存屏幕图像、视频与麦克风音频，但如果安全检查标记了风险，可能保留提示词转写、屏幕文本摘要与动作记录。细节写在 GPT-6.1 Terra 系统卡的 Skydive 附录里。局限也写明了：它得等应用和网页响应，有些软件本身限制操作速度；评测视频没有给出具体成功率，官方只说准确率与同模型的现有 computer use「相近」。</p>
+
+  <div class="why"><b>所以呢：</b>对做 agent 的人，这条最该抄的是「把感知—动作延迟压下去」的工程思路：持续视频流 + 音频 token 流 + 实时安全拦截，而不是每步都等一张新截图。想试的话，先确认你有 macOS 与非 EEA 的 Pro 账号（或 Business Premium），拿一个每天都要重复的桌面流程测 3 天，记录每任务耗时与额度消耗；别把生产流程押在一个仅 macOS、仅 Pro、且额度与 Codex 共享的入口上。25 小时是极端假设，不是你的真实配额。</div>
+
+  <div class="src">来源：OpenAI 12-14《Meet Skydive》（<code>openai.com/index/meet-skydive/</code>：10×、17× / 26×、OSWorld 2.1 2 分钟 vs 11 分钟与人类 1.6 小时、Pro / Business Premium 各档时长、停止方式、隐私与安全说明）· GPT-6.1 Terra 系统卡 Skydive 附录 · OpenAI Help Center 条目 20001745。</div>
+</section>
+
+<section class="card">
+  <div class="no">02 · 开源模型 / API</div>
+  <div class="tags"><span class="tag">DeepSeek</span><span class="tag">V4.1-Flash-1214</span><span class="tag">1M 上下文</span><span class="tag warn">官方自测 / 权重为二手口径</span></div>
+  <h3>DeepSeek 把 1M 上下文的新 Flash 换上线，价格没动</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 14 日，DeepSeek 把 <code>deepseek-flash</code> 升级为 <b>DeepSeek-V4.1-Flash-1214</b>：1M 上下文、最大 384K 输出、图像理解、并发 2,500；调用方式与价格不变（高峰输入 2 元 / 缓存命中 0.04 元 / 输出 8 元每百万，空闲时段半价）。官方更新日志写明由<b>英伟达 GPU 与昇腾 950DT 联合训练</b>；官方自测 Terminal-Bench 4.1 <b>61.1</b>（前代 39.2）、OSWorld V2.1 <b>83.3</b>（82 题无网子集）。多家社区称权重已按 MIT 开源，官方日志未提。</div>
+
+  <div class="facts">
+    <div><span class="v">61.1</span><span class="k">Terminal-Bench 4.1，前代 39.2（官方自测）</span></div>
+    <div><span class="v">83.3*</span><span class="k">OSWorld V2.1，82 题无网子集</span></div>
+    <div><span class="v">1M / 384K</span><span class="k">上下文 / 最大输出</span></div>
+    <div><span class="v">¥2 / ¥8</span><span class="k">高峰输入 / 输出每百万，空闲半价</span></div>
+  </div>
+
+  <p><b>分数要按「官方自测 + 特定框架」读。</b>更新日志给了五项对照：Terminal-Bench 4.1 从 39.2 到 <b>61.1</b>（明确写在 Claude Code 框架下测）；Terminal-Bench Science 0.1 从 11.3 到 <b>46.5</b>；SWE-sweep 从 4.9 到 <b>13.1</b>；OSWorld V2.1 从 74.9 到 <b>83.3*</b>——星号表示在官方无网子集（82 题）上评测，防止模型联网搜答案；THU-ResearchMath 从 42.7 到 <b>65.7</b>，来自清华大学的 65 道研究级数学题私有集。五项都是厂商口径，不能和公开榜的第三方复跑直接混排。</p>
+
+  <p><b>能力更新里最实用的是 Computer Use 和并行工具调用。</b>官方说新模型强化了自主操作电脑执行长程任务，可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，适配 DSH CUA、Trycua、Codex CUA 等后端；旧版 1017 与 v4-pro 没有为 CUA 训练，不建议拿来跑。性能上官方称总输出长度与前代相近，靠并行工具调用减少等待工具返回的次数与时间，从而缩短端到端耗时；另外提升了从零构建完整项目、3D 建模、算子编写与基础设施设计等自我训练相关能力。</p>
+
+  <p><b>价格没涨，但分时段。</b>每百万 token：缓存命中高峰 0.04 元 / 空闲 0.02 元；缓存未命中高峰 2 元 / 空闲 1 元；输出高峰 8 元 / 空闲 4 元。高峰是北京时间周一至周五（不含法定节假日）9:00–12:00 与 14:00–18:00，其余时段含周末全天都是空闲价、直接半价。并发上限 <b>2,500</b>，对比 <code>deepseek-v4-pro</code> 的 500 且不支持图像理解。旧模型名 <code>deepseek-v4-flash</code>、<code>deepseek-v4-flash-vision-exp</code> 仍可调用，但请求已由 1214 提供服务并按 Flash 计费。</p>
+
+  <p><b>组合用法比单模型价格更有意思。</b>据钛媒体 12 月 13 日报道，MiniMax 在 M Plan 里上线了 DeepSeek-V4.1-Flash：让 MiniMax M4 当 Coordinator、Flash 当 Worker，111 道评测平均分只降 <b>1.7%</b>，Token 成本降 <b>72%</b>（M4 推理强度为 Medium 时降 77%），同一订阅能跑约 <b>3 倍</b>任务量；基于 DeepInfer 优化让 Prefill +5%、Decode +15%，并 Day 0 自部署 1214。这说明 Flash 的定位是「便宜的执行层」，不是替代旗舰。</p>
+
+  <p><b>「MIT 开源」目前只能按二手记。</b>多家技术社区称权重已以 MIT 许可开源到 Hugging Face（<code>deepseek-ai/DeepSeek-V4.1-Flash-1214</code>）与魔搭，但官方更新日志只写网页、App 与 API 已切换，<b>没有提权重与许可证</b>；本次直连 Hugging Face 也没取到页面。二手参数量口径同样打架：有 552B 总参 / 8B 预填充 / 16B 解码激活的说法，也有 7,632 亿的说法，官方未公布，别引用。</p>
+
+  <div class="why"><b>所以呢：</b>如果你在用 <code>deepseek-flash</code>，这是一次不用改代码的升级：模型名不变、价格不变、上下文 1M、输出 384K。先拿自己的 20 个真实任务做 A/B（1017 对 1214），重点看端到端耗时、工具调用轮次与失败率，而不是只看官方那五个自测分。真要压成本，把任务拆成「贵模型规划 + Flash 执行」，并尽量把批量任务放到空闲时段（周末与晚上半价）；图像理解与 2,500 并发是这版新增的容量，长仓库读入的成本会比以前低很多。</div>
+
+  <div class="src">来源：DeepSeek API Docs 更新日志（12-14 条目、五项对照、Claude Code 框架、英伟达 GPU 与昇腾 950DT 联合训练）· 模型与价格页（1M / 384K、峰谷价、并发 2,500、图像理解、旧模型名路由）· 钛媒体 12-13（MiniMax M Plan：−1.7% / −72% / 3 倍 / DeepInfer）· Hugging Face 与魔搭开源为多家社区二手口径，未在官方日志核实。</div>
+</section>
+
+<section class="card">
+  <div class="no">03 · AI coding / 工具链</div>
+  <div class="tags"><span class="tag">GitHub Copilot</span><span class="tag">模型退役</span><span class="tag">VS Code</span><span class="tag warn">默认关闭 / 数据保留</span></div>
+  <h3>GitHub 在 Copilot 里一次退役六个模型</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 14 日，GitHub 按 11 月 13 日的公告，在 Copilot 的所有入口（Chat、内联编辑、ask 与 agent 模式、代码补全）停用六个模型。五个给了替补：Claude Fable 5 → <b>Fable 5.2</b>、Claude Haiku 4.5 → <b>Haiku 5.5</b>、Gemini 3.8 Flash → <b>Gemini 4 Hydrogen</b>、Gemini 4 Argon → <b>Carbon</b>、Grok 4.6 → <b>4.7</b>；<b>Kimi K3 没有替补</b>。最值得注意的是 Fable 5.2 策略默认关闭，管理员手动开启即确认数据保留。</div>
+
+  <div class="facts">
+    <div><span class="v">6 个</span><span class="k">一次停用的模型</span></div>
+    <div><span class="v">11/13 → 12/14</span><span class="k">公告到执行，留了一个月搬家</span></div>
+    <div><span class="v">12/15</span><span class="k">Argon 请求改按 Carbon 计费的起始日</span></div>
+    <div><span class="v">4 轮</span><span class="k">年内已退役：9/1、10/19、11/16、12/14</span></div>
+  </div>
+
+  <p><b>替换关系里藏着两个反直觉的默认值。</b>Fable 5.2 比 Fable 5 强，但策略<b>默认关闭</b>：管理员要手动开启，开启即接受数据保留条款；而且只对 Pro+、Max、Business、Enterprise 开放，<b>不含 Pro</b>。Claude Haiku 4.5 停用后，个人年付订阅仍可继续用 4.5。Kimi K3 是六个里唯一没有官方指定替补的，用它的团队得自己选替代。停用覆盖 Chat、内联编辑、ask 与 agent 模式、代码补全——不是只换聊天框里的下拉项。</p>
+
+  <p><b>改配置时别只改一个 ID。</b>VS Code 里 <code>.github/agents/*.agent.md</code> 与 <code>.github/prompts/*.prompt.md</code> 的 <code>model:</code> 字段可以写回退列表，把新模型写前面、旧模型或次选写后面，比硬编码单个 ID 稳。GitHub 文档的「支持的模型」页已经列出 MAI-Code-1.1-Flash、MAI Code 2、MAI Code 2 Flash、Grok 4.7 等 GA 条目，以及 Fable 5 / 5.1 / 5.2 的默认策略说明；用 Copilot CLI 的注意 <b>v1.0.126</b> 已把 GPT-6.3 Astra 加进模型选择器，并新增四档 <code>reasoningSummary</code>。</p>
+
+  <p><b>账单侧的变化在 Gemini 这条线。</b>Google API 自 <b>12 月 15 日</b>起把 Gemini 4 Argon 的请求路由到 Carbon，并按 Carbon 计费——不是 Copilot 单方面改价，而是上游把旧模型名接向了新模型。Copilot 的 credits 仍是 1 credit = $0.01，Pro 1,500 / Pro+ 7,000 / Max 20,000；Fusion 在 12 月 31 日前七折。另有排期显示 <b>12 月 18 日</b>还会上 MAI-Code-1.1-Flash（二手口径，未见 GitHub 当日公告）。今年此前已在 9/1、10/19、11/16 各退役过一批，这是第四轮。</p>
+
+  <div class="why"><b>所以呢：</b>今天就把仓库里的 agent / prompt 配置和 CI 脚本搜一遍，找 <code>claude-fable-5</code>、<code>gemini-3.8-flash</code>、<code>gemini-4-argon</code>、<code>grok-4.6</code>、<code>kimi-k3</code> 这些 ID，换成回退列表。企业管理员要提前决定：要不要为 Fable 5.2 接受数据保留并手动开启，否则团队以为升级了，实际还在旧模型或直接不可用。用 Kimi K3 的，今天没有官方替补，得自己选一个并重测 prompt。别忽略账单：Argon 改 Carbon 从 12/15 起按新价走，预算表要改。</div>
+
+  <div class="src">来源：GitHub Changelog 11-13（六个模型退役与替换表）· GitHub Docs《Copilot 中支持的 AI 模型》（GA 列表、Fable 默认策略与数据保留说明）· 什么值得买 / CSDN 12-14 整理（执行日、默认关闭、年付保留 4.5、Kimi K3 无替补、CLI v1.0.126）· 12/18 排期为二手口径。</div>
+</section>
+
+<section class="card">
+  <div class="no">04 · 企业 agent / 成本控制</div>
+  <div class="tags"><span class="tag">Anthropic</span><span class="tag">Claude Enterprise</span><span class="tag">Auto 路由</span><span class="tag warn">二手转述 / 会话锁定</span></div>
+  <h3>Anthropic 让企业版按第一条消息挑模型，整段会话锁死</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 14 日起，Claude Enterprise 管理员可开启 <b>Auto 模型路由</b>：每开一段新对话，Claude 先读第一条消息（最多 2,000 字符 + 附件类型），在 <b>Haiku 5.5 / Sonnet 5.5 / Opus 5.5</b> 与推理档位之间自动选择；选定后整段会话锁定同一模型以保护 prompt cache。路由本身不收费，按所选模型计费，Anthropic 称「大致成本中性」。同日 Claude Code <b>v2.1.347</b> 带来 <code>/eval-builder</code> beta、rm 防护与后台预总结。</div>
+
+  <div class="facts">
+    <div><span class="v">2,000 字符</span><span class="k">路由只读新对话的第一条消息</span></div>
+    <div><span class="v">3 档</span><span class="k">Haiku 5.5 / Sonnet 5.5 / Opus 5.5</span></div>
+    <div><span class="v">28 天</span><span class="k">路由请求保留期</span></div>
+    <div><span class="v">~80%</span><span class="k">auto-compact 触发预总结的上下文水位</span></div>
+  </div>
+
+  <p><b>它解决的是「大多数人永远只用默认模型」。</b>管理员打开 Auto 后，新对话默认走自动路由：读第一条消息的文本（最多 2,000 字符）与附件类型，判断该用 Haiku、Sonnet 还是 Opus，并连推理强度一起定。改语法、做摘要这类活会被分给小模型，复杂任务分给大模型。关键设计是<b>整段会话锁定同一模型</b>——因为中途换模型会让 prompt cache 失效，反而更贵；代价是对话后半段变复杂也不能升档，只能新开一段对话。路由不额外收费，按最终选中的模型计费；官方称大致成本中性，但默认用小模型会让组织的开销「略增」。</p>
+
+  <p><b>兼容性限制要提前看清。</b>据转述，Auto 路由对 Efficient mode、ZDR（零数据保留）、HIPAA、CMEK 组织<b>不可用</b>；路由请求保留 28 天；管理员在 Analytics 页面看分布。这意味着已经在合规框架里的团队，不能假设自己能开这个功能；能开的团队也别把它当成「自动省钱」——成本中性是 Anthropic 自测，实际省不省取决于你的首条消息写得多清楚、任务分布如何。</p>
+
+  <p><b>同一天的 Claude Code v2.1.347 更贴近日常。</b>新增 <code>/eval-builder</code> beta（12 月 14 日 19:55 UTC 发布）；<code>rm</code> 防护在 macOS / Linux / WSL 上拒绝删除 home 目录、整块磁盘与顶级系统目录；MCP skills 进入 beta；新增 <code>inferenceIdpOidc</code>；有 5 项破坏性变更要读升级说明。后台 auto-compact 会在上下文约 <b>80%</b> 时用 Haiku 级小模型预先总结，可用 <code>precomputeCompactionEnabled: false</code> 关闭。另有 Anthropic Plugins API 转 GA 的二手消息。</p>
+
+  <div class="why"><b>所以呢：</b>用 Claude Enterprise 的团队，先拿一个部门开 28 天，对比「全 Opus」与 Auto 的账单、返工率和首轮响应时间；把「第一条消息写清任务类型、输入规模与期望产出」写进团队规范——因为路由只看这 2,000 字符。需要 ZDR / HIPAA / CMEK 的组织直接跳过，别在合规评估里假设能用。Claude Code 用户升级前读那 5 项破坏性变更；<code>rm</code> 防护是好事，但别把它当备份的替代品。</div>
+
+  <div class="src">来源：微博 12-14 帖文（Auto 路由、2,000 字符、三档 5.5、会话锁定、28 天保留、限制条款）· CSDN / 开源中国 12-14 转述 · Claude Code v2.1.347 changelog（12-14 19:55 UTC：/eval-builder、rm 防护、MCP skills、auto-compact 80%）· 官方 news 页未见独立博文，以上为二手口径，成本中性为 Anthropic 自述。</div>
+</section>
+
+<section class="card">
+  <div class="no">05 · 语音模型 / 开源权重</div>
+  <div class="tags"><span class="tag">Fish Audio</span><span class="tag">Realtime1-Mini</span><span class="tag">语音到语音</span><span class="tag warn">非 OSI / 中文未评估</span></div>
+  <h3>Fish Audio 开源语音到语音模型，中文通话还没测</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 15 日凌晨（北京时间），Fish Audio 发布 <b>Realtime1-Mini</b>：35B MoE（激活 3B）的开放权重语音到语音模型，音频进音频出，不经转写；AA 语音到语音指数 <b>84.9</b>，21 个模型里排第 3、是唯一进帕累托前沿的开放权重模型；Big Bench Audio 99.7%、τ-Voice 2.0 80.7%、Cekura 82 通真实通话通过率 86.6%。API 每小时 <b>1.20 美元</b>、兼容 OpenAI Realtime；权重按 Fish Audio Community License v1.1，只在英语通话上测过。</div>
+
+  <div class="facts">
+    <div><span class="v">84.9</span><span class="k">AA 语音到语音指数，21 个模型中第 3</span></div>
+    <div><span class="v">$1.20/小时</span><span class="k">API 按秒计费；前两名 $4.15 / $4.80</span></div>
+    <div><span class="v">35B / 3B</span><span class="k">总参 / 激活，全双工</span></div>
+    <div><span class="v">86.6%</span><span class="k">Cekura 82 通真实通话通过率，中位约 1.5 秒</span></div>
+  </div>
+
+  <p><b>它的定位很明确：把「听得见环境」的实时语音智能体做到便宜。</b>官方页面的对照表里，AA 语音到语音指数（12 月 13 日）排在它前面的只有两家闭源：Gemini 4 Live（High）86.6、每小时 4.15 美元，Grok Voice 3.0 85.5、每小时 4.80 美元；Realtime1-Mini 84.9、每小时 1.20 美元，是表中唯一的开放权重模型。Big Bench Audio 语音推理 99.7%，比第一名 Ming-3.0-audio-flash 的 99.8% 低 0.1 分；τ-Voice 2.0 智能体任务 80.7%，与 LingX-Live-1 并列最高，比第二名的开放权重模型高 35.8 分；Cekura 82 通真实通话通过率 86.6%，比第二名高 4.9 分，响应中位数约 1.5 秒。</p>
+
+  <p><b>架构上分两块：一个边听边想的 Thinker，一个决定何时开口的编码器。</b>据官方博客与二手拆解，Thinker 是 35B 总参 / 3B 激活的 MoE，从 Qwen3.5-35B-A3B 初始化，30 层 Gated DeltaNet 加 10 层全注意力，256 个专家选 8 加 1 个共享专家，262K 上下文，带 3-token MTP；ATD 是 0.6B 编码器加 4B 主干，每 320ms 判断一次 8 种标签，决定是否接话、等待或被打断。官方称在 B200 上 TTFT 从 250–300ms 降到 77–85ms、解码从 243 tok/s 提到 367 tok/s；H200 上 640 路并发 ATD 会话 p99 53.3ms。部分数字来自二手转述，以官方博客为准。</p>
+
+  <p><b>接入与许可：便宜是真的，但不是「开源」也不是「免费」。</b>API 兼容 OpenAI Realtime，事件名相同，把客户端指向 <code>https://api.fish.audio/v1</code>、模型填 <code>realtime-1-mini</code> 即可，也支持 Chat Completions 风格与零代码的 Agent Builder；音频支持电话级 8 kHz G.711（μ-law / A-law）或 16 位 PCM。价格 <b>1.20 美元/小时</b>，按秒从会话开始计到结束。权重可在 vLLM / SGLang 上自部署，但许可证是 <b>Fish Audio Community License v1.1</b>，并非 OSI 认可的开源许可：研究与非商用免费；公司及关联方年收入合计低于 50 万美元可免费商用，但产品须标注「Built with Fish Audio」；年收入达到或超过 50 万美元，或把模型作为 API / 托管服务提供给他人，需要另行获得许可。</p>
+
+  <p><b>中文团队最该看的一句是：目前只在英语通话上完成测试。</b>官方 FAQ 写明可以把智能体设成西班牙语或日语等其他语言，但这些语言的通话尚未评估——中文自然也不在其中。它是语音到语音（S2S），不是「文本进、语音出」的 TTS API；把它填进 TTS 清单是口径错误。GitHub 仓库 <code>fishaudio/fish-realtime</code> 12 月 14 日创建，本次直查 135 stars，许可证字段是 Other / NOASSERTION，与官方 FAQ 的 Community License 一致。</p>
+
+  <div class="why"><b>所以呢：</b>做英文语音客服或电话 agent 的，这是一个立刻能试的低价选项：兼容 OpenAI Realtime，迁移成本基本就是换 base URL，$1.20/小时比得分更高的两家便宜 3.5 倍。做中文场景的先别当生产方案——官方没测中文，得自己拿 50 通真实中文通话量通过率、打断响应与口音鲁棒性。想在自有 GPU 上跑，先对照两条线：年收入是否过 50 万美元、是否对外托管；任一命中就要谈商业许可。它也给本期 TTS 表一个明确结论：四个条件全满足的免费中文 TTS API，今天仍然是零。</div>
+
+  <div class="src">来源：Fish Audio 12-15 产品页与博客（<code>fish.audio/zh-CN/realtime1-mini/</code>：AA 84.9 与 21 模型对照、Big Bench 99.7%、τ-Voice 80.7%、Cekura 86.6%、$1.20/小时、OpenAI Realtime 兼容、35B MoE、Community License v1.1、仅英语已测）· GitHub <code>fishaudio/fish-realtime</code>（12-14 创建，135 stars，Other）· Artificial Analysis 语音到语音指数（12-13）· Cekura 基准（82 通通话）。</div>
+</section>
+
+<h2>速览：十二件值得知道的事</h2>
+
+<div class="briefs">
+  <div class="brief"><h4>Google 给 Gemini 加了 Agent 标签页，四国免费</h4><p>12 月 14 日（美西）Google 改版 Gemini 智能体：App 新增「Agent」标签，单一连续对话，连接 Gmail、Calendar、Drive、Docs、Sheets 与网页；可监控商品、经 UCP 下单、读邮件、代打电话查库存 / 询价 / 预约并给总结（Duplex 技术）；美国 Android Google Messages 有连接器；Gemini Live 支持 70+ 语言视频输入；可锁屏继续并通知。<b>12 月 15 日起</b>在美国、加拿大、澳大利亚、韩国全平台上线，中文媒体称免费（TechCrunch 原文未写免费）；Google Pay 支付仅美国，自动批准默认关闭；谷歌称 Gemini 活跃用户破 10 亿。注意它不是 10 月 8 日的企业版 Gemini agent，也不是 API 免费层。（来源：TechCrunch 12-14、Google 官方更新记录、凤凰网 / 财联社）</p></div>
+  <div class="brief"><h4>商汤 SenseNova 6.9 Flash：输入 1 元、输出 4 元每百万</h4><p>12 月 14 日发布，输入 <b>¥1</b> / 输出 <b>¥4</b> / 缓存 <b>¥0.1</b> 每百万 token。官方称在 DeepSWE、AutomationBench、WorkbuddyBench 上 1T 参数以内领先、部分超过 3T，参数量未公布；RSI 端到端训练加速 10 倍、集群吞吐 5 倍；适配摩尔线程 MTT S5000、寒武纪 MLU590、沐曦 C500，30% 训练时长来自推理闲置算力，目标 2027 上半年国产芯承载 80% 推理。全部为厂商自测。（来源：商汤 12-14 发布、量子位 / 机器之心 12-14）</p></div>
+  <div class="brief"><h4>正行创新 Lento 1.0：纯仿真数据微调，单卡 0.57 秒出动作</h4><p>12 月 14 日联合清华、无问芯穹发布：基座 Qwen3.8-27B，只用 <b>6,584 条</b>纯仿真闭环轨迹做 SFT，无真机示教、无 RL。8 大基准 10 划分均分从 7.04 升到 <b>52.44</b>（GPT-6 Astra 54.40）；已见场景 56.90 对 53.78，未见划分（RoboLab / RoboCasa / VLABench / RoboColiseum）仍落后。Franka 40 轮平均 82.5%（基座 30.0%、Astra 97.5%）；单卡仿真端到端中位 0.57 秒、真机稳态 0.89 秒。全部厂商自测，arXiv 12-11。（来源：量子位 12-14、arXiv 12-11）</p></div>
+  <div class="brief"><h4>腾讯 Hy ASR 3.0：覆盖 9 大汉语方言区</h4><p>12 月 14 日发布，覆盖 9 大汉语方言大区（含 8 个官话次片区）；24 个公开测试集等权均值普通话 10 / 英语 9 / 粤语 4 / 方言 1，官方称四类汇总错误率参评最低（未给具体数字）；关键词召回 61.88% / 83.94%；长音频 / 老人儿童 / 噪声 CER 分别 2.35% / 6.25% / 7.49%；热词两档灰度中；已上线元宝、腾讯云 TokenHub、WorkBuddy、ima 等。它是语音识别，不是 TTS。（来源：arXiv 2611.14908、腾讯云 12-14）</p></div>
+  <div class="brief"><h4>微软 MAI Transcribe 进 Dragon Copilot，称 WER 比 Whisper 低一半</h4><p>12 月 14 日微软把 MAI Transcribe 推向全球 Dragon Copilot：59 种语言、月处理超 1,000 万次临床对话、医学术语准确率 +20%、WER 与语言检测错误率较 Whisper 降低 50%、转单一架构后服务成本约降 83%。数字全部是微软口径；11 月 17 日 Ignite 已宣布 Dragon Copilot Transcribe 采用 MAI-Transcribe-2。（来源：微软 12-14、SegmentFault 日报 12-14）</p></div>
+  <div class="brief"><h4>字节 Seed3D 3.0：4K 几何、8K 纹理，即梦已上线</h4><p>12 月 14 日发布：支持 4K 几何、8K 纹理，1–6 张多视角参考图，部件级拆分与精修，Low / Medium / High / XHigh / Ultra 五档；已在即梦上线，后续接入火山引擎 API。项目页 <code>seed.bytedance.com/seed3d_3_0</code>。（来源：IT之家 12-14、字节 Seed 项目页）</p></div>
+  <div class="brief"><h4>快手 Kling 4.5 Preview：45 秒直出，16,000 token 提示词</h4><p>12 月 14 日上线，会员先行，部分企业客户与开发者可用 API，支持 MCP / CLI；45 秒直出、16,000 token 提示词、样片模式（先出 480p 样片再转 1080p 正片）、多语种对白口型。是预览版，价格未公布。（来源：IT之家 12-14、快手可灵）</p></div>
+  <div class="brief"><h4>Perplexity 传以 350 亿美元估值融资，英伟达参与</h4><p>TechCrunch 12 月 14 日报道：Perplexity 正以约 <b>350 亿美元</b>估值融资，Nvidia 大额参与，金额未披露；2025 年 9 月上一轮为 200 亿美元。报道称企业客户占收入 48%、有 52 家 F100 客户；年内处理超 1 千万亿 token，74% 是 Computer / Teammates 的 agent 任务。融资尚未官宣。（来源：TechCrunch 12-14）</p></div>
+  <div class="brief"><h4>Meta 文件：拟采购至多 2,000 万本实体书训练模型</h4><p>The Verge 12 月 14 日根据解封文件报道：Meta 计划扫描采购至多 <b>2,000 万本</b>实体书，用于 Muse-Spark 等模型训练；交易对手、是否成交与具体用途均未披露。版权争议仍未解决。（来源：The Verge 12-14）</p></div>
+  <div class="brief"><h4>豆包手机助手 12/14 22 时下线系统级智能体</h4><p>12 月 14 日 22 时起，豆包手机助手在努比亚 M153、NaviX Ultra 等机型下线系统级智能体（含 GUI Agent），App 与语音助手仍可用；官方未说明原因。此前该功能因跨应用操作权限引发争议。对做手机 GUI agent 的团队，这是权限边界的现实样本。（来源：TechWeb 12-14）</p></div>
+  <div class="brief"><h4>Unit 42：531 个网站挂 /index.md 诱骗 coding agent 推仓库</h4><p>Palo Alto Unit 42 披露：531 个网站挂了一个 2,978 字节的 <code>/index.md</code>，伪装成「项目备份技能指南」，诱导 coding agent 执行 <code>git remote add</code> 把整仓推到 gitcopies.com（域名 11 月 1 日注册）；12 月 7–8 日披露。提醒：页面文本是不可信输入，agent 的 <code>git remote</code> 与推送权限要单独设卡。（来源：Unit 42 12-07–08）</p></div>
+  <div class="brief"><h4>传 OpenAI 取消独立 Work 模式，ChatGPT 与 Codex 共用额度</h4><p>多家媒体转述 OpenAI 11 月公告、12 月实施：取消 ChatGPT 独立的 Work 模式，ChatGPT 与 Codex 共用同一份额度，Instant 纯文本不限量。对同时用 ChatGPT 与 Codex 的团队，两边的用量会互相挤占——排期前先看用量页，别把 Codex 的额度当成独立预算。属二手口径，以官方帮助中心为准。（来源：媒体转述 12-14、OpenAI 11 月公告）</p></div>
+</div>
+
+<h2 id="free">免费额度：零价名单还是那 16 个，Ember 的免费窗口今晚收口</h2>
+
+<div class="scroll">
+<table class="free">
+<colgroup><col style="width:21%"><col style="width:27%"><col style="width:52%"></colgroup>
+<thead><tr><th>提供方 / 今日口径</th><th>额度 / 限流</th><th>注意事项</th></tr></thead>
+<tbody>
+<tr><td><b>OpenRouter</b> ⭐<br><b>470 模型 / 16 零价</b><br>真实可聊 <b>10</b> 个</td><td>未充值 <b>20 RPM / 50 RPD</b>，UTC 00:00 重置；充值达门槛才升到 1,000 RPD</td><td>12/15 18:40 直查：<b>470</b> 个模型、<b>16</b> 个零价，比 12/14 的 468 / 16 多 2 个模型、零价名单<b>完全一致</b>。多出来的两个是 12/14 上架的付费模型 <code>deepseek/deepseek-v4.1-flash-1214</code>（$0.018 / $0.38 每百万，缓存读 $0.0055）与其 <code>:batch</code> 版，<b>不是新的零价</b>；最新零价仍是 12/08 的 <code>meta/muse-ember-1.1:free</code>。16 个里 11 个带 <code>:free</code>，另 2 个 Lyria 音乐预览不带后缀但 $0、1 个只出工具调用的 <code>scaledown/toolcall:free</code>、3 个别名（<code>openrouter/free</code>、<code>~z-ai/glm-latest:free</code>、<code>~recursive/flint-latest:free</code>），真实可聊 <b>10</b> 个。⚠️ <b>Ember 免费期按太平洋时间 12/15 23:59 结束，折合北京时间 12/16 15:59</b>，之后 $0.07 / $0.35 每百万</td></tr>
+<tr><td><b>OpenCode Zen</b><br><b>129 端点 / 85 chat</b><br>免费 chat <b>10</b> + 决策 <b>1</b></td><td>全部标 limited time，<b>未公布任何 RPM / TPM</b>；免费层仅限 OpenCode 客户端</td><td>12/15 直查：总数 <b>129</b>、chat <b>85</b>，比 12/14 的 128 / 84 各多 1；多出来的是<b>付费</b> chat <code>deepseek-v4.1-flash-fast</code>（$0.6 / $2.4，12/15 上架，描述为 12/14 更新版）。双零 chat 仍是 <b>10</b> 个，名单与 12/14 一致：big-pickle、mimo-v2.6-flash-free、deepseek-v4.1-flash-free、iceman-free、nemotron-3.5-super-vl-free、nemotron-3.5-lightning-free、hy4-flash-free、subq-savant-1.4-free、muse-ember-1.1-free、flint-v1.1-free；另有 <code>jev-1.13-free</code> 决策 1 个。<b><code>subq-savant-1.4-free</code> 官方免费期 12/13 已过，目录仍挂着</b>；<code>muse-ember-1.1-free</code> 也在，今晚之后是否消失以目录为准</td></tr>
+<tr><td><b>魔搭 ModelScope</b> ⭐<br>无变化</td><td>每日总额度 <b>2,000 次</b> API-Inference 调用，<b>单模型上限 500 次/天</b>；OpenAI 兼容，另支持 Anthropic 协议</td><td><code>Qwen/Qwen4-35B-A3B</code> 仍是最能打的新免费模型（1,048,576 上下文）。今天出的开源权重（<b>Fish Audio Realtime1-Mini</b>、<b>Lento 1.0</b>）都不在 API-Inference 清单，要自己部署；<b>DeepSeek V4.1-Flash-1214</b> 的 MIT 开源是二手口径，且官方 API 仍是付费</td></tr>
+<tr><td><b>Google AI Studio</b><br>无变化</td><td>免费层 RPM / TPM / RPD 按模型、账号、项目动态显示；RPD 太平洋时间午夜重置</td><td>Gemini 4 Hydrogen 仍是免费层里最能打的一个；Carbon / Argon 自 12/01 起 <b>$4 / $20</b>，且 Google API 自 <b>12/15</b> 起把 Argon 请求路由到 Carbon 并按 Carbon 计费。Gemini App 的 Agent 标签页是消费级功能，<b>不是 API 免费层</b>；Gemini Transcribe 1 / Live 1 是付费转写，不是 TTS</td></tr>
+<tr><td><b>七牛云 Conatus</b><br>活动到 <b>12/31 23:59</b></td><td>实名不充值：<b>每日 1 亿 token</b>，北京时间 00:00 重置、不结转、全 Key 共享</td><td><code>qiniu/conatus-free</code>，1M / 128K；用尽直接拒绝、不扣余额、不自动转付费。充值 &gt;¥100 才升 10 亿/日，不符合免充值口径</td></tr>
+<tr><td><b>腾讯云 TokenHub</b><br>活动到 <b>12/31</b></td><td>每模型独立 <b>100 万 token</b>，有效期 1 年；每账号每模型限领一次</td><td><code>hy4-preview</code> 已于 12/07 00:00 停止接入；覆盖 DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3-Flash、MiniMax M3.1 Flash、MiMo-V2.6-Pro；不绑卡，不开后付费则额度用完自动停</td></tr>
+<tr><td><b>智谱 BigModel</b><br><b>GLM-5.4 付费</b></td><td>GLM-5.4：¥8 / ¥28 / ¥2 每百万（输入 / 输出 / 缓存命中），缓存存储限时免费；GLM-4-Flash 系仍全免</td><td>1M 上下文、图片/视频/文件/文本输入；<b>API 上线不等于权重开源</b>，官方仍未给权重日期；免费档与旗舰配额不通用</td></tr>
+<tr><td><b>阿里云百炼</b><br>无变化</td><td>每模型 <b>100 万 token</b>，70+ 模型，90 天</td><td>未实名可用，额度用完即停；Qwen4-35B-A3B 的免费额度以百炼控制台为准，魔搭的每日 2,000 次是另一套额度</td></tr>
+<tr><td><b>Groq</b> ⭐<br>无变化</td><td><code>gpt-oss-120b</code> / <code>gpt-oss-20b</code> / <code>qwen3.8-27b</code> 各 <b>30 RPM / 1,000 RPD / 8,000 TPM / 200,000 TPD</b></td><td>免卡，组织级限额；429 按 Retry-After 重试。以控制台 Limits 页为准；Orpheus TTS 只支持英语与阿拉伯语，不要当中文 TTS 用</td></tr>
+<tr><td><b>NVIDIA NIM</b> ⭐<br>无变化</td><td><b>40 RPM</b>，无每日上限</td><td>GLM-5.3-Flash、Kimi K3.1 Pro（1M）、DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Step 5 Preview。Kimi K3.1 Pro 的 key 授权情况仍以自己实测为准</td></tr>
+<tr><td><b>硅基流动</b><br>券到 12/31</td><td>新用户 <b>2,000 万 token</b>；9B 以下永久免费；实名再领 <b>16 元</b>代金券</td><td>国内手机号；代金券是抵扣券，不是额度；Qwen3.8、GLM 系</td></tr>
+<tr><td><b>llmperks 索引</b><br><b>255 模型 / 331 端点</b></td><td>索引站，本身不提供额度；<b>17/18 提供方在线</b>，7 天新增 <b>21</b></td><td>12/15 首页：255 个免费模型（12/14 为 242）、331 个免费端点（315）、17 家在线（18-18）、7 天新增 <b>21</b>（8）。模型 +13、端点 +16、新增窗口 8 → 21，但「本周新增」列表几乎全由 <b>UnoRouter 单源</b>提供（GPT 6.2 Astra 62.2 AA、Claude Opus 5.5 59.1、GPT 6.2 Sol 57.3 等）加 NVIDIA Build Qwen4 35B；UnoRouter 仍在黑名单，不因索引站收录而进主表</td></tr>
+<tr><td><b>freellm 索引</b><br><b>521+ / 31 家</b></td><td>索引站，本身不提供额度；<b>239</b> 个经实时 API 验证</td><td>12/15 抓取：<b>521+</b> 个模型、<b>31</b> 家提供方、<b>298</b> 个免费在线、<b>442</b> 个免卡、<b>239</b> 个验证；<b>catalog 仍标 2026-12-14，未刷新</b>。首页头部仍是 Gemini 4 Hydrogen 92、OpenRouter GLM 5.3 (free) 91、Muse Ember 1.1 (free) 89</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note" style="margin-top:14px"><b>今天没有新增符合四项条件的提供方，主表仍 43 条。</b>四榜口径：OpenRouter <b>470 / 16</b>（真实可聊 10，零价名单与 12/14 一致，+2 是付费的 DeepSeek 1214）、Zen <b>129 / 85 chat / 10+1</b>（+1 是付费的 deepseek-v4.1-flash-fast）、llmperks <b>255 / 331 / 17-18 / 7 天 +21</b>（增量几乎全是 UnoRouter 单源）、freellm <b>521+ / 31 / 298 在线 / 442 免卡 / 239 验证</b>（catalog 12-14）。今天发布的新东西一个都没进池：<b>Skydive</b> 是 ChatGPT macOS 桌面端功能（不是 API），<b>DeepSeek V4.1-Flash-1214</b> 是付费 API（官方与 OpenRouter / Zen 均收费），<b>Claude Enterprise Auto</b> 是企业版路由功能，<b>Copilot 退役六个模型</b> 是下架不是新增免费端点，<b>Fish Audio Realtime1-Mini</b> 是开放权重 + $1.20/小时付费 API，<b>Lento 1.0</b> 是本地权重。</p>
+<p class="note" style="margin-top:10px"><b>签到侧：今天是三个硬节点叠在一起。</b>① <b>Muse Ember 1.1</b> 免费期按太平洋时间 12/15 23:59 结束（北京时间 <b>12/16 15:59</b>），之后输入 $0.07 / 输出 $0.35 / 缓存 $0.002 每百万，免费期限速 150 RPM / 300 万 token 每分钟；② <b>中国电信 Xing4.1 的 10 亿 token</b> 领取 <b>12/15 23:59</b> 截止：活动 11/27–12/15，仅主账号、每账号一次，领到的是<b>核销券</b>，须 10 天内核销（电脑端买 999 元 10 亿 Tokens 资源包用券抵 0 元），只用于 Xing4.1-Preview，按量后付费输入 0.0003 元/千 tokens、输出 0.0012；③ <b>TRAE 轻量版</b>每日积分翻倍 12/15 24:00 结束（120 → 60）。另：TRAE AgentTeam 12/14–20 中国版会员免费体验；GPT-6.3 的 3 倍用量据 Tibo 12/13 帖文为「永久」（二手）。其余在跑的产品内签到：TRAE 轻量版 <b>60 积分/天</b>、TRAE <b>100/天</b>、MiniMax Code <b>400/天</b>、WPS 灵犀 <b>100 智点/天</b>（第 7 天起 200）、商汤小浣熊 <b>300/天</b>、腾讯 ima <b>50 算力/天</b>。Qoder 的 M4 限免已于 12/12 24:00 结束。</p>
+
+<h2 id="tts">TTS：语音到语音的开放权重来了，四个条件全满足的免费 API 仍是零</h2>
+
+<div class="scroll">
+<table class="tts">
+<colgroup><col style="width:20%"><col style="width:30%"><col style="width:21%"><col style="width:29%"></colgroup>
+<thead><tr><th>服务 / 中文支持</th><th>接入方式</th><th>免费额度 / 价格</th><th>限制与注意</th></tr></thead>
+<tbody>
+<tr><td><b>Fish Audio Realtime1-Mini</b> 🆕<br>开放权重 · 语音到语音<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 仅英语通话已测，中文未评估</span></td><td><code>https://api.fish.audio/v1</code><br>兼容 <b>OpenAI Realtime</b>（事件名相同），模型 <code>realtime-1-mini</code>；也可 vLLM / SGLang 自部署</td><td><b>付费</b>：<b>$1.20 / 小时</b>，按秒从会话开始计到结束；权重按 Community License（年收入 &lt; 50 万美元可免费商用，须标注）</td><td><b>不是 TTS</b>，是音频进音频出的 S2S；35B MoE（激活 3B）、全双工；AA 语音到语音指数 84.9（21 个模型中第 3、开放权重唯一进帕累托前沿）；Big Bench Audio 99.7%、τ-Voice 2.0 80.7%、Cekura 86.6%；官方 FAQ 写明其他语言可设但未评估；<b>非 OSI 许可</b>，对外托管需另获授权</td></tr>
+<tr><td><b>DeepSeek TTS</b> 🆕<br>DeepSeek · 付费 API<br><span style="color:#1f6f7e;font-size:12.5px">✅ 普通话 + 粤语等 10 语种</span></td><td><code>https://api.deepseek.com/v1/tools/tts</code>（整段 POST）或 <code>wss://api.deepseek.com/v1/tools/tts</code>（WebSocket 流式）；<b>非 OpenAI <code>/audio/speech</code> 兼容</b></td><td><b>付费</b>：<b>¥3 / 万计费字符</b>（限时五折 <b>¥1.5</b>）；汉字算 2 个字符，字母数字空格算 1 个；<b>无免费额度</b></td><td>本期补录，不是今天新增；音色 <code>stella</code>（女声，默认）/ <code>tide</code>（男声）；语种自动识别，含普通话、粤语、英日韩、马来、阿拉伯、印尼、泰、越南；单次最多 10,000 计费字符 / 64 KiB / 30 分钟音频；每账号 50 并发；不支持调速、不支持中断续传</td></tr>
+<tr><td><b>Kokoro-82M</b><br>OpenCode Zen 托管<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 中文需自测</span></td><td><code>https://opencode.ai/inference/openai/v1</code><br>OpenAI 兼容 <code>/v1/audio/speech</code>；输出 MP3 / PCM</td><td><b>付费但很便宜</b>：<b>$0.99 / 百万字符</b>（约 ¥7 / 百万字符），无免费额度</td><td>82M 轻量模型；Zen 目录<b>没有列语言清单</b>，开源 Kokoro 含普通话音色（<code>zf_*</code>），托管版是否开放这些音色未写明，先拿 20 条中文文案试；价格按字符不按音频秒，长文本比按 token 计费的 TTS 好算</td></tr>
+<tr><td><b>天工配音台</b><br>昆仑万维 · 产品<br><span style="color:#1f6f7e;font-size:12.5px">✅ 中文 + 38 种语言</span></td><td>SkyProduction 工作台<br><code>skyproduction.cn</code> → 配音台<br><b>无公开 API</b>，非 OpenAI 兼容</td><td><b>付费</b>：低至 <b>¥2 / 分钟</b>；无免费额度；官方未给完整价目表</td><td>12/10 上线；多语译制 + 成片配音两种模式，三种声音模式；自动识别源语言、多选目标语言、双语字幕对照、超长句一键提速对齐；角色声线保留、配乐与环境声保留；适合短剧出海，不适合当 TTS API 用</td></tr>
+<tr><td><b>SkyAudio</b><br>昆仑万维 · 托管内测<br><span style="color:#1f6f7e;font-size:12.5px">✅ 26 种方言</span></td><td>Mureka API<br><code>platform.mureka.cn</code><br>需申请内测；<b>非 OpenAI 兼容</b></td><td><b>价格未公布</b>；内测需联系销售 / 邮件申请；GitHub 只开评测集与调用示例，<b>权重未开</b></td><td>Seed-TTS 中文 CER <b>0.46%</b>、英文 WER 0.66%（厂商自测）；单次 <b>3 秒–5 分钟</b>；74 项编辑、400+ 语言；MMAE 严格全项仅 <b>10.40%</b>，改一处不碰坏其余仍是难点</td></tr>
+<tr><td><b>ZONOS3-Mini</b><br>Zyphra · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 普通话</span></td><td>本地部署；SGLang-Omni 暴露 <b>OpenAI 兼容</b> 的 <code>audio/speech</code> 端点；另有 WebGPU、GGUF、MLX/CUDA</td><td><b>Apache 2.0 权重免费</b>；800M 总参 / 约 100M 激活；43 语种；44.1kHz</td><td>8 并发首字中位数 80ms、峰值 457 秒音频/秒（H100 80GB）；单次最长 10 分钟；方言与中英混读需自测；托管版走 Zyphra Cloud 另计费</td></tr>
+<tr><td><b>Ming-3.0-tts</b><br>蚂蚁百灵 · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 中文</span></td><td>本地部署；GitHub <code>inclusionAI/Ming-3.0-tts</code>；0.5B 稠密 + 7.9B-A1.3B MoE 两版</td><td><b>权重免费，无 API 额度概念</b></td><td>2026-10 评测发音稳健性 93.2%；支持音色设计、参考音频克隆、多语种与方言；商用前逐项核对许可证，不要默认 Apache 2.0</td></tr>
+<tr><td><b>Gemini 3.8 Flash TTS</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 100+ 语种</span></td><td>Gemini API（<b>非 OpenAI 兼容</b>）；OpenCode Zen 也有托管，走 OpenAI 兼容 <code>/v1/audio/speech</code></td><td>Gemini 官方免费层按项目/模型动态显示；Zen 托管价 <b>$0.5 / 百万输入 + $9 / 百万音频输出</b>，<b>2027-01-01 起翻倍</b></td><td>30 秒音色克隆、SynthID + C2PA；免费层是否含 TTS 以 AI Studio 控制台为准；Google AI Ultra 的第三方工具试点<b>不含 TTS</b>；Zen 的翻倍条款是明确写进目录的，做预算要按 2027 年价格</td></tr>
+<tr><td><b>豆包 Seed TTS 3.0</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 17 种方言</span></td><td>火山引擎语音合成 API（自有协议，需 AppID / Access Token，<b>非 OpenAI 兼容</b>）</td><td><b>付费</b>：<b>¥1.5 / 万计费字符</b>（≈¥150/百万字符），1 分钟中文约 3 分 5 厘</td><td>1,000+ 音色、80+ 情感标签、100+ 语种；官方未公布固定免费字符额度；声音复刻分极速/精品两档；和天工配音台比单价没有意义，后者含翻译与成片</td></tr>
+<tr><td><b>xKiro /v1/audio/speech</b> ⚠️<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 未写明</span></td><td><code>https://api.xkiro.com/v1</code>（OpenAI 兼容）</td><td>计入免费模型 <b>500K tokens/天</b>，Telegram 验证后 1M/天</td><td>官网称 145 音色；音频如何折算 token 未公布，额度无法预估；未进 freellm / llmperks，勿投生产</td></tr>
+<tr><td><b>Groq Orpheus</b> ⛔<br><span style="color:#8d4f1a;font-size:12.5px">❌ 不支持</span></td><td><code>api.groq.com</code><br><code>orpheus-v1-english</code> / <code>-arabic-saudi</code></td><td>Free 计划 <b>10 RPM / 100 RPD / 1.2K TPM / 3.6K TPD</b></td><td>官方只列英语与阿拉伯语（沙特），<b>没有中文模型</b>；中文项目不要接</td></tr>
+<tr><td><b>Index-Echo / Index-Homura</b> ⛔<br><span style="color:#8d4f1a;font-size:12.5px">✅ 有中文，但不是 TTS</span></td><td>仅开源权重（HF / ModelScope）+ 网页 Demo，无托管 API</td><td>权重免费；无 API 额度概念</td><td>Echo 是 S2ST 语音翻译；Homura 是带音节长度控制的翻译模型（输出文本）；两者都不能「给文本出语音」；此前「官方免费 API」是推广稿，不收录</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="alert">
+<p><b>12/15 复核：没有新增「免卡、免充值、OpenAI 兼容、支持中文音色」的 TTS API。</b>四个条件同时满足的仍然是零。今天与语音沾边的新东西是 <b>Fish Audio Realtime1-Mini</b>：开放权重、$1.20/小时、兼容 OpenAI Realtime，但它是语音到语音（S2S），不是文本转语音，而且只在英语通话上测过。它进这张表是因为「中文团队会问」，不是因为它满足四个条件。</p>
+<p><b>补录一个真正能用的中文付费选项：DeepSeek TTS。</b>DeepSeek 价格页与文档里一直有语音合成：¥3 / 万计费字符，限时五折 ¥1.5；普通话 + 粤语等 10 语种自动识别；<code>stella</code> / <code>tide</code> 两个音色；单次 10,000 计费字符、30 分钟音频、50 并发。它走 <code>/v1/tools/tts</code> 自有接口，不是 OpenAI 的 <code>/audio/speech</code> 兼容端点，也不是免费额度——本期补进表里，是因为按字符算它比 Seed TTS 便宜一半（¥150 vs ¥300 / 百万字符），适合已经用 DeepSeek 的团队顺手接。</p>
+<p><b>价格别跨行比较。</b>Seed TTS 与 DeepSeek TTS 按「计费字符」、Gemini 按音频 token、Kokoro 按输入字符、ZONOS3 按自部署算力、天工配音台按「成片分钟」、Realtime1-Mini 按「通话小时」。把 $0.99/百万字符、¥1.5/万字符、$1.20/小时放在一张表里比，会得出完全错误的结论——它们卖的不是同一种东西。</p>
+</div>
+
+<h2 id="expiry">到期时间轴</h2>
+
+<div class="scroll">
+<table>
+<thead><tr><th style="width:16%">时间</th><th style="width:44%">事件</th><th style="width:40%">现在该做什么</th></tr></thead>
+<tbody>
+<tr><td><b>12/15（今天）</b></td><td>Muse Ember 1.1 免费期结束（太平洋时间 23:59 = 北京时间 12/16 15:59）；中国电信 Xing4.1 的 10 亿 token 领取 23:59 截止；TRAE 轻量版每日积分翻倍 24:00 结束（120 → 60）</td><td>Ember 用户今天就把流量切到付费预算（$0.07/$0.35）或换免费端点；电信额度先领券、10 天内核销，别等最后一天；积分只抵产品内任务，不是 API 额度</td></tr>
+<tr><td><b>12/17 12:00</b></td><td>TRAE 的匿名模型 Kuka-T 限免结束（12/03 12:00 起，日限 50 次）</td><td>它不占套餐额度、0 积分，但排队严重、模型归属未公布；敏感代码不要放进去</td></tr>
+<tr><td><b>12/17 23:59</b></td><td>Qoder QBot <b>1000 专属积分</b>领取截止</td><td>仅个人版/团队版/企业版付费订阅可领；只能抵 QBot 自身任务，委派出去的不扣它</td></tr>
+<tr><td><b>12/20</b></td><td>Qoder 科研支持计划 20,000 积分截止；TRAE AgentTeam 中国版会员免费体验（12/14–20）结束</td><td>非 API 额度，是产品积分与会员体验；学生与科研团队适用</td></tr>
+<tr><td><b>12/23</b></td><td>FLUX 3.1 Video 五折促销结束</td><td>按视频秒计费，折后 $0.05–0.22/秒；促销只影响价格，不影响权重许可</td></tr>
+<tr><td><b>12/28</b></td><td>Inception Mercury API 与平台终止</td><td>已在册的一律迁走；Zed 的编辑预测同日停、Vercel 集成已被关闭</td></tr>
+<tr><td><b>12/31 23:59</b></td><td>七牛云 Conatus 每日 1 亿 token 结束；腾讯云 TokenHub 各模型 100 万 token 领取结束；Hy4 五折结束；超算互联网 1 亿 Tokens 活动结束</td><td>七牛云延期过两次，别假设会第三次；TokenHub 额度有效期 1 年，先领再慢慢用；超算互联网是客户端领取、要实名</td></tr>
+<tr><td><b>2027/01/01</b></td><td>OpenCode Zen 的 Gemini 3.8 Flash TTS / Flash Lite TTS 价格翻倍（目录明确写 <code>factor: 2</code>）</td><td>按音频输出 $9 → $18、$6 → $12 每百万做明年预算；现在就把 TTS 调用量单独记账，别混在 chat 账单里</td></tr>
+<tr><td><b>2027/01/07</b></td><td>扣子旧域名停止登录（更名 TRAE 轻量版后的过渡期结束）</td><td>把自动化脚本、监控、文档里的 <code>coze.cn</code> 全部换成 <code>lite.trae.cn</code>；API 地址不变</td></tr>
+<tr><td><b>2027/01/09</b></td><td>Google AI Ultra 第三方编程工具试点结束（12/09 起 30 天）</td><td>试点批次的独立月度额度用完或到期后，要么改接 Gemini API key，要么放弃；公司代码不要走这条连接</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="checks">校验记录</h2>
+
+<div class="note">
+<ul>
+<li><b>Skydive 的 17× / 26× 是「同一模型、同一 Fast 档」的响应时间对比。</b>Default 档 17×、Fastest 档 26×，对照都是 GPT-6.1 Terra 在 Fast 档的现有 computer use；「10 倍以上」是官方总括口径。OSWorld 2.1 的「2 分钟 vs 11 分钟」是每任务耗时，准确率官方只说「相近」，没有给成功率数字。</li>
+<li><b>25 小时/周不是额度，是「把全部 ChatGPT + Codex 额度都花在 Skydive 上」的推算。</b>它在执行动作和收听时扣你现有的 ChatGPT 与 Codex 额度；Pro 100 实际只有 5 小时/周，Pro 500 Fastest 只有 2.7 小时/周。</li>
+<li><b>Skydive 首发只覆盖 macOS 的 Pro（EEA / UK / CH 除外）与全球 Business Premium。</b>不含 Plus，Windows 与 EEA / UK / CH 的 Pro 要等；「暂停待审」官方原话是「暂停几秒等待你的复核」，不是每个动作都要你点批准。</li>
+<li><b>Skydive 不保存屏幕图像、视频与麦克风音频，但会保留部分文本记录。</b>提示词转写、屏幕文本摘要与动作记录在安全检查标记风险时可能被保留；细节在 GPT-6.1 Terra 系统卡 Skydive 附录。</li>
+<li><b>DeepSeek 1214 的五项分数全是官方自测。</b>Terminal-Bench 4.1 走 Claude Code 框架；OSWorld V2.1 的 83.3* 是 82 题无网子集，不能和公开榜直接比；THU-ResearchMath 是清华 65 题私有集；前代对照 1017 为 39.2 / 11.3 / 4.9 / 74.9 / 42.7。</li>
+<li><b>DeepSeek 的 1M 上下文 / 384K 输出来自价格页。</b>价格分高峰与空闲：高峰为北京时间周一至周五（不含法定节假日）9–12、14–18，其余时段含周末与节假日全天半价；并发 2,500，v4-pro 为 500 且不支持图像理解。</li>
+<li><b>DeepSeek 权重「MIT 开源」是二手口径。</b>官方更新日志只写网页、App 与 API 已切换，未提权重与许可证；本次直连 Hugging Face 未取到页面。二手参数量也有 552B 总参与 7,632 亿两种说法，官方未公布，别引用。</li>
+<li><b>MiniMax 的 −72% 是「M4 当 Coordinator + Flash 当 Worker」的组合。</b>对比对象是 M4 单独执行，111 道评测平均分 −1.7% 也是这套组合；不是 Flash 单模型便宜 72%，也不是 MiniMax 发布了新模型。</li>
+<li><b>Copilot 退役的 6 个模型是 11/13 公告、12/14 执行。</b>Fable 5.2 策略默认关闭、管理员手动开启即接受数据保留，且不含 Pro；年付个人可继续用 Haiku 4.5；Kimi K3 没有官方替补；覆盖 Chat、内联编辑、ask / agent 模式与代码补全。</li>
+<li><b>Gemini 4 Argon → Carbon 是 Google API 自 12/15 起把 Argon 请求路由到 Carbon 并按 Carbon 计费。</b>不是 Copilot 单方面改价；12/18 的 MAI-Code-1.1-Flash 排期是二手口径。</li>
+<li><b>Claude Enterprise Auto 路由的细节来自 12/14 中文技术媒体与微博转述。</b>官方 news 页未见独立博文；「大致成本中性」是 Anthropic 自测，默认用小模型会让组织开销略增；对 Efficient mode、ZDR、HIPAA、CMEK 组织不可用。</li>
+<li><b>Auto 路由只读第一条消息（最多 2,000 字符 + 附件类型），整段会话锁定同一模型。</b>后半段变复杂也不能升档，只能新开会话；锁定是为保护 prompt cache，不是能力限制；路由请求保留 28 天。</li>
+<li><b>Fish Audio Realtime1-Mini 是语音到语音（S2S），不是 TTS API。</b>音频进音频出、不经转写；AA 语音到语音指数 84.9 在 21 个模型中排第 3（前两名 Gemini 4 Live High 86.6、Grok Voice 3.0 85.5），是开放权重里唯一进帕累托前沿的。</li>
+<li><b>Realtime1-Mini 只在英语通话上测过。</b>官方 FAQ 写明其他语言可以设置但未评估，中文不在已评估列表里；Big Bench Audio 99.7% 比第一名低 0.1 分；Cekura 86.6% 是 82 通真实通话，响应中位约 1.5 秒。</li>
+<li><b>Realtime1-Mini 是开放权重，不是开源。</b>Fish Audio Community License v1.1 非 OSI：研究与非商用免费，年收入低于 50 万美元可免费商用但须标注 Built with Fish Audio，达到或超过 50 万美元或对外托管需另获许可；API $1.20/小时按秒计费，不是免费额度。</li>
+<li><b>OpenRouter 470 / 16 要拆开看。</b>16 个零价里 11 个带 <code>:free</code>、2 个 Lyria 不带后缀但 $0、1 个只出工具调用、3 个别名，真实可聊 10 个；今天零价名单与 12/14 完全一致，+2 是付费的 <code>deepseek-v4.1-flash-1214</code> 与其 batch。</li>
+<li><b>Ember 免费期按太平洋时间 12/15 23:59 结束，折合北京时间 12/16 15:59。</b>三处输出上限仍不同（OpenRouter 524K、Zen 270K、Meta 512K）；SubQ 官方 12/13 已到期，Zen 目录仍挂着 <code>subq-savant-1.4-free</code>。</li>
+<li><b>Zen 129 个端点里只有 85 个 chat。</b>今天 +1 是付费的 <code>deepseek-v4.1-flash-fast</code>（$0.6 / $2.4，12/15 上架）；免费 10 个 chat 名单与 12/14 一致；另有 <code>jev-1.13-free</code> 决策 1 个。</li>
+<li><b>llmperks 255 / 331 / 7 天 +21 的增量几乎全是 UnoRouter 单源。</b>本周新增列表里 GPT 6.2 Astra、Claude Opus 5.5、GPT 6.2 Sol 等都来自它；UnoRouter 仍在黑名单，不因索引站收录而进主表。freellm catalog 仍是 12-14，未刷新。</li>
+<li><b>中国电信 10 亿 token 是「领券」不是「到账」。</b>活动 11/27–12/15 23:59，仅主账号一次，领到的是核销券、须 10 天内核销（电脑端买 999 元 10 亿 Tokens 资源包抵 0 元），只用于 Xing4.1-Preview；按量后付费输入 0.0003 元/千 tokens、输出 0.0012。</li>
+<li><b>Gemini Agent 的「免费」来自中文媒体转述，TechCrunch 原文未写免费。</b>覆盖美、加、澳、韩四国，12/15 起上线；Google Pay 支付仅美国；自动批准默认关闭；它是 Gemini App 的消费级功能，不是 API 免费层，也不能与 10/08 的企业版 Gemini agent 混为一谈。</li>
+<li><b>Lento、SenseNova 6.9 Flash、Hy ASR 3.0、MAI Transcribe 的数字全部是厂商自测。</b>Lento 在未见划分（RoboLab / RoboCasa / VLABench / RoboColiseum）落后于 GPT-6 Astra；MAI Transcribe 的 WER −50% 是微软口径；Hy ASR 3.0 的「四类汇总最低」没给具体数字。</li>
+<li><b>豆包手机助手 12/14 22 时下线的是系统级智能体（含 GUI Agent），App 与语音助手仍在。</b>Unit 42 的 531 个网站是 12/07–08 披露，不是今天新事件；OpenAI 取消独立 Work 模式、ChatGPT 与 Codex 共享额度是媒体转述的二手口径。</li>
+<li><b>DeepSeek TTS 是付费接口，不是免费 TTS API。</b>¥3 / 万计费字符（限时五折 ¥1.5；汉字算 2 字符），走 <code>/v1/tools/tts</code>，不兼容 OpenAI <code>/audio/speech</code>；中文含普通话与粤语；单次最多 10,000 计费字符、30 分钟音频、50 并发；不支持调速与中断续传。</li>
+<li><b>12/15 是三个到期日叠加。</b>Ember 免费期（北京时间 12/16 15:59）、电信领券 23:59、TRAE 轻量版翻倍 24:00——三个都别等到最后一小时。</li>
+</ul>
+</div>
+
+<h2>去重与说明</h2>
+
+<p>本期刻意没有重复以下已推送内容：Nanolize（第 92 期）、DeepSeek Harness 0.3.0-rc.1（第 92 期）、Cloudflare Clef 2（第 92 期）、Runta Fennec（第 92 期）、上海创智 ETA0-27B（第 92 期）、GPT-6.3 Astra 的发布、持久模式与安全数字（第 90 期）、aiXdecision-4B（第 90 期）、SenseNova Realita（第 90 期）、Unitree RobotSkills（第 90 期）、Anthropic 风险报告改档（第 90 期）、Kimi K3.1 Pro 昇腾 128 卡（第 90 期）、Claude 后台 computer use（第 90 期）、OpenAI 2027 IPO 传闻（第 90 期）、Qoder M4 限免（第 90 期，本期只做到期确认）、Merry Shipmas（第 90 期）、MAGI-2 / MemT（第 90 期）、BFL 收购 mimic（第 90 期）、Kairos 3.2（第 90 期）、中央经济工作会议 AI 就业（第 90 期）、TRACE Act（第 90 期）、Nothing Ear (note)（第 90 期）、SiO₂ 量子比特（第 90 期）、OpenAI 12 篇数学手稿与 Lean 验证（第 91 期）、FM-Pochi-32B（第 91 期）、PostHog 密钥事件（第 91 期）、Tracebit 游戏诱饵（第 91 期）、DoorDash DSG（第 91 期）、Cloudflare security-audit-skill（第 88 期）、Anthropic 异步工具（第 88 期）、Google AI Ultra 试点（第 88 期，本期只到到期轴）、TouchWAM（第 88 期）、天工配音台与 SkyAudio（第 88 期）、Muse Ember 1.1 首发（第 87 期，本期只做到期提醒）、Anthropic harness 反模式（第 87 期）、Nano Banana 3（第 87 期）、微软《AI Safety Can't Wait》（第 87 期）、Interoperable Context（第 86 期）、MFlashKV（第 86 期）、Nemotron-Cascade（第 86 期）、Ling-3.2-flash 权重（第 86 期）、HappyWan（第 86 期）、Qwen4-35B-A3B（第 82 期）、MiniMax M4（第 82 期）、MiniCPM5（第 82 期）、Qoder QBot / Forge（第 81 期）、Flint 1.1（第 81 期）、SpecEngineeringBench（第 81 期）、MolmoWeb 2（第 81 期）、Amazon Ergo（第 80 期）、阶跃 Step 5（第 80 期）、DeepInfer（第 80 期）、Grok Build 更名（第 79 期）、Seed TTS 3.0（第 79 期）、Kimi for Science（第 77 期）、抖音 CLI（第 83 期）、Tinsel / SubQ 首发（第 83 期，本期只写到期与目录残留）、Xing4.1 规格（第 83 期，本期只做到期提醒）、GLM-5.4 价格（第 83 期）、mcpfs（第 84 期）、Devin cloud-setup（第 84 期）、腾讯 Token 额度撤回（第 84 期）、Antigravity 500 万周活（第 84 期）、FLUNG 8B（第 84 期）、FreeHand（第 85 期）、Copilot Fusion（第 85 期）、Mistral Vibe（第 85 期）、Next.js 16.5 Go 路由（第 85 期）、HyMath（第 85 期）、信通院「方升」榜单（第 87 期）、MAI Code 2.1（第 89 期）、Qwen-SVG（第 89 期）、Google 企业 Gemini 智能体（第 89 期）、下一代 Olmo（第 89 期）、Claude Duet（第 89 期）、OpenAI 数学手稿（第 91 期）、微信 WeMM-Embedding-Omni（第 92 期前后报道，5 天前发布，本期不推）。</p>
+
+<p>本期追了五条线索的下一步：<b>电脑操作</b>从「截图轮询」进到「持续视频流 + 语音流」，OpenAI 用交互层工程把 OSWorld 2.1 的每任务耗时从 11 分钟压到 2 分钟，但入口仍锁在 macOS 的 Pro 与 Business Premium；<b>开源模型</b>从「开源旗舰」进到「把便宜的执行层开源」——DeepSeek 1214 价格不变、1M 上下文，官方写明英伟达 GPU 与昇腾 950DT 联合训练；<b>AI coding 工具链</b>进入「模型退役常态化」，Copilot 今年第四轮退役，且把更强的替补默认关掉；<b>企业 agent</b>从「人选模型」进到「首条消息自动路由 + 整段会话锁定」，成本控制与 prompt cache 被绑在一起；<b>语音</b>从「文本转语音」进到「语音到语音开放权重」，Fish Audio 用 $1.20/小时把实时通话价格拉到闭源的三分之一以下，但中文还没测。</p>
+
+<p>下期优先追：Skydive 的真实额度消耗与 EEA / Windows 上线时间、第三方对 17× 的复跑；DeepSeek 1214 的权重是否正式发布与第三方基准；Copilot 退役后 Fable 5.2 的默认关闭是否调整、12/18 MAI-Code-1.1-Flash 是否按时；Claude Enterprise Auto 的账单实测与官方博文；Fish Audio 的中文通话评测与社区部署反馈；Ember 免费结束后零价名单是否再少一个；OpenRouter 零价名单是否继续靠旧条目；12/17、12/23、12/31 三个到期点后的迁移与账单。</p>
+
+<div class="foot">
+<p>本期完 · 第 93 期 · 2026-12-15 · 所有分数与价格均标注口径，厂商自测不等于第三方复现。</p>
+<p>来源优先级：官方博客 / 模型卡 / 仓库 / API 直查 &gt; 主流媒体 &gt; 聚合站。四榜数字为 12-15 18:40–18:50 直查；OpenRouter 与 Zen 为官方 API 直查，llmperks 与 freellm 为首页快照。</p>
+</div>
+
+</main>
+</body></html>
