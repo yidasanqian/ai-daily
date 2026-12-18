@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报｜2026-12-18</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:32px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 28px;max-width:760px}
+h2{font-size:21px;margin:48px 0 18px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800}
+h3{font-size:21px;line-height:1.45;margin:6px 0 14px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:13px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.toc{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid #e3e7e8}
+.toc li{display:flex;gap:14px;padding:13px 2px;border-bottom:1px solid #eef1f1;font-size:16px;line-height:1.6}
+.toc .n{color:#9aa7b1;font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.toc strong{display:block;font-weight:700}
+.toc span.d{color:#63707c;font-size:14px}
+.card{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:28px 30px 24px;margin:22px 0}
+.card .no{font-size:12px;letter-spacing:.14em;color:#1f6f7e;font-weight:700}
+.tags{margin:10px 0 0}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:3px;background:#e8eff0;color:#26606d;margin:0 6px 0 0;font-weight:600}
+.tag.warn{background:#fbebd9;color:#8d4f1a}
+.summary{background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 16px;margin:16px 0 18px;font-size:16px;line-height:1.75;color:#243442}
+.summary b{color:#0f1a26}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:0 0 20px}
+.facts div{background:#fff;padding:13px 14px}
+.facts .v{display:block;font-size:21px;font-weight:800;line-height:1.3;font-variant-numeric:tabular-nums;color:#0f1a26}
+.facts .k{display:block;font-size:12px;color:#6a7783;margin-top:2px;line-height:1.4}
+.why{border-top:1px dashed #d8dee0;margin-top:18px;padding-top:13px;font-size:16px;color:#2c3b49}
+.why b{color:#8d4f1a}
+.src{font-size:13px;color:#6a7783;margin-top:14px;line-height:1.7}
+.briefs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.brief{background:#fff;border:1px solid #e4e8e9;border-radius:4px;padding:16px 18px;font-size:15px;line-height:1.75}
+.brief h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1a26}
+.brief p{margin:0;color:#3c4a57;font-size:14.5px}
+.brief.single{grid-column:span 2}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7}
+th,td{border-bottom:1px solid #e6eaeb;padding:12px 10px;vertical-align:top;text-align:left}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.04em;color:#35505c;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcfc}
+table.free{table-layout:fixed;width:100%}
+table.free td,table.free th{overflow-wrap:break-word;word-break:normal}
+table.free code{font-size:12px;padding:1px 4px;white-space:nowrap}
+table.tts{table-layout:fixed;width:100%}
+table.tts td,table.tts th{word-break:break-word}
+.note{background:#f1f5f5;border-radius:4px;padding:16px 20px;font-size:15px}
+.note ul{margin:6px 0}
+.alert{background:#fdf3e8;border-left:3px solid #c0703a;padding:16px 20px;border-radius:0 4px 4px 0;font-size:14.5px;color:#3a3027}
+.alert p{margin:10px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.foot{font-size:13px;color:#6a7783;margin-top:34px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.briefs{grid-template-columns:1fr}.brief.single{grid-column:span 1}.facts{grid-template-columns:1fr 1fr}.toc li{font-size:15px}}
+
+.sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:11px 2px 10px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;position:sticky;top:0;z-index:30;background:#f4f1ea;border-bottom:1px solid #eae4d9}.sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}.sitebar a:hover{color:#136a7a}.sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}@media(max-width:760px){.sitebar{margin:14px 16px 0;gap:14px}}
+/*mnav*/.mnav{position:fixed;left:10px;top:64px;z-index:35;font-size:12.5px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}.mnav-t{width:38px;height:38px;border:1px solid #e0dad0;background:#fffdf9;border-radius:4px;cursor:pointer;font-size:11px;line-height:1.15;color:#35505c;font-weight:700;padding:0}.mnav-t:hover{border-color:#1f6f7e;color:#1f6f7e}.mnav-b{display:none;margin-top:8px;width:152px;background:#fffdf9;border:1px solid #e6e1d7;border-radius:4px;padding:10px 11px;max-height:calc(100vh - 130px);overflow:auto;box-shadow:0 10px 28px rgba(52,70,91,.13)}.mnav.open .mnav-b{display:block}.mnav .sh{font-size:10.5px;letter-spacing:.12em;color:#9aa7b1;margin:0 0 9px}.mnav .mo{margin:0 0 12px}.mnav .mt{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:12px;color:#35505c;margin-bottom:5px}.mnav .mt span{font-size:11px;color:#a8b2bb;font-weight:600}.mnav .days{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.mnav .days a{display:block;text-align:center;padding:2px 0;border-radius:3px;background:#f1f4f4;color:#5c6b78;text-decoration:none;border-bottom:0;font-variant-numeric:tabular-nums;font-size:11.5px}.mnav .days a:hover{background:#e2eded;color:#136a7a}.mnav .days a.on{background:#1f6f7e;color:#fff}@media(min-width:1280px){.mnav{width:152px}.mnav-t{display:none}.mnav-b{display:block}}@media(max-width:900px){.mnav{top:56px;left:8px}}@media(max-width:760px){.mnav{display:none}}/*/mnav*/
+/*totop*/html{scroll-behavior:smooth}.totop{position:fixed;right:18px;bottom:22px;z-index:40;width:40px;height:40px;border-radius:50%;background:rgba(31,111,126,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1;text-decoration:none;border:0;box-shadow:0 6px 18px rgba(52,70,91,.22)}.totop:hover{background:#1f6f7e;color:#fff}@media(max-width:760px){.totop{right:12px;bottom:14px;width:36px;height:36px;font-size:15px}}/*/totop*/
+</style>
+</head>
+
+<body>
+<div class="sitebar"><a href="../index.html">日报归档</a><a href="../api.html">免费 API 速查表</a><a href="https://github.com/yidasanqian/ai-daily">GitHub</a><span class="sp">第 96 期 · 2026-12-18</span></div>
+<!--mnav--><nav class="mnav" id="mnav"><button class="mnav-t" type="button" onclick="document.getElementById('mnav').classList.toggle('open')">月<br>日</button><div class="mnav-b"><div class="sh">按月浏览</div><div class="mo"><div class="mt">2026 年 12 月<span>18</span></div><div class="days"><a class="on" href="2026-12-18.html">18</a><a class="" href="2026-12-17.html">17</a><a class="" href="2026-12-16.html">16</a><a class="" href="2026-12-15.html">15</a><a class="" href="2026-12-14.html">14</a><a class="" href="2026-12-13.html">13</a><a class="" href="2026-12-12.html">12</a><a class="" href="2026-12-11.html">11</a><a class="" href="2026-12-10.html">10</a><a class="" href="2026-12-09.html">09</a><a class="" href="2026-12-08.html">08</a><a class="" href="2026-12-07.html">07</a><a class="" href="2026-12-06.html">06</a><a class="" href="2026-12-05.html">05</a><a class="" href="2026-12-04.html">04</a><a class="" href="2026-12-03.html">03</a><a class="" href="2026-12-02.html">02</a><a class="" href="2026-12-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 11 月<span>27</span></div><div class="days"><a class="" href="2026-11-30.html">30</a><a class="" href="2026-11-28.html">28</a><a class="" href="2026-11-27.html">27</a><a class="" href="2026-11-26.html">26</a><a class="" href="2026-11-25.html">25</a><a class="" href="2026-11-24.html">24</a><a class="" href="2026-11-23.html">23</a><a class="" href="2026-11-22.html">22</a><a class="" href="2026-11-21.html">21</a><a class="" href="2026-11-20.html">20</a><a class="" href="2026-11-19.html">19</a><a class="" href="2026-11-18.html">18</a><a class="" href="2026-11-17.html">17</a><a class="" href="2026-11-16.html">16</a><a class="" href="2026-11-15.html">15</a><a class="" href="2026-11-13.html">13</a><a class="" href="2026-11-12.html">12</a><a class="" href="2026-11-11.html">11</a><a class="" href="2026-11-10.html">10</a><a class="" href="2026-11-08.html">08</a><a class="" href="2026-11-07.html">07</a><a class="" href="2026-11-06.html">06</a><a class="" href="2026-11-05.html">05</a><a class="" href="2026-11-04.html">04</a><a class="" href="2026-11-03.html">03</a><a class="" href="2026-11-02.html">02</a><a class="" href="2026-11-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 10 月<span>29</span></div><div class="days"><a class="" href="2026-10-31.html">31</a><a class="" href="2026-10-30.html">30</a><a class="" href="2026-10-29.html">29</a><a class="" href="2026-10-28.html">28</a><a class="" href="2026-10-26.html">26</a><a class="" href="2026-10-25.html">25</a><a class="" href="2026-10-23.html">23</a><a class="" href="2026-10-22.html">22</a><a class="" href="2026-10-21.html">21</a><a class="" href="2026-10-20.html">20</a><a class="" href="2026-10-19.html">19</a><a class="" href="2026-10-18.html">18</a><a class="" href="2026-10-17.html">17</a><a class="" href="2026-10-16.html">16</a><a class="" href="2026-10-15.html">15</a><a class="" href="2026-10-14.html">14</a><a class="" href="2026-10-13.html">13</a><a class="" href="2026-10-12.html">12</a><a class="" href="2026-10-11.html">11</a><a class="" href="2026-10-10.html">10</a><a class="" href="2026-10-09.html">09</a><a class="" href="2026-10-08.html">08</a><a class="" href="2026-10-07.html">07</a><a class="" href="2026-10-06.html">06</a><a class="" href="2026-10-05.html">05</a><a class="" href="2026-10-04.html">04</a><a class="" href="2026-10-03.html">03</a><a class="" href="2026-10-02.html">02</a><a class="" href="2026-10-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 9 月<span>8</span></div><div class="days"><a class="" href="2026-09-30.html">30</a><a class="" href="2026-09-29.html">29</a><a class="" href="2026-09-28.html">28</a><a class="" href="2026-09-27.html">27</a><a class="" href="2026-09-26.html">26</a><a class="" href="2026-09-25.html">25</a><a class="" href="2026-09-24.html">24</a><a class="" href="2026-09-23.html">23</a></div></div></div></nav><!--/mnav-->
+<!--totop--><a class="totop" href="#" aria-label="返回顶部" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a><!--/totop-->
+<main>
+<div class="kicker">AI 日报 · 第 96 期 · 2026 年 12 月 18 日</div>
+<h1>Perplexity 让两个模型分工写代码并把编程榜打到并列第一</h1>
+<p class="sub">周五的主线不是又一个「最强模型」，而是把模型之外的那层做实：Perplexity 用一个写、一个审的组合拿到编程智能体榜并列第一，Cohere 把企业治理塞进编码平台，Thinking Machines 让实时模型边聊边派后台任务。Mistral 放了两款开放权重模型，Anthropic 拿一亿美元请人验证 Claude 提出的生物学猜想。免费池这边，OpenRouter 仍是 472 / 17，零价名单连续第八天没有新的可聊条目。</p>
+
+<ol class="toc">
+  <li><span class="n">01</span><div><strong>Perplexity 让两个模型分工写代码并把编程榜打到并列第一</strong><span class="d">AA 实测 60 分并列第一 / 每任务 $10.92 / 对照 Copilot Fusion $4.13</span></div></li>
+  <li><span class="n">02</span><div><strong>Mistral 把两款开放权重模型放了出来</strong><span class="d">Nano 95B-A7B 单卡 Hopper / Flash 422B-A24B / AA 智能指数 40.4</span></div></li>
+  <li><span class="n">03</span><div><strong>Thinking Machines 让实时模型边聊边派后台任务</strong><span class="d">Inkling Interaction / 410B-A11.6B / 首音 0.55 秒 / 8 项基准第一</span></div></li>
+  <li><span class="n">04</span><div><strong>Anthropic 拿一亿美元请科学家验证 Claude 的生物学猜想</strong><span class="d">270 条猜想 / 首个项目 12 万美元 + 10 万美元额度 / 猜想不等于结论</span></div></li>
+  <li><span class="n">05</span><div><strong>Cohere 把编码智能体装进企业治理控制台</strong><span class="d">North Code / 策略·审批·预算·审计 / 2027 才支持本地部署</span></div></li>
+</ol>
+
+<section class="card">
+  <div class="no">01 · AI coding / 工作流</div>
+  <div class="tags"><span class="tag">Perplexity</span><span class="tag">Perplexity for Engineering</span><span class="tag">双模型写审分离</span><span class="tag warn">榜单 60 分经第三方复核 / 内部效率为公司自报</span></div>
+  <h3>Perplexity 让两个模型分工写代码并把编程榜打到并列第一</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 17 日 Perplexity 上线 <b>Perplexity for Engineering</b>：Mac 应用与 CLI 可在本地、远程机器和云端之间编排模型，同一任务中途可换模型，也能配成「一个写、一个审」。默认组合是 <b>Gemini 4 Carbon（high）写、Claude Opus 5.5（max）审</b>。Artificial Analysis 当日复核给出 <b>60 分、并列第一</b>，与官方转引的 60.2 分基本一致；但每任务 API 成本 <b>$10.92</b>，是同分 GitHub Copilot Fusion（$4.13）的 <b>2.6 倍</b>。</div>
+
+  <div class="facts">
+    <div><span class="v">60 分</span><span class="k">AA Coding Agent Index v2.1，并列第一</span></div>
+    <div><span class="v">$10.92</span><span class="k">每任务 API 成本，AA 口径</span></div>
+    <div><span class="v">2.6×</span><span class="k">相对同分 Copilot Fusion 的 $4.13</span></div>
+    <div><span class="v">80%</span><span class="k">12 月第一周公司 PR 由它创建，CEO 自报</span></div>
+  </div>
+
+  <p><b>换的不是模型，是承载模型的那套壳。</b>Perplexity 把 agent harness 重写成 <b>Code Mode</b>：任务以代码形式跑在统一的工具、文件与指令组织方式里，换模型时任务历史随行，不用重新交代上下文。Connected Devices 可接笔记本、工作站、远程 Linux 与 GPU 服务器，导入现有 SSH 配置；Teammates 是常驻 agent，合上电脑仍在别处继续，有后果的动作前请求批准，可从网页、Slack 与手机跟进 diff。Shared Projects 把团队、多个 Teammates 和实时仓库状态放进同一工作区。首批覆盖 Mac 应用，以及 macOS / Linux 上的 CLI，面向 Pro、Max 与自助 Enterprise。</p>
+
+  <p><b>60 分和 60.2 分是同一件事的两种四舍五入。</b>官方在 17:39 UTC 转引 AA 指数 60.2 分、称排名第一；AA 在 17:56 UTC 发四帖实测线程，给出 <b>60 分</b>，与 Copilot Fusion（max）并列首位。AA 的两组参照是 Opus 5.5（max）在 Claude Code 中 <b>58 分</b>、Gemini 4 Carbon（high）在 Antigravity CLI 中 <b>55 分</b>——组合确实高于两个模型各自单飞。分项上 FrontierCode-AA 2.0 拿 <b>46%</b>（比 Carbon 单飞高 8 分，仅次于 Fable 5.2 的 49%），Terminal-Bench 4.1 为 68%，SWE-Atlas-QnA-AA 为 67%，后两项各高 3 分。</p>
+
+  <p><b>涨分有账要算。</b>AA 的成本拆分是关键：Perplexity CLI 每项任务 <b>$10.92</b>，高于 Carbon 单飞的 $9.75、低于 Opus 5.5 单飞的 $12.61，而同分的 Copilot Fusion 只要 <b>$4.13</b>；其中 critic（Opus 5.5 max）环节约 <b>$2.79</b>，占四分之一。图表标注的是基准任务里按 token 计费的模型调用开销，<b>不是订阅价</b>。换句话说，写审分离买到的是分数，不是性价比。</p>
+
+  <p><b>内部效率数字只有一方口径。</b>CEO Aravind Srinivas 自报 12 月第一周公司 <b>80% 的 PR</b> 由该工具创建，过去 6 个月合并 PR 增长 3.7 倍，来自工程以外人员的贡献增长 2.6 倍，近 3 个月事故下降 11%、回退率降逾 55%。这些数字未经审计，也没有公开任务集，只能当公司叙事读。浏览器、Windows 与企业支持只写了「即将推出」，没有时间表。</p>
+
+  <div class="why"><b>所以呢：</b>把 harness 当独立选型项，别只看模型榜。拿自己 50–200 道回归题，固定任务集测三种配置：写模型单跑、审查模型单跑、双模型组合，同时记录通过率、每任务成本与人工接管次数。若组合只涨几分却翻倍成本，就把它放在只读仓库或 PR 审查这种「错了能挡住」的位置，不要直接放进可写生产分支。</div>
+
+  <div class="src">来源：Perplexity 官方发布帖与 CEO 帖（12-17 17:39 / 17:24 UTC）· Artificial Analysis 四帖实测线程（12-17 17:56 UTC：60 分并列第一、$10.92、Copilot Fusion $4.13、分项 46% / 68% / 67%、critic $2.79）· AA 对比页与方法学 · SiliconANGLE / 财中社 12-18 转述。</div>
+</section>
+
+<section class="card">
+  <div class="no">02 · 开源模型 / 新发布</div>
+  <div class="tags"><span class="tag">Mistral AI × NVIDIA</span><span class="tag">Mistral 5 Nano / Flash</span><span class="tag">开放权重预览</span><span class="tag warn">AA 指数为第三方 / 网安拒答率为厂商自测</span></div>
+  <h3>Mistral 把两款开放权重模型放了出来</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 17 日 Mistral 与 NVIDIA 在 DSX AI Factory 上发布 <b>Mistral 5 Nano</b> 与 <b>Mistral 5 Flash</b>（代号 NemoChonks），预训练双方协作、后训练由 Mistral 完成。Nano 是 <b>95B 总参 / 7B 激活</b>的 MoE，官方称单张 Hopper GPU 可跑；Flash 是 <b>422B / 24B 激活</b>，在 Artificial Analysis 智能指数拿 <b>40.4</b>。权重在 Hugging Face 开放，API 已上 Mistral 平台与 OpenRouter，但仍是<b>预览版</b>。</div>
+
+  <div class="facts">
+    <div><span class="v">95B / 7B</span><span class="k">Nano 总参 / 激活，单张 Hopper</span></div>
+    <div><span class="v">422B / 24B</span><span class="k">Flash 总参 / 激活</span></div>
+    <div><span class="v">40.4</span><span class="k">Flash 的 AA 智能指数，第三方榜</span></div>
+    <div><span class="v">97.7–100%</span><span class="k">恶意网安请求拒答率，厂商自测</span></div>
+  </div>
+
+  <p><b>定价压在开放权重里少见的位置。</b>Flash 预览价每百万 token 输入 <b>$0.21</b>、缓存输入 $0.025、输出 $0.60；Nano 是 $0.105 / $0.0125 / $0.30。接口与前代一致，模型标识直接用 <code>mistral-5-flash</code> 与 <code>mistral-5-nano</code>。12 月 18 日 18:50 直查，OpenRouter 已上架两款：Flash 为 $0.084 / $0.24 每百万输入/输出，Nano 为 $0.042 / $0.12，<b>都是付费档，不进零价名单</b>。</p>
+
+  <p><b>许可证不是标准 MIT。</b>两款采用 <b>Mistral Ecosystem Open-Weight 5</b>（改良 MIT）：允许免费使用与测试，但对模型托管商和高营收企业设了营收门槛，具体分界线与费用未在公告中写清。要私有部署先看完整许可证；不能因为「开放权重」三个字就默认可以转售托管或闭源商用。</p>
+
+  <p><b>网安能力是这次的重点，也是口径最需要看清的部分。</b>Mistral 说 Nano 在 AA Cyber Index 防御任务上与一款参数量大 28 倍的开源模型持平，后者要 GPU 集群、它只要单卡；两款在 CyberSecEval 4、StrongReject Cyber 子集与 JailbreakBench Cyber 子集上的拒答率为 <b>97.7%–100%</b>，等于或高于 Kimi K3.1 Pro 与 DeepSeek V4.1 Flash 1214。这些都是<b>厂商在公告里给的自测与自引</b>，外部红队仍在跑，更完整结果要到 2027 年 1 月初。评测集中在防御与拒答，不等于主动攻击能力，也不等于你的业务提示不会触发边界情况。</p>
+
+  <p><b>参数口径别读反。</b>AA 智能指数 40.4 是复合分，涵盖知识工作、编码、科学与通用智能，不是「所有单项都领先」；Flash 自身仍有 422B 总参，硬件门槛远高于 Nano。Mistral 自己说 Flash 追平 DeepSeek V4.1 Flash、低于 Kimi K3.1 Pro，但体积约为后者七分之一——这是公司口径的成本智能比，不是第三方成本榜结论。</p>
+
+  <div class="why"><b>所以呢：</b>想本地跑防御类 agent，先用 Nano 在自己的一张 Hopper 上量三件事：实际激活显存、每秒 token、以及你自己的越权/拒答回归集通过率。要接 API 的，拿 Flash 与手头现用模型跑同一批任务比「每通过一道题花多少钱」，别只比每百万 token 单价。许可证和预览版稳定性都要在 1 月正式结果出来前再核一次。</div>
+
+  <div class="src">来源：Mistral 12-17 发布公告与模型卡 · Hugging Face 权重页 · Artificial Analysis 智能指数（40.4，第三方）· Mistral 平台价目页 · OpenRouter 模型 API 12-18 18:50 直查。网安拒答率、28 倍参数对照、成本智能比均为 Mistral 公告口径。</div>
+</section>
+
+<section class="card">
+  <div class="no">03 · 实时交互 / Agent 编排</div>
+  <div class="tags"><span class="tag">Thinking Machines Lab</span><span class="tag">Inkling Interaction</span><span class="tag">分叉并行解码</span><span class="tag warn">多为厂商自测 / 免费试用需验证支付方式</span></div>
+  <h3>Thinking Machines 让实时模型边聊边派后台任务</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 17 日，前 OpenAI CTO Mira Murati 的 Thinking Machines Lab 开放 <b>Inkling Interaction</b> 公开预览：模型在每 200 毫秒的微回合里同时听、说、看画面、调工具，还能<b>分叉出后台工作流</b>执行 Agent 任务再合流回主对话。它属 Inkling 2 家族，约 <b>410B 总参 / 11.6B 激活</b>；官方称 9 项评测拿下 8 项第一，独立模式在 AA 语音到语音综合指数为 <b>86.9</b>，挂后端后 87.4。</div>
+
+  <div class="facts">
+    <div><span class="v">410B / 11.6B</span><span class="k">总参 / 激活，MoE</span></div>
+    <div><span class="v">0.55 秒</span><span class="k">清晰提问下平均首音响应</span></div>
+    <div><span class="v">86.9 / 87.4</span><span class="k">AA 语音综合指数：独立 / 挂后端</span></div>
+    <div><span class="v">&lt; 3 秒</span><span class="k">mTEDx 多语同传延迟，厂商口径</span></div>
+  </div>
+
+  <p><b>把「什么时候开口」也训进模型。</b>团队把预训练损失拆成「说什么」和「何时说」两项，并把全双工数据扩到 400B token；后训练用监督微调减少「画面还没出现就提前反应」的时机幻觉。音频 token 采样率从 20Hz 减半到 10Hz，每 200 毫秒帧的输入输出各只占 2 个 token。结果是它能像助教一样在学生算错时插话，也能像临床助手那样在问诊中全程安静记录、被点名才开口。</p>
+
+  <p><b>分叉并行解码是 agent 方向的关键改动。</b>以往模型调工具要先停下来写调用语句，对话就卡住。Inkling Interaction 只输出 1 个调用 token，直接复用当前上下文分叉出新分支，在后台调工具或启动长会话，完成后把结果合流回主对话——所以能一边搜索、生成网页和 3D 模型，一边继续专注交谈。流式分叉能力已开源贡献给 SGLang 社区。</p>
+
+  <p><b>分数要按配置读。</b>独立模式 86.9 已高于 Gemini 4 Live（86.6）与 GPT-Live-1 + Astra（83.6）；挂中等推理强度的 Inkling 2 后端升到 87.4，并在 τ-Voice 2.0 语音工具调用与 Big Bench Audio 语音推理上第一。这些都是<b>厂商在博客里给出的对比</b>，用的确实是第三方指数，但配置为厂商自选。首音 0.55 秒仅次于 Gemini 4 Live 的 0.41 秒，快于 Grok Voice 3 的 0.81 秒；日常对话里模型会主动控制节奏，不是每次都抢答。</p>
+
+  <p><b>四项短板官方自己写了。</b>为省推理成本，模型仍倾向等你整句说完再搜，而不是边听边查；连续几十步环环相扣的操作，独立模式容易跟丢依赖，要靠后端兜底；网页版把视频采样降到每秒 1 帧，可能漏掉手语等快速动作；字迹模糊时有时会猜词而不是承认看不清。免费试用面向美国 18 岁以上用户，每天最多 15 次、每次 6 分钟，<b>需验证支付方式</b>——这不等于免卡免充值的免费 API，进不了主表。</p>
+
+  <div class="why"><b>所以呢：</b>别把它当免费语音 API 选型。要评估的是「多任务并行时对话会不会断」：拿自己 20 段真实会议或客服录音，中途插一句纠正、同时让它查资料，记录误停次数、插话是否合时、后台结果有没有正确合流。长工具链仍要自己写状态机兜底，别指望独立模式全程稳。</div>
+
+  <div class="src">来源：Thinking Machines Lab 12-17 官方博客与演示 · AA 语音到语音综合指数（86.9 / 87.4，第三方榜、厂商自选配置）· τ-Voice 2.0 / Big Bench Audio / mTEDx 结果均为厂商披露 · 凤凰网科技·智东西 12-18 编译。免费试用条款见官方 playground 页。</div>
+</section>
+
+<section class="card">
+  <div class="no">04 · Agent 科研 / 生物学</div>
+  <div class="tags"><span class="tag">Anthropic</span><span class="tag">Claude Conjectures</span><span class="tag">最高 1 亿美元资助</span><span class="tag warn">猜想未经同行评审 / 验证成功率为公司口径</span></div>
+  <h3>Anthropic 拿一亿美元请科学家验证 Claude 的生物学猜想</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 17 日 Anthropic 上线开放目录 <b>Claude Conjectures</b>，公开约 <b>270 项</b>由 Claude 智能体与内部科学家从公开基因组数据里筛出的分子生物学猜想，并设最高 <b>1 亿美元</b>资助基金请学术与非营利科学家做实验验证。每个项目首期 <b>12 万美元</b>，另加 <b>10 万美元</b> Claude 额度。官方明确：这些是<b>猜想，不是结论</b>，部分可能被证伪或早已被研究过。</div>
+
+  <div class="facts">
+    <div><span class="v">约 270 项</span><span class="k">首批公开猜想目录</span></div>
+    <div><span class="v">$100M</span><span class="k">资助上限，按项目发放</span></div>
+    <div><span class="v">12 万 + 10 万</span><span class="k">单项目首期现金 + Claude 额度（美元）</span></div>
+    <div><span class="v">75–80%</span><span class="k">最新模型猜想的验证成功率，CEO 口径</span></div>
+  </div>
+
+  <p><b>流程是「模型撒网、人做裁判」。</b>数千个 Claude 智能体先读取约 <b>6000 亿</b>碱基的公开数据，记录约 <b>230 万</b>条候选发现；团队先用 Model 4 跑 7 周，再换 Model 7 跑 4 周，后者用同等输出产出约 10 倍的高质量线索，贡献了最终入选猜想的约四分之三。每条公开猜想附证据与后续实验建议。一个具体例子：Claude 在鲨鱼盐腺基因研究里注意到一组鼻腔活跃基因，可能与嗅觉有关——<b>只是线索，没有结论</b>。</p>
+
+  <p><b>已有初步实验支持，但不能当验证完成。</b>Anthropic 说 4 项猜想在公司内部实验室获得初步支持；Dario Amodei 称最新模型提出猜想的验证成功率约 <b>75%–80%</b>。另有报道提到一个 RNA 引导的 DNA 切割酶家族 FRIDGE 在提出后两周获实验验证。这些都是<b>公司内部与 CEO 口径</b>，目录未经同行评审，成功率的样本与判定标准没有公开，不能外推到你的领域。</p>
+
+  <p><b>同一天还有一条相关线索。</b>Anthropic 在官方播客里披露：约 <b>950 个 Claude 智能体</b>连续运行 <b>21 小时</b>、消耗 <b>2.16 亿 token</b>，收集 20 多万条逆转录酶序列，找到一个此前未知的基因家族 ART。把它和 Claude Conjectures 放一起看，方向很清楚——让智能体群去扩「候选假设」的供给，再靠人和实验压缩真伪。瓶颈从缺想法转向缺验证的人和经费。</p>
+
+  <p><b>和数学那条线别混着读。</b>同一天另有消息：MIT 的 Andrew Sutherland 独立验证了 Levent Alpöge 与匿名同事借 Claude 完成的 41 项数学命题证明，涉及 abc 猜想与扩展黎曼猜想，15 个 Lean 工程共约 <b>1457.8 万行</b>代码，通过 Lean 内核与多个独立检查器；数学界同时批评 Anthropic 故意混淆证明代码。这里验证的是<b>形式化命题在 Lean 里成立</b>，不是论文级数学结论的同行评审，跟生物学猜想的实验验证是两套标准。</p>
+
+  <div class="why"><b>所以呢：</b>如果你是生命科学领域的研究者，先去目录里挑与自己实验体系直接相关的几条，用最小成本做证伪尝试，别把「AI 已提出 270 条猜想」当成现成课题库。要用智能体做假设生成，把重点放在证据可追溯性和候选去重上：记录每条猜想的原始数据来源、模型版本与人工筛选理由，否则验证失败时无法复盘。</div>
+
+  <div class="src">来源：Anthropic 12-17《Claude Conjectures》官方发布与猜想目录 · Dario Amodei / @AnthropicAI 帖文 · Anthropic 官方播客（950 智能体 / 21 小时 / 2.16 亿 token / ART）· The Decoder、DoNews 12-18 转述 · Sutherland 对 41 项 Lean 证明的独立验证与数学界批评（12-17，二手转述）。</div>
+</section>
+
+<section class="card">
+  <div class="no">05 · AI coding / 企业治理</div>
+  <div class="tags"><span class="tag">Cohere</span><span class="tag">North Code</span><span class="tag">模型无关控制面</span><span class="tag warn">内部采用数据为公司口径 / 无外部基准与价格</span></div>
+  <h3>Cohere 把编码智能体装进企业治理控制台</h3>
+
+  <div class="summary"><b>一句话：</b>12 月 17 日 Cohere 发布企业编码平台 <b>North Code</b>：把编码智能体、合并前安全审查与集中治理放进同一套控制面，底层基于开源 OpenCode 与 T3 Code，可路由到 Cohere Model Vault、自建 GPU、Amazon Bedrock、Azure 与 Vertex AI。即日起在 Cohere 专属基础设施上部署，<b>客户自有云与本地部署要等到 2027 年</b>。</div>
+
+  <div class="facts">
+    <div><span class="v">4 层</span><span class="k">策略 / 审批 / 支出上限 / 用量审计</span></div>
+    <div><span class="v">≈3 倍</span><span class="k">内部周活与工程师使用频次，公司口径</span></div>
+    <div><span class="v">≈90%</span><span class="k">四周后仍活跃比例，公司口径</span></div>
+    <div><span class="v">2027 年</span><span class="k">自有云与本地部署计划</span></div>
+  </div>
+
+  <p><b>四层治理可以直接抄成需求清单。</b>策略层按团队规定可用模型、工具、命令与 MCP 服务器；审批层要求敏感命令人工确认或直接拦截；支出上限按人或团队设预算，对所有智能体与模型生效；审计层按人、团队、模型追踪采用率、用量与成本，每次模型调用写入可导出日志。产品侧分 Build、Review、Automate、Measure 四块，Review 用 Cohere 自训的网络安全模型做合并前检查，Automate 可由构建失败或 Jira 新缺陷等事件触发。</p>
+
+  <p><b>「模型无关」说的是路由，不是治理可移植。</b>North Code 建立在 Cohere 11 月收购的 cubic 与自研模型之上，能路由到第三方云上的多种模型，但治理策略绑定在 Cohere 控制台。另外「本地转录留在开发者笔记本」也不等于完全离线——真正本地部署要等 2027 年，现在只能在 Cohere 专属基础设施上跑。MDM 签名安装包、版本锁定与目录 SSO 是交付侧配套。</p>
+
+  <p><b>内部采用数字只作方向参考。</b>Cohere 说内部推广数周后周活接近 3 倍，工程师使用频次是此前主力工具的 3 倍以上，四周后仍活跃近 90%。没有外部编程基准，也没有公开定价——这三条数字不能当作采购依据。要把它们和 Perplexity 的 80% PR 一样，归到「公司自述」那一栏。</p>
+
+  <div class="why"><b>所以呢：</b>做企业 AI coding 选型时，把 North Code 的四层治理拆出来当评分表，逐项问自己在用的工具能不能做：按团队限制 MCP 服务器、单参数级的 deny/ask、按人设金额预算、导出带审批理由的审计事件流。工具能不能换模型是次要的，能不能把权限收住、把账算清才是上线门槛。</div>
+
+  <div class="src">来源：Cohere 12-17 North Code 发布公告与产品页 · 官方博客（内部采用数据）· 百家号 / CSDN 12-18 转述。外部编程基准与定价未公布，文中数字均为公司口径。</div>
+</section>
+
+<h2>速览：十二件值得知道的事</h2>
+
+<div class="briefs">
+  <div class="brief"><h4>Meta 发布 Muse Video 2 与 Muse Image 2</h4><p>12 月 17 日 Meta 放出两款生成模型并开始推送。Muse Video 2 支持单段 <b>4–30 秒</b>带同步对白与音效的视频，最多可传 20 张图、5 段视频与 5 段音频，支持尾帧续写和关键帧改光影；已接入 Meta AI、Instagram、Edits、WhatsApp，并通过 Meta Model API 向开发者开放。（来源：Meta 发布 / 腾讯云社区 12-18 转述）</p></div>
+  <div class="brief"><h4>腾讯混元发布 Hy Image3.5 正式版</h4><p>在 9 月 preview 基础上提升文生图与图生图的可控性与一致性，新增视觉指代、透明图（带 Alpha 通道）与组图生成，支持更多小语种。腾讯云 API 2K 图像 <b>¥0.2/张</b>、输入不收费。官方同时说与 GPT-Image 2.6-sunburst-max 等闭源模型在指令遵循和画面美感上仍有差距。（来源：腾讯混元 12-17 发布）</p></div>
+  <div class="brief"><h4>Google 开源生物医学嵌入模型 EmbeddingGemma for Biomedicine</h4><p>基于 EmbeddingGemma 2 架构的轻量开源模型，把医学影像、临床文本和单细胞基因表达谱映射到统一嵌入空间，可在机构本地离线搭隐私检索、分类与多模态 RAG 工作流。（来源：Google DeepMind 12-17 发布，二手转述）</p></div>
+  <div class="brief"><h4>IBM 更新 Granite Switch 4.1.2 决策适配器</h4><p>面向 Granite 4.1 8B / 30B 的 Decision 适配器，引入优化选项排序与置信度概率匹配的训练目标。30B 版在 Jev Decision Index 上从 <b>53.8 升到 67.6</b>。数字来自 IBM 发布口径，未见第三方复跑。（来源：IBM Granite 12-17）</p></div>
+  <div class="brief"><h4>无问芯穹开源 EvoInf 社区与三个推理 Agent 项目</h4><p>首批开源 <code>EvoKernel</code>、<code>EvoInfer</code>、<code>EvoEngine</code>，分别覆盖算子优化、端到端推理优化与专属推理引擎构建。（来源：无问芯穹 12-17 发布）</p></div>
+  <div class="brief"><h4>Omega Institute 开源 24 小时自主科研系统 Lean4Human</h4><p>平台上线 <b>6200 多道</b>数学、量子物理与理论计算机命题，其中 2400 多道开放求解；依托 ChronoAI 智能体与形式化验证，团队称三个多月核验 2700 多个开放问题，含 1800 多个正面证明与近 900 个反例证伪。数字为团队自述。（来源：The Omega Institute 12-17）</p></div>
+  <div class="brief"><h4>41 项 Lean 证明全过内核验证，却因代码混淆挨批</h4><p>MIT 的 Andrew Sutherland 独立验证 Alpöge 与匿名同事借 Claude 完成的 <b>41 项</b>命题证明，15 个 Lean 工程共 <b>1457.8 万行</b>代码。数学界同时批评 Anthropic 故意混淆证明代码。形式化命题过验不等于论文结论获同行认可。（来源：IT 之家 12-17 转述）</p></div>
+  <div class="brief"><h4>950 个 Claude 智能体找到新基因家族 ART</h4><p>Anthropic 播客披露：约 <b>950 个</b>智能体连续跑 <b>21 小时</b>、消耗 <b>2.16 亿 token</b>，收集 20 多万条逆转录酶序列，发现此前未知的 ART 基因家族。播客未给第三方生物学验证。（来源：Anthropic 官方播客 12-17）</p></div>
+  <div class="brief"><h4>DeepSeek 上线语音助手，四个音色，但不是 TTS API</h4><p>12 月 17 日 DeepSeek App 正式上线语音助手，提供贝壳、白浪、海星、暗潮四种音色，支持陪聊、问答、查信息、帮写与帮分析。这是<b>产品内语音对话</b>，不是 OpenAI 兼容的 <code>/audio/speech</code> 端点，也不是免费中文 TTS API。（来源：TechWeb 12-18）</p></div>
+  <div class="brief"><h4>Claude 桌面语音更新：说话派活、实时翻译扩到 50 种</h4><p>桌面端新增 Quick Write beta，按住快捷键可在多数第三方应用听写；语音模式可让它做演示文稿、写文档、更新表格，执行时继续对话。移动端 Live Translate beta 上线，对话语种从 15 扩到 50、听写从 23 扩到 60，Free 到 Ultra 均可用。（来源：Anthropic 12-17 发布）</p></div>
+  <div class="brief"><h4>Skydive 发布不到 24 小时被逆向，开源平替出现</h4><p>社区用 Skydive 配合抓包工具 REA 完成逆向，随后出现 Freefall 与 Opensky 两个开源平替；有用户实测操作微信 Mac 版会触发账号强制登出。这是 12/15 已推主线的后续，逆向与平替均未给独立性能数据。（来源：IT 之家 12-17，二手）</p></div>
+  <div class="brief"><h4>Anthropic 与 Arm 推 MHS 标准，让智能体操控仪器</h4><p>双方联合开发模型硬件标准 MHS，让 Claude 等智能体远程操作机器人、制造与实验室设备，并与 HHMI Janelia 合作落地。称已有 <b>200 家</b>生命科学、航空航天与机器人客户使用，丹纳赫借此实现显微镜自主控制；标准内置人类可读审计日志与安全检查。（来源：IT 之家 / The Decoder 12-17）</p></div>
+</div>
+
+<h2 id="free">免费额度：四个池子只有索引在动，零价连续八天没新条目</h2>
+
+<div class="scroll">
+<table class="free">
+<colgroup><col style="width:21%"><col style="width:27%"><col style="width:52%"></colgroup>
+<thead><tr><th>提供方 / 今日口径</th><th>额度 / 限流</th><th>注意事项</th></tr></thead>
+<tbody>
+<tr><td><b>OpenRouter</b> ⭐<br><b>472 模型 / 17 零价</b><br>真实可聊 <b>9</b> 个</td><td>未充值 <b>20 RPM / 50 RPD</b>，UTC 00:00 重置；充值达门槛才升到 1,000 RPD</td><td>12/18 18:50 直查：与 12/17 完全一致，<b>模型数与零价名单都没变</b>。最新带时间戳的零价仍是 12/15 上架的 <code>google/lyria-4</code> 与 <code>scaledown/toolcall-fast:free</code>，<b>连续第八天没有新的可聊零价</b>。17 个里 13 个带 <code>:free</code>、3 个 Lyria 音乐端点 $0、2 个工具调用档、3 个别名。今日新发的 <code>mistralai/mistral-5-flash</code>（$0.084/$0.24）与 <code>-nano</code>（$0.042/$0.12）<b>均为付费，不进零价</b></td></tr>
+<tr><td><b>OpenCode Zen</b><br><b>132 端点 / 85 chat</b><br>免费 chat <b>10</b> + 决策 <b>1</b></td><td>全部标 limited time，<b>未公布任何 RPM / TPM</b>；免费层仅限 OpenCode 客户端</td><td>12/18 直查：总数、chat 数、免费名单与 12/17 <b>完全一致</b>。10 个双零 chat 仍是 big-pickle、mimo-v2.6-flash-free、deepseek-v4.1-flash-free、iceman-free、nemotron-3.5-super-vl-free、nemotron-3.5-lightning-free、hy4-flash-free、subq-savant-1.4-free、muse-ember-1.1-free、flint-v1.1-free；另有 <code>jev-1.13-free</code> 决策 1 个。Ember 与 SubQ 仍挂目录，不是续期</td></tr>
+<tr><td><b>NVIDIA NIM</b> ⭐<br>决策端点仍在</td><td>免费层 <b>40 RPM</b>，无每日上限；需 NVIDIA 账号 + 手机验证，免卡</td><td><code>nvidia/nemotron-3.5-decision-8b</code> 支持 <code>/v1/decisions</code> 与 <code>/v1/systemone</code>，<b>不是 <code>/v1/chat/completions</code></b>。今日新消息是把该模型微调成 Switchyard 的分工决策器，称在 Terminal-Bench 2.1 上解决率相当、大模型 API 成本降 <b>44.2%</b>（厂商自测），免费端点本身没有变化</td></tr>
+<tr><td><b>魔搭 ModelScope</b> ⭐<br>无变化</td><td>每日总额度 <b>2,000 次</b> API-Inference 调用，<b>单模型上限 500 次/天</b>；OpenAI 兼容，另支持 Anthropic 协议</td><td><code>Qwen/Qwen4-35B-A3B</code> 仍是最能打的新免费模型（1,048,576 上下文）。今日的 Mistral 5（付费 API / 自部署权重）、Inkling Interaction（付费预览）、Meta Muse 2（付费 API）都不在免费 API-Inference 清单</td></tr>
+<tr><td><b>Google AI Studio</b><br>无变化</td><td>免费层 RPM / TPM / RPD 按模型、账号、项目动态显示；RPD 太平洋时间午夜重置</td><td>Gemini 4 Hydrogen 仍是免费层里最能打的一个；Carbon / Argon 自 12/01 起 <b>$4 / $20</b>。今日的消息里，EmbeddingGemma for Biomedicine 是开源权重、不是免费托管 API；Gemini Live 系列仍走 Live Interactions API，按量计费</td></tr>
+<tr><td><b>FreeAPIAI</b> 🆕<br><b>匿名免注册</b></td><td>按 IP：<b>1 请求/秒</b>、短突发 3、<b>2 并发</b>、<b>10,000 请求/天</b>或 1,000 万 token/天，UTC 00:00 重置</td><td>12/18 直查：<code>https://api.freeapiai.com/v1</code>，模型 <code>free-ai</code>，<b>无需 key、无需账号、无注册页</b>；实测一次 chat/completions 正常返回 OpenAI 格式。35B 开放权重、32K 上下文、单次最多 16K 输出，无 SLA，自家定位「少拒答」——敏感内容不要送进去，按公开服务对待</td></tr>
+<tr><td><b>DreamPrompting</b> 🆕<br><b>Google 账号登录</b></td><td>免费计划 <b>$0</b>、<b>无到期</b>：<b>5,000 请求/天/账号</b>（滚动 24 小时）、单 IP 突发 100/分钟</td><td><code>https://dreamprompting.com/api/v1</code>，一个 key 路由 28 家上游（13 家当前在线），自动故障转移；<b>只有 Google 登录，无邮箱注册入口</b>，无需信用卡。可填自己的 provider key 免掉日限额；Pro $9/30 天只是去掉配额，$0 层长期有效</td></tr>
+<tr><td><b>七牛云 Conatus</b><br>活动到 <b>12/31 23:59</b></td><td>实名不充值：<b>每日 1 亿 token</b>，北京时间 00:00 重置、不结转、全 Key 共享</td><td><code>qiniu/conatus-free</code>，1M / 128K；用尽直接拒绝、不扣余额、不自动转付费。充值 &gt;¥100 才升 10 亿/日，不符合免充值口径</td></tr>
+<tr><td><b>腾讯云 TokenHub</b><br>活动到 <b>12/31</b></td><td>每模型独立 <b>100 万 token</b>，有效期 1 年；每账号每模型限领一次</td><td><code>hy4-preview</code> 已于 12/07 停止接入；覆盖 DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3-Flash、MiniMax M3.1 Flash、MiMo-V2.6-Pro；不绑卡，不开后付费则额度用完自动停</td></tr>
+<tr><td><b>智谱 BigModel</b><br><b>GLM-5.4 付费</b></td><td>GLM-5.4：¥8 / ¥28 / ¥2 每百万（输入 / 输出 / 缓存命中）；GLM-4-Flash 系仍全免</td><td>1M 上下文、图片/视频/文件/文本输入；<b>API 上线不等于权重开源</b>。Hydra 1 Flash 基于 GLM-5.3-Flash 后训练，其 MIT 权重不等于开放平台 API 免费</td></tr>
+<tr><td><b>阿里云百炼</b><br>无变化</td><td>每模型 <b>100 万 token</b>，70+ 模型，90 天</td><td>未实名可用，额度用完即停；Qwen4-35B-A3B 的免费额度以百炼控制台为准，魔搭的每日 2,000 次是另一套额度</td></tr>
+<tr><td><b>Groq</b> ⭐<br>无变化</td><td><code>gpt-oss-120b</code> / <code>gpt-oss-20b</code> / <code>qwen3.8-27b</code> 各 <b>30 RPM / 1,000 RPD / 8,000 TPM / 200,000 TPD</b></td><td>免卡，组织级限额；429 按 Retry-After 重试。以控制台 Limits 页为准；Orpheus TTS 只支持英语与阿拉伯语，不要当中文 TTS 用</td></tr>
+<tr><td><b>硅基流动</b><br>券到 12/31</td><td>新用户 <b>2,000 万 token</b>；9B 以下永久免费；实名再领 <b>16 元</b>代金券</td><td>国内手机号；代金券是抵扣券，不是额度；Qwen3.8、GLM 系</td></tr>
+<tr><td><b>llmperks 索引</b><br><b>231 模型 / 297 端点</b></td><td>索引站，本身不提供额度；<b>17/18 提供方在线</b>，7 天新增 <b>20</b></td><td>12/18 首页：231 个免费模型（12/17 为 225）、297 个免费端点（295）、17 家在线、7 天新增 <b>20</b>（持平）；API 快照 09:59 UTC，tokenrouter 离线。索引收录不等于能调到；UnoRouter 仍在黑名单</td></tr>
+<tr><td><b>freellm 索引</b><br><b>524 / 31 家</b></td><td>索引站，本身不提供额度；<b>244</b> 个经实时 API 验证</td><td>12/18 抓取：<b>524</b> 个模型、<b>31</b> 家提供方、<b>303</b> 个免费在线（301）、<b>445</b> 个免卡、<b>244</b> 个验证（242）；<b>catalog 已刷新到 2026-12-18</b>。首页头部仍是 Gemini 4 Hydrogen 91、OpenRouter GLM 5.3 (free) 91</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note" style="margin-top:14px"><b>今天新增两家符合四项条件的提供方，主表 39 → 41 条。</b>FreeAPIAI 匿名免注册、按 IP 限额，实测 OpenAI 格式可用；DreamPrompting 免费计划无到期、5,000 请求/天，但只有 Google 登录。另外两家查到的是<b>限时试用</b>，不进主表：ZeroLimitAI 免卡邮箱注册、免费 key 仅 <b>25 次/天 × 7 天</b>，之后返回 402；NovAI（aiapi-pro.com）邮箱注册、<b>$2 赠送额度 14 天</b>，之后按量付费。四榜口径：OpenRouter <b>472 / 17</b>（真实可聊 9，连续第八天无新零价）、Zen <b>132 / 85 chat / 10+1</b>（与昨日一致）、llmperks <b>231 / 297 / 17-18 / 7 天 +20</b>、freellm <b>524 / 31 / 303 在线 / 445 免卡 / 244 验证</b>。</p>
+<p class="note" style="margin-top:10px"><b>签到侧：今天没有新增注册赠额或每日签到额度。</b>12/17 两项到期已生效：TRAE 匿名模型 Kuka-T 限免 12:00 结束，Qoder QBot 1000 积分领取 23:59 截止。仍在跑的产品内积分：TRAE <b>100/天</b>、MiniMax Code <b>400/天</b>、WPS 灵犀 <b>100 智点/天</b>（第 7 天起 200）、商汤小浣熊 <b>300/天</b>、腾讯 ima <b>50 算力/天</b>；TRAE AgentTeam 12/14–20 中国版会员免费体验进入最后两天。Cline 12/16 已关新注册，现有 Credits 与 ClinePass 用到 2027-01-15。</p>
+
+<h2 id="tts">TTS：四条件同时满足的免费中文 API 仍是零</h2>
+
+<div class="scroll">
+<table class="tts">
+<colgroup><col style="width:20%"><col style="width:30%"><col style="width:21%"><col style="width:29%"></colgroup>
+<thead><tr><th>服务 / 中文支持</th><th>接入方式</th><th>免费额度 / 价格</th><th>限制与注意</th></tr></thead>
+<tbody>
+<tr><td><b>LingX-TTS 2.0</b><br>聆芯智语 · 付费 API<br><span style="color:#1f6f7e;font-size:12.5px">✅ 普通话，零样本音色克隆</span></td><td>LingX API 按调用量；官网有 Playground，<b>未见 OpenAI <code>/audio/speech</code> 兼容端点</b></td><td><b>价格与免费额度均未公布</b>；无权重开放说明，不能按「本地零成本」计入</td><td>12/16 发布；AA 普通话音色克隆 <b>1264 Elo</b> 第四，Seed-TTS-Eval 相似度 74%，23 种副语言，NVV 93.92%。榜单为第三方，产品描述来自公司披露</td></tr>
+<tr><td><b>Fish Audio Realtime1-Mini</b><br>开放权重 · 语音到语音<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 仅英语通话已测，中文未评估</span></td><td><code>https://api.fish.audio/v1</code><br>兼容 OpenAI Realtime；也可自部署</td><td><b>付费</b>：<b>$1.20 / 小时</b>，按秒计；权重按 Community License（年收入 &lt; 50 万美元可免费商用）</td><td><b>不是 TTS</b>，是音频进音频出的 S2S；35B MoE（激活 3B）、全双工；AA S2S 84.9；非 OSI 许可，对外托管需另授权</td></tr>
+<tr><td><b>DeepSeek TTS</b><br>付费 API<br><span style="color:#1f6f7e;font-size:12.5px">✅ 普通话 + 粤语等 10 语种</span></td><td><code>https://api.deepseek.com/v1/tools/tts</code> 或 <code>wss://…/tts</code>；<b>非 OpenAI <code>/audio/speech</code> 兼容</b></td><td><b>付费</b>：<b>¥3 / 万计费字符</b>（限时 ¥1.5）；汉字算 2 字符；<b>无免费额度</b></td><td>音色 <code>stella</code> / <code>tide</code>；单次最多 10,000 计费字符，50 并发。<b>12/17 上线的 App 语音助手有四种音色，但那是产品功能，不是这条 API 的免费档</b></td></tr>
+<tr><td><b>Kokoro-82M</b><br>OpenCode Zen 托管<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 中文需自测</span></td><td><code>https://opencode.ai/inference/openai/v1</code><br>OpenAI 兼容 <code>/v1/audio/speech</code></td><td><b>付费但很便宜</b>：<b>$0.99 / 百万字符</b>，无免费额度</td><td>82M 轻量；Zen 目录<b>没列语言清单</b>，开源版含普通话音色（<code>zf_*</code>），托管版是否开放未写明，先拿 20 条中文文案试</td></tr>
+<tr><td><b>天工配音台</b><br>昆仑万维 · 产品<br><span style="color:#1f6f7e;font-size:12.5px">✅ 中文 + 38 种语言</span></td><td>SkyProduction 工作台<br><b>无公开 API</b>，非 OpenAI 兼容</td><td><b>付费</b>：低至 <b>¥2 / 分钟</b>；无免费额度</td><td>按「成片分钟」计费，不能和按字符的 TTS 比价</td></tr>
+<tr><td><b>SkyAudio</b><br>昆仑万维 · 托管内测<br><span style="color:#1f6f7e;font-size:12.5px">✅ 26 种方言</span></td><td>Mureka API<br>需申请内测；<b>非 OpenAI 兼容</b></td><td><b>价格未公布</b>；权重未开</td><td>Seed-TTS 中文 CER <b>0.46%</b>（厂商自测）；单次 3 秒–5 分钟；74 项编辑、400+ 语言</td></tr>
+<tr><td><b>ZONOS3-Mini</b><br>Zyphra · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 普通话</span></td><td>本地部署；SGLang-Omni 暴露 <b>OpenAI 兼容</b> <code>audio/speech</code> 端点</td><td><b>Apache 2.0 权重免费</b>；800M 总参 / 约 100M 激活；43 语种</td><td>8 并发首字中位数 80ms；单次最长 10 分钟；方言与中英混读需自测；托管版另计费</td></tr>
+<tr><td><b>Ming-3.0-tts</b><br>蚂蚁百灵 · 开源权重<br><span style="color:#1f6f7e;font-size:12.5px">✅ 中文</span></td><td>本地部署；GitHub <code>inclusionAI/Ming-3.0-tts</code>；0.5B 与 7.9B-A1.3B 两版</td><td><b>权重免费，无 API 额度概念</b></td><td>2026-10 发音稳健性 93.2%；支持音色设计与克隆；商用前逐项核对许可证</td></tr>
+<tr><td><b>Gemini 3.8 Flash TTS</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 100+ 语种</span></td><td>Gemini API（<b>非 OpenAI 兼容</b>）；Zen 也有 OpenAI 兼容 <code>/v1/audio/speech</code> 托管</td><td>官方免费层按项目/模型动态；Zen 托管 <b>$0.5 / 百万输入 + $9 / 百万音频输出</b>，<b>2027-01-01 翻倍</b></td><td>30 秒音色克隆、SynthID + C2PA；免费层是否含 TTS 以控制台为准</td></tr>
+<tr><td><b>豆包 Seed TTS 3.0</b><br><span style="color:#1f6f7e;font-size:12.5px">✅ 17 种方言</span></td><td>火山引擎语音合成 API（自有协议，<b>非 OpenAI 兼容</b>）</td><td><b>付费</b>：<b>¥1.5 / 万计费字符</b></td><td>1,000+ 音色、100+ 语种；未公布固定免费字符额度</td></tr>
+<tr><td><b>xKiro /v1/audio/speech</b> ⚠️<br><span style="color:#8d4f1a;font-size:12.5px">⚠️ 未写明</span></td><td><code>https://api.xkiro.com/v1</code>（OpenAI 兼容）</td><td>计入免费模型 <b>500K tokens/天</b>，Telegram 验证后 1M/天</td><td>官网称 145 音色；音频如何折算 token 未公布，未进 freellm / llmperks，勿投生产</td></tr>
+<tr><td><b>Groq Orpheus</b> ⛔<br><span style="color:#8d4f1a;font-size:12.5px">❌ 不支持</span></td><td><code>api.groq.com</code><br><code>orpheus-v1-english</code> / <code>-arabic-saudi</code></td><td>Free 计划 <b>10 RPM / 100 RPD / 1.2K TPM / 3.6K TPD</b></td><td>官方只列英语与阿拉伯语（沙特），<b>没有中文模型</b>；中文项目不要接</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="alert">
+<p><b>12/18 复核：没有新增「免卡、免充值、OpenAI 兼容、支持中文音色」的 TTS API。</b>四个条件同时满足的仍是零。今天新增的两家免费提供方 FreeAPIAI 与 DreamPrompting 都只有文本聊天模型；DeepSeek 上线的是 App 内语音助手，Inkling Interaction 是端到端实时语音对话（S2S）且需验证支付方式，Meta Muse Video 2 是带同步对白与音效的视频生成——都不是给文本出语音的 TTS。</p>
+<p><b>四类「语音」继续分开看。</b>Live / Duplex / Inkling 是 S2S 对话；Fish Audio Realtime1-Mini 也是 S2S；LingX-TTS 2.0、DeepSeek TTS、Kokoro 才是 TTS；Lyria 4 是音乐生成。接口、计费单位和验收指标都不同。</p>
+<p><b>价格别跨行比较。</b>Seed TTS 与 DeepSeek TTS 按「计费字符」、Gemini 按音频 token、Kokoro 按输入字符、ZONOS3 按自部署算力、天工配音台按「成片分钟」、Realtime1-Mini 按「通话小时」。把 $0.99/百万字符、¥1.5/万字符、$1.20/小时放在一行比价，会得出错误结论。</p>
+</div>
+
+<h2 id="expiry">到期时间轴</h2>
+
+<div class="scroll">
+<table>
+<thead><tr><th style="width:16%">时间</th><th style="width:44%">事件</th><th style="width:40%">现在该做什么</th></tr></thead>
+<tbody>
+<tr><td><b>12/20</b></td><td>Qoder 科研支持计划 20,000 积分截止；TRAE AgentTeam 中国版会员免费体验（12/14–20）结束</td><td>非 API 额度，是产品积分与会员体验；学生与科研团队适用</td></tr>
+<tr><td><b>12/23</b></td><td>FLUX 3.1 Video 五折促销结束</td><td>按视频秒计费，折后 $0.05–0.22/秒；促销只影响价格，不影响权重许可</td></tr>
+<tr><td><b>12/28</b></td><td>Inception Mercury API 与平台终止</td><td>已在册的一律迁走；Zed 的编辑预测同日停、Vercel 集成已被关闭</td></tr>
+<tr><td><b>12/31 23:59</b></td><td>七牛云 Conatus 每日 1 亿 token 结束；腾讯云 TokenHub 各模型 100 万 token 领取结束；Hy4 五折结束；超算互联网 1 亿 Tokens 活动结束</td><td>七牛云延期过两次，别假设会第三次；TokenHub 额度有效期 1 年，先领再慢慢用</td></tr>
+<tr><td><b>2027/01/01</b></td><td>OpenCode Zen 的 Gemini 3.8 Flash TTS / Flash Lite TTS 价格翻倍</td><td>按音频输出 $9 → $18、$6 → $12 每百万做明年预算；Mistral 网安完整结果也预计月初公布</td></tr>
+<tr><td><b>2027/01/07</b></td><td>扣子旧域名停止登录（更名 TRAE 轻量版后的过渡期结束）</td><td>把自动化脚本、监控、文档里的 <code>coze.cn</code> 换成 <code>lite.trae.cn</code>；API 地址不变</td></tr>
+<tr><td><b>2027/01/09</b></td><td>Google AI Ultra 第三方编程工具试点结束（12/09 起 30 天）</td><td>试点批次的独立月度额度用完或到期后，要么改接 Gemini API key，要么放弃</td></tr>
+<tr><td><b>2027/01/15</b></td><td>Cline 现有 Credits 与 ClinePass 到期（Replit 收购后 12/16 已关新账号注册）</td><td>源码仍在 GitHub、Apache 2.0 不变，但托管服务余额有期限；自建部署不受影响</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="checks">校验记录</h2>
+
+<div class="note">
+<ul>
+<li><b>60 与 60.2 口径一致，成本才是新信息。</b>60 来自 AA 12/17 17:56 的独立实测线程，与官方转引的 60.2 都是第一；同 Copilot Fusion 并列，不是独占第一。</li>
+<li><b>$10.92 是基准任务里的 API 成本，不是订阅价。</b>它按 token 计费，含 critic 环节约 $2.79；同分对手 $4.13，便宜 2.6 倍。分项 46% / 68% / 67% 来自 AA 的三项基准拆解。</li>
+<li><b>80% PR、3.7 倍、11%、55% 全是 CEO 自报。</b>没有外部审计、没有公开任务集；浏览器与 Windows 版只说「即将推出」。</li>
+<li><b>Mistral 的 40.4 是 AA 复合指数。</b>不等同所有单项领先；Flash 422B 不是小模型，单卡能跑的是 95B/7B 的 Nano。</li>
+<li><b>网安拒答率 97.7–100% 与「28 倍参数」对照是厂商口径。</b>外部红队未完成，完整结果要到 2027 年 1 月；评测偏防御与拒答，不代表主动攻击能力。</li>
+<li><b>Mistral Ecosystem Open-Weight 5 不是标准 MIT。</b>对托管商与高营收企业有营收门槛，分界线未公开，商用前读许可证全文。</li>
+<li><b>Inkling 的 86.9 / 87.4 是第三方指数配厂商自选配置。</b>8 项第一来自厂商博客对九项评测的统计；0.55 秒只对「Big Bench Audio 清晰提问」，日常对话会主动放慢。</li>
+<li><b>Inkling 免费试用要验证支付方式。</b>每天 15 次、每次 6 分钟、仅美国 18 岁以上，不是免卡免充值 API；网页视频只有 1 FPS。</li>
+<li><b>Claude Conjectures 约 270 项不是「数百项新发现」。</b>目录未经同行评审，部分可能已被研究或会被证伪；$100M 是资助上限，单项目首期 12 万美元 + 10 万美元额度。</li>
+<li><b>75–80% 验证成功率与 FRIDGE 两周验证都是公司口径。</b>样本与判定标准未公开；950 智能体 / 21 小时 / 2.16 亿 token 来自官方播客，无第三方生物学复现。</li>
+<li><b>41 项 Lean 证明验的是形式化命题。</b>1457.8 万行属于 15 个工程总和；数学界批评代码混淆，与「论文结论获认可」是两回事。</li>
+<li><b>North Code 的 3 倍 / 90% 是内部采用数据。</b>无外部基准、无公开价格；本地部署要等 2027 年，「本地转录」不等于完全离线。</li>
+<li><b>OpenRouter 472 / 17 与 Zen 132 / 85 / 10+1 均与昨日一致。</b>零价连续第八天无新可聊条目；17 个零价里 13 个带 <code>:free</code>、3 个 Lyria、2 个工具调用、3 个别名，真实可聊 9。</li>
+<li><b>两家新提供方按注册方式分开看。</b>FreeAPIAI 匿名无注册页；DreamPrompting 只有 Google 登录、无邮箱入口，都符合免卡免充值；ZeroLimitAI（7 天试用）与 NovAI（14 天 $2 额度）是限时试用，不进主表。</li>
+<li><b>llmperks 231 / 297 与 freellm 524 / 303 是索引数字。</b>前者 09:59 UTC 快照、tokenrouter 离线；后者 catalog 刷新到 12-18。收录不等于能调到。</li>
+</ul>
+</div>
+
+<h2>去重与说明</h2>
+
+<p>本期刻意没有重复以下已推送内容：Skydive 发布与 OSWorld 提速（第 93 期，本期只写被逆向的后续）、DeepSeek V4.1-Flash-1214 五分数与 Copilot 退役六模型（第 93 期）、Claude Enterprise Auto 路由与 Fish Audio Realtime1-Mini（第 93 期）、Anthropic 智能体扩展报告 λ 因子、Claude Code 语音 Beta、Nemotron 3.5 Decision 发布（第 94 期）、Gemini Decision 2 与 Lyria 4（第 94 期）、Gemini Live 1 / Live Duplex 1 与 Titanium（第 95 期）、Claude Code /ship 与 Hydra 1 Flash 权重（第 95 期）、Nanolize / Clef 2 / Fennec / ETA0（第 92 期）、GPT-6.3 Astra 发布与持久模式（第 90 期）、OpenAI 12 篇数学手稿与 FM-Pochi（第 91 期）、PostHog / Tracebit / DoorDash DSG（第 91 期）、Replit 收购 Cline（第 95 期速览）、Mistral Vibe（第 85 期）、Qwen4-35B-A3B 与 MiniMax M4（第 82 期）、Seed TTS 3.0（第 79 期）、天工配音台与 SkyAudio（第 88 期）、GLM-5.4 价格（第 83 期）、Tinsel / SubQ（第 83 期）、Xing4.1 规格（第 83 期）、mcpfs 与 Devin（第 84 期）、Antigravity 周活（第 84 期）、MAI Code 2.1 / Qwen-SVG / Google 企业智能体 / Olmo / Claude Duet（第 89 期）。Physical Intelligence 的 π1 融资与任务时长已在第 95 期覆盖，本期不重推。</p>
+
+<p>本期追了四条线索的下一步：<b>harness</b> 从「跑模型的壳」变成可独立计价与评审的选型项（AA 把双模型组合与单模型放在同一张榜上比）；<b>实时交互</b>从全双工对话走向后台任务分叉，工具调用不再必须打断对话；<b>科研 agent</b> 从证明命题扩到生成可证伪的生物学假设，验证成本成了新的稀缺资源；<b>企业治理</b>把策略、审批、预算、审计压进编码平台。免费池这边，四榜里只有两个索引在动，零价名单连续八天没进新条目。</p>
+
+<p>下期优先追：Perplexity 双模型组合的第三方复跑与真实任务账单、Mistral 5 权重许可的营收门槛原文与 1 月红队结果、Inkling Interaction 的 API 开放时间与长工具链稳定性、Claude Conjectures 的外部验证进展、North Code 的定价与 2027 本地部署细节、OpenRouter 零价何时出现新的可聊条目、12/20 与 12/23 两个到期点后的迁移。</p>
+
+<div class="foot">
+<p>本期完 · 第 96 期 · 2026-12-18 · 所有分数与价格均标注口径，厂商自测不等于第三方复现。</p>
+<p>来源优先级：官方博客 / 模型卡 / 仓库 / API 直查 &gt; 主流媒体 &gt; 聚合站。四榜数字为 12-18 18:40–18:50 直查；OpenRouter、Zen、llmperks、FreeAPIAI 为官方 API 直查，freellm 为首页快照。</p>
+</div>
+
+</main>
+</body></html>
