@@ -1,6 +1,6 @@
 # AI 日报
 
-每日 AI 领域重要动态，侧重 **AI coding 与 agent 工作流**；同时跟踪**免卡、免充值、OpenAI 兼容**的免费模型 API，以及支持**中文音色**的 TTS。
+每日 AI 领域重要动态，侧重 **AI coding 与 agent 工作流**；同时跟踪**免卡、免充值、OpenAI 兼容**的免费模型 API，支持**中文音色**的 TTS，以及**免卡、免充值**的免费图片（文生图 / 图生图 / 图像编辑）API。
 
 - 站点：https://yidasanqian.github.io/ai-daily/
 - 速查表：https://yidasanqian.github.io/ai-daily/api.html
@@ -16,13 +16,15 @@
 
 ```
 index.html                 归档页（生成物）
-api.html                   速查表首页 = 主表（43 家提供方），其余五节从表头胶囊跳转（生成物）
+api.html                   速查表首页 = 主表（43 家提供方），其余六节从表头胶囊跳转（生成物）
 api/1-providers.html       旧链接跳转存根，指向 ../api.html
 api/2-top-models.html      分节页：免费池里的高分模型
 api/3-credits.html         分节页：签到 / 赠额与到期时间
 api/4-pitfalls.html        分节页：坑与边界
 api/5-tts.html             分节页：TTS 免费 / 低成本清单
-api/6-changelog.html       分节页：变更日志
+api/6-images.html          分节页：免费图片 API 清单
+api/6-changelog.html       旧链接跳转存根，指向 7-changelog.html
+api/7-changelog.html       分节页：变更日志
 site/YYYY-MM-DD.html       每期日报（唯一存放位置，ASCII 文件名）
 api.html + api/N-*.html    速查表，HTML 即源文件，日常直接改这里
 _source/免费API速查表.md    历史模板，只在整体重排版时用 --from-md 重建
@@ -32,7 +34,7 @@ check_site.py              发布前校验速查表标签闭合
 
 日报只有一套文件：`site/` 下的 ASCII 名。仓库里不再保留中文名副本。
 
-速查表以 HTML 为源：主表在 `api.html` 首屏，其余五节各自成页，单页最大约 55KB，
+速查表以 HTML 为源：主表在 `api.html` 首屏，其余六节各自成页，单页最大约 115KB，
 改哪节读哪节，不必加载全量。`_source/免费API速查表.md` 只是当初的排版模板，
 `python3 build_site.py --from-md` 会用它整体重建（会覆盖手工改动，慎用）。
 

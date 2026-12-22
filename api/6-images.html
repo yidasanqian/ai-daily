@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费图片 API 清单</title>
+<meta name="description" content="免卡、免充值的文生图 / 图生图 / 图像编辑 API，含每日赠额与可自部署权重。">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1ea;color:#16212e;font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:24px auto 80px;background:#fffdf9;padding:52px 56px 60px;border:1px solid #e6e1d7;box-shadow:0 12px 40px rgba(52,70,91,.09)}
+.kicker{font-size:12px;letter-spacing:.16em;color:#7a8894;text-transform:uppercase}
+h1{font-size:30px;line-height:1.45;margin:12px 0 16px;letter-spacing:-.01em;font-weight:800}
+.sub{font-size:17px;color:#4d5b68;margin:0 0 26px}
+h2{font-size:20px;margin:42px 0 14px;padding-bottom:10px;border-bottom:1px solid #e3e7e8;font-weight:800;scroll-margin-top:16px}
+h3{font-size:17px;margin:28px 0 10px;font-weight:800}
+p{margin:14px 0}
+b{font-weight:700;color:#0f1a26}
+a{color:#136a7a;text-decoration:none;border-bottom:1px solid #b9d3d7}
+a:hover{border-bottom-color:#136a7a}
+code{font-size:12.5px;background:#f2f4f3;padding:2px 5px;border-radius:3px;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+blockquote{margin:18px 0;background:#eff4f4;border-left:3px solid #1f6f7e;padding:12px 18px;font-size:15.5px;line-height:1.8;color:#243442}
+blockquote p{margin:8px 0}
+blockquote p:first-child{margin-top:0}
+blockquote p:last-child{margin-bottom:0}
+ul{padding-left:22px;margin:12px 0}
+li{margin:9px 0;line-height:1.8}
+.tbl{overflow-x:auto;margin:18px 0;border:1px solid #e6eaeb}
+table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.72;background:#fff}
+th,td{border-bottom:1px solid #e6eaeb;padding:10px 11px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+th{background:#f1f5f5;font-size:12.5px;letter-spacing:.03em;color:#35505c;white-space:nowrap;font-weight:700}
+tbody tr:nth-child(even){background:#fbfcfc}
+tbody tr:last-child td{border-bottom:0}
+.tbl td:first-child,.tbl th:first-child{min-width:104px}
+.tbl td:nth-child(2){min-width:142px}
+.tbl code{white-space:normal}
+.sitebar{max-width:880px;margin:0 auto;display:flex;gap:18px;align-items:baseline;font-size:13.5px;padding:11px 2px 10px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;position:sticky;top:0;z-index:30;background:#f4f1ea;border-bottom:1px solid #eae4d9}
+.sitebar a{color:#5c6b78;text-decoration:none;border-bottom:0}
+.sitebar a:hover{color:#136a7a}
+.sitebar .sp{margin-left:auto;color:#9aa7b1;font-size:12.5px}
+.foot{font-size:13px;color:#6a7783;margin-top:36px;border-top:1px solid #e3e7e8;padding-top:14px;line-height:1.7}
+.secnav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;margin:0 0 10px;position:sticky;top:45px;z-index:20;background:#fffdf9;padding:10px 0 8px;box-shadow:0 1px 0 #eeeae2}
+.secnav a{border-bottom:0;padding:3px 10px;background:#eff4f4;border-radius:3px;color:#26606d;font-weight:600}
+.secnav a:hover{background:#e2eded}
+.secnav .on{background:#1f6f7e;color:#fff}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;padding-top:16px;border-top:1px solid #e3e7e8;font-size:15px}
+.pager a{border-bottom:0;max-width:48%}
+.pager .r{text-align:right;margin-left:auto}
+.cards{display:grid;gap:12px;margin:22px 0 0}
+.card{display:block;border:1px solid #e4e8e9;border-left:3px solid #1f6f7e;background:#fff;padding:16px 20px;border-radius:0 4px 4px 0}
+.card:hover{background:#f8fbfb}
+.card b{display:block;font-size:17px;margin-bottom:4px}
+.card span{color:#4d5b68;font-size:14.5px;line-height:1.7}
+.card em{display:block;margin-top:6px;font-style:normal;font-size:12.5px;color:#93a0ab}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e4e8e9;border:1px solid #e4e8e9;margin:22px 0}
+.stats div{background:#fff;padding:14px 16px}
+.stats b{display:block;font-size:22px;font-weight:800;color:#0f1a26;line-height:1.3}
+.stats span{font-size:12.5px;color:#6a7783}
+@media(max-width:760px){main{margin:0;padding:30px 20px 44px;border:0}h1{font-size:26px}.sitebar{margin:14px 16px 0;gap:14px}.stats{grid-template-columns:1fr 1fr}.pager{flex-direction:column}.pager a{max-width:100%}}
+/*totop*/html{scroll-behavior:smooth}.totop{position:fixed;right:18px;bottom:22px;z-index:40;width:40px;height:40px;border-radius:50%;background:rgba(31,111,126,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1;text-decoration:none;border:0;box-shadow:0 6px 18px rgba(52,70,91,.22)}.totop:hover{background:#1f6f7e;color:#fff}@media(max-width:760px){.totop{right:12px;bottom:14px;width:36px;height:36px;font-size:15px}}/*/totop*//*mnav*/.mnav{position:fixed;left:10px;top:64px;z-index:35;font-size:12.5px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}.mnav-t{width:38px;height:38px;border:1px solid #e0dad0;background:#fffdf9;border-radius:4px;cursor:pointer;font-size:11px;line-height:1.15;color:#35505c;font-weight:700;padding:0}.mnav-t:hover{border-color:#1f6f7e;color:#1f6f7e}.mnav-b{display:none;margin-top:8px;width:152px;background:#fffdf9;border:1px solid #e6e1d7;border-radius:4px;padding:10px 11px;max-height:calc(100vh - 130px);overflow:auto;box-shadow:0 10px 28px rgba(52,70,91,.13)}.mnav.open .mnav-b{display:block}.mnav .sh{font-size:10.5px;letter-spacing:.12em;color:#9aa7b1;margin:0 0 9px}.mnav .mo{margin:0 0 12px}.mnav .mt{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:12px;color:#35505c;margin-bottom:5px}.mnav .mt span{font-size:11px;color:#a8b2bb;font-weight:600}.mnav .days{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.mnav .days a{display:block;text-align:center;padding:2px 0;border-radius:3px;background:#f1f4f4;color:#5c6b78;text-decoration:none;border-bottom:0;font-variant-numeric:tabular-nums;font-size:11.5px}.mnav .days a:hover{background:#e2eded;color:#136a7a}.mnav .days a.on{background:#1f6f7e;color:#fff}@media(min-width:1280px){.mnav{width:152px}.mnav-t{display:none}.mnav-b{display:block}}@media(max-width:900px){.mnav{top:56px;left:8px}}@media(max-width:760px){.mnav{display:none}}/*/mnav*/
+</style></head><body>
+<div class="sitebar"><a href="../index.html">日报归档</a><a href="../api.html">免费 API 速查表</a><a href="https://github.com/yidasanqian/ai-daily">GitHub</a><span class="sp">速查表 · 2026-12-19</span></div>
+<!--mnav--><nav class="mnav" id="mnav"><button class="mnav-t" type="button" onclick="document.getElementById('mnav').classList.toggle('open')">月<br>日</button><div class="mnav-b"><div class="sh">按月浏览</div><div class="mo"><div class="mt">2026 年 12 月<span>3</span></div><div class="days"><a class="" href="../site/2026-12-03.html">03</a><a class="" href="../site/2026-12-02.html">02</a><a class="" href="../site/2026-12-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 11 月<span>27</span></div><div class="days"><a class="" href="../site/2026-11-30.html">30</a><a class="" href="../site/2026-11-28.html">28</a><a class="" href="../site/2026-11-27.html">27</a><a class="" href="../site/2026-11-26.html">26</a><a class="" href="../site/2026-11-25.html">25</a><a class="" href="../site/2026-11-24.html">24</a><a class="" href="../site/2026-11-23.html">23</a><a class="" href="../site/2026-11-22.html">22</a><a class="" href="../site/2026-11-21.html">21</a><a class="" href="../site/2026-11-20.html">20</a><a class="" href="../site/2026-11-19.html">19</a><a class="" href="../site/2026-11-18.html">18</a><a class="" href="../site/2026-11-17.html">17</a><a class="" href="../site/2026-11-16.html">16</a><a class="" href="../site/2026-11-15.html">15</a><a class="" href="../site/2026-11-13.html">13</a><a class="" href="../site/2026-11-12.html">12</a><a class="" href="../site/2026-11-11.html">11</a><a class="" href="../site/2026-11-10.html">10</a><a class="" href="../site/2026-11-08.html">08</a><a class="" href="../site/2026-11-07.html">07</a><a class="" href="../site/2026-11-06.html">06</a><a class="" href="../site/2026-11-05.html">05</a><a class="" href="../site/2026-11-04.html">04</a><a class="" href="../site/2026-11-03.html">03</a><a class="" href="../site/2026-11-02.html">02</a><a class="" href="../site/2026-11-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 10 月<span>29</span></div><div class="days"><a class="" href="../site/2026-10-31.html">31</a><a class="" href="../site/2026-10-30.html">30</a><a class="" href="../site/2026-10-29.html">29</a><a class="" href="../site/2026-10-28.html">28</a><a class="" href="../site/2026-10-26.html">26</a><a class="" href="../site/2026-10-25.html">25</a><a class="" href="../site/2026-10-23.html">23</a><a class="" href="../site/2026-10-22.html">22</a><a class="" href="../site/2026-10-21.html">21</a><a class="" href="../site/2026-10-20.html">20</a><a class="" href="../site/2026-10-19.html">19</a><a class="" href="../site/2026-10-18.html">18</a><a class="" href="../site/2026-10-17.html">17</a><a class="" href="../site/2026-10-16.html">16</a><a class="" href="../site/2026-10-15.html">15</a><a class="" href="../site/2026-10-14.html">14</a><a class="" href="../site/2026-10-13.html">13</a><a class="" href="../site/2026-10-12.html">12</a><a class="" href="../site/2026-10-11.html">11</a><a class="" href="../site/2026-10-10.html">10</a><a class="" href="../site/2026-10-09.html">09</a><a class="" href="../site/2026-10-08.html">08</a><a class="" href="../site/2026-10-07.html">07</a><a class="" href="../site/2026-10-06.html">06</a><a class="" href="../site/2026-10-05.html">05</a><a class="" href="../site/2026-10-04.html">04</a><a class="" href="../site/2026-10-03.html">03</a><a class="" href="../site/2026-10-02.html">02</a><a class="" href="../site/2026-10-01.html">01</a></div></div><div class="mo"><div class="mt">2026 年 9 月<span>8</span></div><div class="days"><a class="" href="../site/2026-09-30.html">30</a><a class="" href="../site/2026-09-29.html">29</a><a class="" href="../site/2026-09-28.html">28</a><a class="" href="../site/2026-09-27.html">27</a><a class="" href="../site/2026-09-26.html">26</a><a class="" href="../site/2026-09-25.html">25</a><a class="" href="../site/2026-09-24.html">24</a><a class="" href="../site/2026-09-23.html">23</a></div></div></div></nav><!--/mnav-->
+<main>
+<div class="kicker">Cheat sheet · 6/7</div>
+<h1>免费图片 API 清单</h1>
+<p class="sub">免卡、免充值的文生图 / 图生图 / 图像编辑 API，含每日赠额与可自部署权重。</p>
+<div class="secnav"><a href="../api.html">免卡提供方主表</a><a href="2-top-models.html">免费池里的高分模型</a><a href="3-credits.html">签到 / 赠额与到期时间</a><a href="4-pitfalls.html">坑与边界</a><a href="5-tts.html">TTS 免费 / 低成本清单</a><a class="on" href="6-images.html">免费图片 API 清单</a><a href="7-changelog.html">变更日志</a></div><blockquote><p><b>12/22 新增分节，首轮抓取由 12/22 18:40 的定时任务写入。</b>收录口径与主表一致：<b>免信用卡、免充值、当前可调用、有公开 API</b>；有免费额度的托管服务与可自部署的开源权重都收，付费项只作对照并标清价格与限制。免费额度以官方定价页或官方文档直查为准，查不到写「未公布」，不按平台名气推断。</p>
+<p><b>三类「图片」分开记。</b>文生图（文本→图片）、图生图 / 图像编辑（带参考图）、视频生成是不同端点与计费方式，不合并成一行；聊天应用里能画图，不等于有公开图片 API。⛔ 表示已停止接入或免费层关闭，⚠️ 表示缺少第三方交叉验证。</p></blockquote>
+<div class="tbl"><table><thead><tr><th>服务</th><th>模态</th><th>接入方式</th><th>免费额度 / 价格</th><th>限制与注意</th></tr></thead><tbody><tr><td colspan="5">首轮抓取尚未写入：下一期（2026-12-22 18:40）定时任务会把免卡、免充值的图片 API 逐家核实后填进这张表。</td></tr></tbody></table></div>
+<div class="pager"><a href="5-tts.html">← TTS 免费 / 低成本清单</a><a class="r" href="7-changelog.html">变更日志 →</a></div>
+<div class="foot">
+<p>本页由 <code>免费API速查表.md</code> 自动生成，与每日日报同源。额度以官方页面或官方 API 直查为准；⛔ 表示已停止接入，⚠️ 表示缺少第三方交叉验证。</p>
+<p>最后更新：2026-12-21 · 主表 41 条</p>
+</div>
+</main>
+<!--totop--><a class="totop" href="#" aria-label="返回顶部" title="返回顶部" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a><!--/totop-->
+</body></html>

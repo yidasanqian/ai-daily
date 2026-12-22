@@ -150,6 +150,7 @@ SECTION_META = [
     ("credits", "签到 / 赠额与到期时间", "新客券、学生额度、科研计划与截止日期。"),
     ("pitfalls", "坑与边界", "看起来免费、实际要卡要充值，或随时会消失的条目。"),
     ("tts", "TTS 免费 / 低成本清单", "支持中文音色的免费 / 低成本方案，含可本地部署的权重。"),
+    ("images", "免费图片 API 清单", "免卡、免充值的文生图 / 图生图 / 图像编辑 API，含每日赠额与可自部署权重。"),
     ("changelog", "变更日志", "每一版改了什么，按日期倒序。"),
 ]
 
@@ -440,7 +441,7 @@ def build_index(items):
     page = f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI 日报归档 · 每日 AI Coding 与免费 API</title>
-<meta name="description" content="每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流，附免卡免充值 OpenAI 兼容 API 与中文 TTS 清单。">
+<meta name="description" content="每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流，附免卡免充值 OpenAI 兼容 API、中文 TTS 与免费图片 API 清单。">
 <style>{BASE_CSS}{TOP_CSS}
 main{{max-width:1120px}}
 .sitebar{{max-width:1120px}}
@@ -478,12 +479,12 @@ main{{max-width:1120px}}
 <main>
 <div class="kicker">Archive · {len(items)} issues</div>
 <h1>AI 日报归档</h1>
-<p class="sub">每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流；同时跟踪免卡、免充值、OpenAI 兼容的免费模型 API 与支持中文音色的 TTS。每条都标注一手来源与口径边界。</p>
+<p class="sub">每日 AI 领域重要动态，侧重 AI coding 与 agent 工作流；同时跟踪免卡、免充值、OpenAI 兼容的免费模型 API、支持中文音色的 TTS 与免费图片 API。每条都标注一手来源与口径边界。</p>
 <div class="wrap">
 {side}
 <div class="col">
 <a class="hero" href="site/{latest_d}.html"><span class="lab">最新一期</span><strong>{html.escape(latest_t)}</strong><span class="dt">{latest_d}</span></a>
-<p class="meta">配套速查表：<a href="api.html">免费 API 速查表</a> · 43 家免卡提供方，分六节，按需查看。</p>
+<p class="meta">配套速查表：<a href="api.html">免费 API 速查表</a> · 43 家免卡提供方，分七节，按需查看。</p>
 {''.join(months)}
 <div class="foot">
 <p>纯静态站点，GitHub Pages 托管；页面均为自包含 HTML，无外部脚本与字体依赖。</p>
