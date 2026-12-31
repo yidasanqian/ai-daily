@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Claude Code sends the same device ID across different API keys</title>
+  <meta name="description" content="A Claude Code privacy test on one Mac found the same 64-character device ID sent across two different API keys, even with nonessential traffic disabled. Here...">
+
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="canonical" href="https://pawelmiech.com/ai/claude-code/2026/12/29/claude-code-device-id.html">
+  <link rel="alternate" type="application/rss+xml" title="Paweł Miech" href="https://pawelmiech.com/feed.xml" />
+</head>
+
+
+    <body>
+
+    <header class="site-header">
+
+  <div class="wrapper">
+
+    <a class="site-title" href="/">Paweł Miech</a>
+
+    <nav class="site-nav">
+      <a href="#" class="menu-icon">
+        <svg viewBox="0 0 18 15">
+          <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
+          <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
+          <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
+        </svg>
+      </a>
+
+      <div class="trigger">
+        
+          
+          <a class="page-link" href="/about/">About</a>
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      </div>
+    </nav>
+
+  </div>
+
+</header>
+
+
+    <div class="page-content">
+      <div class="wrapper">
+        <div class="post">
+        <script type="application/ld+json">
+        {
+            "@context": "http://schema.org",
+            "@type": "BlogPosting",
+            "headline": "Claude Code sends the same device ID across different API keys",
+            "datePublished": "2026-12-29 00:00:00 +0000",
+            "dateCreated": "2026-12-29 00:00:00 +0000",
+            "dateModified": "",
+            "keywords": "",
+            "author": {
+                "@type": "Person",
+                "@context": "http://schema.org",
+                "name": "Pawel Miech",
+                "jobTitle": "software engineer",
+                "email": "pawelmhm+github_blog@gmail.com",
+                "address": "Krakow, Poland",
+                "image": "https://avatars1.githubusercontent.com/u/2700942?v=3&s=460"
+            },
+            "description": "A Claude Code privacy test on one Mac found the same 64-character device ID sent across two different API keys, even with nonessential traffic disabled. Here’s how to check yours.",
+            "mainEntityOfPage": {
+                "@type": "Blog",
+                "@context": "http://schema.org",
+                "url": "https://pawelmiech.com",
+                "about": "Hands-on benchmarks, tests, and notes on AI dev tools, browsers, and software engineering.\n"
+            },
+            "publisher": {
+                "@context": "http://schema.org",
+                "@type": "Person",
+                "name": "Pawel Miech"
+            }
+        }
+        </script>
+
+  <header class="post-header">
+    <h1 class="post-title" >Claude Code sends the same device ID across different API keys</h1>
+    <div class="post-meta">
+        <span>Dec 29, 2026</span>
+        <span>- by</span>
+        <span>Paweł Miech</span>
+        <span>- about:</span>
+        <span></span>
+    </div>
+  </header>
+
+  <article class="post-content">
+    <p>Claude Code sends a persistent 64-character <code class="language-plaintext highlighter-rouge">device_id</code> on every model request, even with nonessential traffic disabled and across two different API keys. It comes from a local <code class="language-plaintext highlighter-rouge">userID</code> saved in your config directory on disk, not your hardware, and you can verify it on your own machine in a few seconds without sending a real request.</p>
+
+<p>This week’s <a href="https://news.ycombinator.com/item?id=51093851">Hacker News thread</a> focused on device checks in Claude Desktop, so I pointed Claude Code (<code class="language-plaintext highlighter-rouge">2.1.358</code>) at a local HTTP server on my Mac to see what the CLI puts on the wire. Here, a “profile” means a separate <code class="language-plaintext highlighter-rouge">HOME</code> / <code class="language-plaintext highlighter-rouge">CLAUDE_CONFIG_DIR</code> config directory (where <code class="language-plaintext highlighter-rouge">.claude.json</code> lives). Across three launches, two runs sharing the same config directory with <strong>different API keys</strong> sent the exact same <code class="language-plaintext highlighter-rouge">device_id</code>; a third run with a <strong>fresh config directory and the first API key</strong> sent a different one. In all three runs, that ID matched <code class="language-plaintext highlighter-rouge">userID</code> in <code class="language-plaintext highlighter-rouge">.claude.json</code> character for character. (<a href="https://github.com/pawelmhm/pawelmhm.github.io/tree/master/_code/claude-code-device-id">Test script and results</a>)</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Claude Code 2.1.358</th>
+      <th>Config directory</th>
+      <th>API key</th>
+      <th>Device ID in request</th>
+      <th>Session ID vs. previous launch</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>First launch</td>
+      <td>Dir 1</td>
+      <td>Key 1</td>
+      <td>ID A</td>
+      <td>First observation</td>
+    </tr>
+    <tr>
+      <td>Second launch</td>
+      <td>Dir 1</td>
+      <td>Key 2</td>
+      <td>ID A</td>
+      <td>Changed</td>
+    </tr>
+    <tr>
+      <td>Third launch</td>
+      <td>Dir 2</td>
+      <td>Key 1</td>
+      <td>ID B</td>
+      <td>Changed</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>ID A and ID B stand for the two observed 64-hex-digit device IDs. The practical takeaway: if you switch between two API keys (for example personal and work keys, or a third-party gateway) without changing <code class="language-plaintext highlighter-rouge">CLAUDE_CONFIG_DIR</code>, every request still carries the same <code class="language-plaintext highlighter-rouge">device_id</code>. It is not tied to your API key or to hardware (a fresh config directory changed it on the same Mac), and disabling nonessential traffic does not remove it because it rides inside the model request itself.</p>
+
+<h2 id="what-claude-code-sends-with-a-model-request">What Claude Code sends with a model request</h2>
+
+<p>I started looking after reading the code for OmniRoute. Its “message fingerprint” depends on the text of the first user message and the client version. That made me curious about a different question. If I sent exactly the same message twice from Claude Code, what could the recipient use to tell that the two sessions came from the same profile? <a href="/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html">My earlier OmniRoute code review</a></p>
+
+<p>To see what the CLI sends, I pointed its API base URL at a small HTTP server listening on my Mac. I gave the CLI two dummy API keys (<code class="language-plaintext highlighter-rouge">dummy-local-key-1</code> and <code class="language-plaintext highlighter-rouge">dummy-local-key-2</code>), started it in temporary directories, and set <code class="language-plaintext highlighter-rouge">CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1</code>. The receiver read the first <code class="language-plaintext highlighter-rouge">POST /v1/messages</code> body and returned HTTP 400. That was enough to inspect the request. There was no model response or inference charge.</p>
+
+<p>The interesting field was <code class="language-plaintext highlighter-rouge">metadata.user_id</code>. Its value was itself a JSON-encoded string, with this redacted shape when decoded:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"device_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;64-hex-chars&gt;"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"account_uuid"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"session_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;per-session-id&gt;"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"cc_entrypoint"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;entrypoint&gt;"</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<p>The device ID was present even with nonessential traffic disabled because the CLI attached it to the model request itself. A receiver or gateway seeing those requests can group sessions by <code class="language-plaintext highlighter-rouge">device_id</code> across API key switches without reading the prompt.</p>
+
+<h2 id="where-the-device-id-comes-from">Where the device ID comes from</h2>
+
+<p>In each temporary profile, <code class="language-plaintext highlighter-rouge">userID</code> in the config file and <code class="language-plaintext highlighter-rouge">device_id</code> in the request matched character for character. Both were 64 lowercase hexadecimal digits. A new profile on the same Mac yielded a new value with the same format.</p>
+
+<p>An independent analysis by <code class="language-plaintext highlighter-rouge">wtfwhs</code> traces the generator in Claude Code <strong>2.1.169</strong>, a June 2026 build. The function first checks the config for a saved <code class="language-plaintext highlighter-rouge">userID</code>. If it needs one, it requests 32 random bytes, encodes them as 64 hexadecimal digits, and saves the result. The request builder calls that function to fill <code class="language-plaintext highlighter-rouge">device_id</code>. In that build, the digits come from a random draw. No hardware serial number is an input to the routine shown. <a href="https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.169/device-fingerprinting.md">Version-specific code analysis</a></p>
+
+<p>Anthropic also describes the saved monitoring ID as randomly generated on first run. My test on <strong>2.1.358</strong> verifies the exact match between the saved value and the request, and the change in value with a fresh profile. It leaves open whether the newer binary uses the same generation routine. <a href="https://code.claude.com/docs/en/monitoring-usage#standard-attributes">Anthropic’s monitoring reference</a></p>
+
+<p>There is also a machine identifier with a very similar name. In Claude Code’s optional OpenTelemetry export, an administrator can enable <code class="language-plaintext highlighter-rouge">host.id</code>. On macOS that reads the operating system’s <code class="language-plaintext highlighter-rouge">IOPlatformUUID</code>. Host reporting is off by default. In our model-request test the physical Mac stayed the same while the device ID changed. <a href="https://code.claude.com/docs/en/monitoring-usage#identify-the-machine-a-session-ran-on">How Claude Code identifies a host in OpenTelemetry</a></p>
+
+<h2 id="what-earlier-traffic-captures-found">What earlier traffic captures found</h2>
+
+<p>Other researchers have documented pieces of this behavior across earlier builds:</p>
+
+<ul>
+  <li><strong>Speedscale (Dec 2025, Claude Code 2.0.75):</strong> Matt LeRay’s proxy capture showed a user ID recurring alongside separate account, organization, and session IDs in analytics events (separate from the <code class="language-plaintext highlighter-rouge">/v1/messages</code> body). <a href="https://speedscale.com/blog/peeking-under-the-hood-with-claude-code/">LeRay’s traffic capture</a></li>
+  <li><strong>CASS project:</strong> Proxyman captures documented <code class="language-plaintext highlighter-rouge">metadata.user_id</code> as a single string with labeled segments rather than JSON; CASS does not pin a CLI version, so the transition date to JSON-inside-a-string is unclear. <a href="https://github.com/tmc/cc/blob/main/cass/DATAMODEL.md">CASS data model</a></li>
+  <li><strong>LiteLoaderCC:</strong> Independently reports the same mapping from config <code class="language-plaintext highlighter-rouge">userID</code> to request <code class="language-plaintext highlighter-rouge">device_id</code> and observes 64-digit device IDs in live <strong>2.1.358</strong> event logs. The script below turns that into a local comparison anyone can rerun without signing in. <a href="https://github.com/LiteLoaderCC/claude-risk-control-report">LiteLoaderCC report</a></li>
+</ul>
+
+<h2 id="why-the-device-id-matters-for-privacy">Why the device ID matters for privacy</h2>
+
+<p>Anthropic gives one reason in its Messages API reference. It describes <code class="language-plaintext highlighter-rouge">metadata.user_id</code> as an opaque identifier for the user associated with a request and says it may use the field to help detect abuse. A session ID can connect requests within one conversation. A stable profile ID lets the recipient connect activity across conversations, even when the account UUID field is empty. <a href="https://platform.claude.com/docs/en/api/messages/create">Messages API reference</a></p>
+
+<p>That’s the distinction I’d draw between identifying a profile and fingerprinting a person. I observed the former. The receiver in this experiment was mine, so the capture tells us nothing about how long Anthropic retains the field, whether a particular enforcement decision uses it, or whether Anthropic links accounts across fresh profiles. A subscription login is also outside this test.</p>
+
+<h2 id="see-it-on-your-own-machine">See it on your own machine</h2>
+
+<p>For a default profile on macOS or Linux, this prints just the saved ID. If you set <code class="language-plaintext highlighter-rouge">CLAUDE_CONFIG_DIR</code>, it reads the config there. Treat the output as a persistent identifier if you share terminal screenshots.</p>
+
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code>jq <span class="nt">-er</span> <span class="s1">'.userID | strings | select(length &gt; 0)'</span> <span class="s2">"</span><span class="k">${</span><span class="nv">CLAUDE_CONFIG_DIR</span><span class="k">:-</span><span class="nv">$HOME</span><span class="k">}</span><span class="s2">/.claude.json"</span>
+</code></pre></div></div>
+
+<p>To check what actually leaves the CLI, run the receiver with Python 3 and Claude Code installed. From a checkout of the <a href="https://github.com/pawelmhm/pawelmhm.github.io/tree/master/_code/claude-code-device-id">test kit</a>:</p>
+
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python3 claude_request_ids.py <span class="nt">--output</span> my-result.json
+<span class="nb">cat </span>my-result.json
+</code></pre></div></div>
+
+<p>Look at <code class="language-plaintext highlighter-rouge">config_checks</code> first. A filename under <code class="language-plaintext highlighter-rouge">matching_config_files</code> means the saved ID matched the transmitted one exactly. Then look under <code class="language-plaintext highlighter-rouge">metadata.user_id.device_id</code>. On my run, <code class="language-plaintext highlighter-rouge">same_profile_different_key_equal</code> was true and <code class="language-plaintext highlighter-rouge">fresh_profile_same_key_equal</code> was false. Those two comparisons let you check the finding on your version without sharing your ID or signing in.</p>
+
+  </article>
+
+</div>
+
+      </div>
+    </div>
+
+    <footer class="site-footer">
+
+  <div class="wrapper">
+
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col  footer-col-1">
+        <ul class="contact-list">
+          <li>Paweł Miech</li>
+          <li><a href="mailto:pawelmhm+github_blog@gmail.com">pawelmhm+github_blog@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col  footer-col-2">
+        <ul class="social-media-list">
+          
+          <li>
+            <a href="https://github.com/pawelmhm">
+              <span class="icon  icon--github">
+                <svg viewBox="0 0 16 16">
+                  <path fill="#828282" d="M7.999,0.431c-4.285,0-7.76,3.474-7.76,7.761 c0,3.428,2.223,6.337,5.307,7.363c0.388,0.071,0.53-0.168,0.53-0.374c0-0.184-0.007-0.672-0.01-1.32 c-2.159,0.469-2.614-1.04-2.614-1.04c-0.353-0.896-0.862-1.135-0.862-1.135c-0.705-0.481,0.053-0.472,0.053-0.472 c0.779,0.055,1.189,0.8,1.189,0.8c0.692,1.186,1.816,0.843,2.258,0.645c0.071-0.502,0.271-0.843,0.493-1.037 C4.86,11.425,3.049,10.76,3.049,7.786c0-0.847,0.302-1.54,0.799-2.082C3.768,5.507,3.501,4.718,3.924,3.65 c0,0,0.652-0.209,2.134,0.796C6.677,4.273,7.34,4.187,8,4.184c0.659,0.003,1.323,0.089,1.943,0.261 c1.482-1.004,2.132-0.796,2.132-0.796c0.423,1.068,0.157,1.857,0.077,2.054c0.497,0.542,0.798,1.235,0.798,2.082 c0,2.981-1.814,3.637-3.543,3.829c0.279,0.24,0.527,0.713,0.527,1.437c0,1.037-0.01,1.874-0.01,2.129 c0,0.208,0.14,0.449,0.534,0.373c3.081-1.028,5.302-3.935,5.302-7.362C15.76,3.906,12.285,0.431,7.999,0.431z"/>
+                </svg>
+              </span>
+
+              <span class="username">pawelmhm</span>
+            </a>
+          </li>
+          
+
+          
+        </ul>
+      </div>
+
+      <div class="footer-col  footer-col-3">
+        <p class="text">Hands-on benchmarks, tests, and notes on AI dev tools, browsers, and software engineering.
+</p>
+      </div>
+    </div>
+
+  </div>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-58163967-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+</footer>
+
+
+  </body>
+
+</html>

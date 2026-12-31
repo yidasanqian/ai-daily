@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/BxsdWDsMr1Vn2IipkLhckIYHTcE</id>
+  <title>arXiv Query: search_query=&amp;id_list=2612.39723&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-30T10:06:55Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2612.39723" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.39723v2</id>
+    <title>Marlin: Recurrent KV Memory for Looped Language Models</title>
+    <updated>2026-12-26T22:41:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.39723v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.39723v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pretrained looped models reuse the same Transformer blocks across loops, yet they fail unseen two-hop prompts without chain-of-thought (CoT). We introduce Marlin, a recurrent key-value (KV) memory without extra parameters whose two phases project the hidden states of the model onto a top-k convex blend of input embeddings with root-mean-square scale matching and place those slots after the start token for later loops. On four open-weight looped models, brief fine-tuning lifts unseen two-hop accuracy above 95% with almost complete causal bridge swaps. Raw hidden states in those same slots and DiscoLoop stay below 4%. With bridge labels, detached discrete argmax in those slots matches soft projection because prefix KV slots and vocabulary projection handle supervised routing, while continuous differentiability lets the model discover bridges without labels under prompt dropout. Overwriting one fixed slot lets the model run 100 exact steps on memorized deterministic transitions. For unseen Wikipedia relations, Marlin lifts composability over the base model (overlapping fine-tuned Native) and improves masked bridge swaps over Native at lower perplexity, though unmasked swaps lag DiscoLoop. Short prompts decode roughly twice as fast as minimal bridge CoT. Fixed slots still saturate on GSM8K and CRUXEval, and Phase 2 overfits on 60 low-resource Greek chains.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T18:46:32Z</published>
+    <arxiv:comment>v2: Added detached k=1 hard-decoding bridge control (99.2% strict, 100% causal swap), minimal 7-token bridge-only CoT latency baseline and T=32..2048 Prefix-vs-Suffix KV-reuse crossover on H100, refined projection geometry and 100-step iteration framing, and expanded figures and statistical disclosures. 16 pages, 5 figures. Code: https://github.com/simeronAI/marlin</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Konstantinos Sarantinos</name>
+    </author>
+    <author>
+      <name>Gregory Sarantinos</name>
+    </author>
+  </entry>
+</feed>

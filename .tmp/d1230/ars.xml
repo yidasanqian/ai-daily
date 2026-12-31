@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" >
+    <channel>
+        <title>Ars Technica</title>
+        <atom:link href="https://arstechnica.com/feed/" rel="self" type="application/rss+xml" />
+        <link>https://arstechnica.com</link>
+        <description>Serving the Technologist since 1998. News, reviews, and analysis.</description>
+        <lastBuildDate>Tue, 29 Dec 2026 21:17:28 +0000</lastBuildDate>
+        <language>en-US</language>
+        <sy:updatePeriod>
+            hourly        </sy:updatePeriod>
+        <sy:updateFrequency>
+            1        </sy:updateFrequency>
+        
+<image>
+	<url>https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png</url>
+	<title>Ars Technica</title>
+	<link>https://arstechnica.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+            <item>
+                <title>Politics overrules personal experience: partisanship and antidepressants</title>
+                <link>https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 20:41:40 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[antidepressants]]></category>
+		<category><![CDATA[Behavioral science]]></category>
+		<category><![CDATA[belief formation]]></category>
+		<category><![CDATA[partisanship]]></category>
+		<category><![CDATA[rfk jr]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/</guid>
+
+                                    <description>
+                        <![CDATA[Reading people info on RFK Jr.'s statements makes an existing polarization worse.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics. While politics isn't the only factor driving these differences in opinion, it's clear that partisans are more willing to adopt the views of their political peers and leadership.</p>
+<p>Now, two researchers—Bethany Albertson and Michael Shepherd—have documented how the loopy medical views of RFK Jr. may be driving an expansion of partisan differences on yet another topic where we have lots of solid medical data: antidepressant use. Earlier in 2026, Kennedy announced that the federal government would be seeking to <a href="https://arstechnica.com/health/2026/05/rfk-jr-plans-to-curb-antidepressants-which-he-falsely-compares-to-heroin/">discourage the use of antidepressants</a>. Albertson and Shepherd used polling to show that his statements on the matter seem to expand partisan views on the use of these drugs—even if people had personal experience with them.</p>
+<h2>Political polarization and polling</h2>
+<p>Antidepressants are essential tools for treating a variety of neurological ailments, and we have years of studies showing where they work, as well as many instances where they don't. But RFK Jr., whose misrepresentations of science <a href="https://arstechnica.com/author/beth/">are legion</a>, says that antidepressants are overprescribed and harder to quit than heroin. He has been unable to offer any evidence in support of his claims, as none exists.</p><p><a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>22</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-500x500.jpg" width="500" height="500" />
+<media:credit>Alex Wong</media:credit><media:text>Regardless of politics, it's usually safe to assume RFK Jr. is wrong.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Eggs survive 13-meter drop thanks to sponge soaked in hydrogel</title>
+                <link>https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 18:10:01 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[egg drop challenge]]></category>
+		<category><![CDATA[hydrogels]]></category>
+		<category><![CDATA[materials science]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</guid>
+
+                                    <description>
+                        <![CDATA[Five out of six times, the egg (including the yolk) was still intact after impact.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Egg drop competitions are <a href="https://arstechnica.com/science/2025/05/the-key-to-a-successful-egg-drop-experiment-drop-it-on-its-side/">a staple of physics classes</a>. Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height. It's not an easy feat; most of the dropped eggs break.</p>
+<p>Future competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost <a href="https://en.wikipedia.org/wiki/Hydrogel">hydrogel</a> developed by researchers at Tsinghua University in China. According to a <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80485">new paper</a> published in the journal Advanced Functional Materials, soaking the hydrogel into an ordinary sponge protected an egg dropped from an impressive height of 13 meters (nearly 42 feet). Check it out:</p>
+<figure class="video ars-wp-video ars-wp-video--vertical">
+  <div class="mx-auto" style="max-width: 340px;">
+    <div class="wrapper ars-wp-video-wrapper relative" style="aspect-ratio: 0.56666666666667; max-height: 600px;">
+      <video class="wp-video-shortcode absolute w-full h-full object-contain left-0 top-0" id="video-2187804-1" width="408" height="720" preload="metadata" controls="controls"><source type="video/mp4" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eggdrop.mp4?_=1"></source>Credit: Zhuoyuan Lin et al., 2026</video>
+    </div>
+
+    <figcaption>
+      <span class="icon caption-arrow icon-drop-indicator"></span>
+      <div class="caption font-impact dusk:text-gray-300 mb-4 mt-2 inline-flex flex-row items-stretch gap-1 text-base leading-tight text-gray-400 dark:text-gray-300">
+    <div class="caption-icon bg-[left_top_5px] w-[10px] shrink-0"></div>
+    <div class="caption-content">
+      Credit: Zhuoyuan Lin et al., 2026
+
+          </div>
+  </div>
+    </figcaption>
+  </div>
+</figure>
+
+<p>From a physics standpoint, hydrogel is a non-Newtonian fluid, in this case of the <a href="https://arstechnica.com/science/2023/12/unlocking-the-secrets-of-oobleck-strange-stuff-thats-both-liquid-and-solid/">shear-thickening variety</a>. Ketchup, for instance, is also a shear-thickening non-Newtonian fluid, which is one reason smacking the bottom of the bottle doesn’t make the ketchup come out any faster—the application of force increases its viscosity. By contrast, non-drip paint exhibits a “shear-thinning” effect, brushing on easily but becoming more viscous once it’s on the wall. A <a href="https://www.pnas.org/doi/10.1073/pnas.2310088120">2023 study</a> on oobleck (a popular water-and-corn starch mixture used in science demonstrations) found that the friction between particles was critical to the liquid-to-solid transition, identifying a tipping point when the friction reached a certain level and the viscosity abruptly increased.</p><p><a href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>26</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-500x500-1748090947.jpg" width="500" height="500" />
+<media:credit>Ben Wildeboer/CC BY-SA 3.0</media:credit><media:text>A physics teacher drops a package designed to protect three eggs from a fall of 10 meters</media:text></media:content>
+            </item>
+                    <item>
+                <title>A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.</title>
+                <link>https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/</link>
+                                    <comments>https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Beth Mole]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 13:00:18 +0000</pubDate>
+                		<category><![CDATA[Health]]></category>
+		<category><![CDATA[anti-vaccine]]></category>
+		<category><![CDATA[cancer drugs]]></category>
+		<category><![CDATA[GLP-1]]></category>
+		<category><![CDATA[health news]]></category>
+		<category><![CDATA[Lp(a)]]></category>
+		<category><![CDATA[measles]]></category>
+		<category><![CDATA[mRNA cancer vaccines]]></category>
+		<category><![CDATA[obesity drugs]]></category>
+		<category><![CDATA[outbreak]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/</guid>
+
+                                    <description>
+                        <![CDATA[There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>It's been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country's top health official.</p>
+<p><a href="https://arstechnica.com/health/2026/01/us-stiffs-who-hundreds-of-millions-as-it-officially-withdrawals/">The year began</a> with the US officially withdrawing from the World Health Organization. Although the Trump administration had effectively severed ties by then, it was still a dark milestone. The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world. Infectious threats, meanwhile, continue to disregard trifling borders and politics.</p>
+<p>As the year progressed, anti-science and anti-vaccine forces only seemed to escalate as the Trump administration and Health Secretary Robert F. Kennedy Jr. continued to dismantle and thwart the government's public health, research, and medical capabilities. Still, despite slashed funding and political interference, biomedical researchers trudged on, producing advances that offer hope and a sense of normalcy.</p><p><a href="https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/">Read full article</a></p>
+<p><a href="https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>71</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-500x500.jpg" width="500" height="500" />
+<media:credit>Getty | teven Robinson Pictures</media:credit><media:text>Congratulations! it's a brand new year - and we're vaccinating it.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Film Technica: Our top picks for the best films of 2026</title>
+                <link>https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/</link>
+                                    <comments>https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 12:00:15 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Best of 2026]]></category>
+		<category><![CDATA[entertainment]]></category>
+		<category><![CDATA[film]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/</guid>
+
+                                    <description>
+                        <![CDATA[Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p><em><strong>Editor’s note:</strong> Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y.</em></p>
+<p>Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror.</p>
+<p>The entities that produced the films are equally diverse. Sure, heavy-hitter studios Sony, Warner Bros., and Universal each have two entries, as does Amazon MGM Studios, while Netflix snagged one entry for good measure. But if there's a noticeable trend in this year's list, it's the dominance of smaller, independent production companies—especially A24, which got four entries.</p><p><a href="https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/">Read full article</a></p>
+<p><a href="https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>57</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Trump&#039;s attempts to prop up coal aren&#039;t working</title>
+                <link>https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 21:06:04 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[coal]]></category>
+		<category><![CDATA[electricity]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[gas]]></category>
+		<category><![CDATA[nuclear]]></category>
+		<category><![CDATA[solar]]></category>
+		<category><![CDATA[US Grid]]></category>
+		<category><![CDATA[Wind]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/</guid>
+
+                                    <description>
+                        <![CDATA[Coal is down over 6% from a year ago, with wind and solar still expanding.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration's promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation.</p>
+<p>(You can always find the most recent month's data, along with links to past months, at <a href="https://www.eia.gov/electricity/monthly/">the EIA website</a>.)</p>
+<p>If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent.</p><p><a href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>167</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-500x500.jpg" width="500" height="500" />
+<media:credit>Witthaya Prasongsin</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Scientists turned fish cells into lasers</title>
+                <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 19:35:02 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[biolasers]]></category>
+		<category><![CDATA[biomimicry]]></category>
+		<category><![CDATA[iridescence]]></category>
+		<category><![CDATA[lasers]]></category>
+		<category><![CDATA[photonic crystals]]></category>
+		<category><![CDATA[photonics]]></category>
+		<category><![CDATA[Physics]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
+
+                                    <description>
+                        <![CDATA[No word on whether the fish were ill-tempered, before or after the lasers.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Last year, <a href="https://arstechnica.com/science/2025/07/scientists-use-peacock-feathers-to-make-frickin-laser-beams/">we told</a> you about the discovery that iridescent peacock feathers can <a href="https://www.science.org/content/article/peacock-feathers-can-be-lasers?referrer=https%3A%2F%2Farstechnica.com%2F">emit laser light</a> when dyed multiple times—the <a href="https://www.science.org/content/article/peacock-feathers-can-be-lasers">first example</a> of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a <a href="https://pubs.aip.org/aip/app/article/11/12/126114/3410744/Laser-arrays-from-neon-tetra-iridophores-with">new paper</a> published in the journal APL Photonics.</p>
+<p><a href="https://arstechnica.com/science/2025/07/scientists-use-peacock-feathers-to-make-frickin-laser-beams/">As previously reported</a>, the bright iridescent colors in things like peacock feathers and butterfly wings don’t come from pigment molecules but rather from how the materials are structured. The scales of chitin (a polysaccharide common to insects) in butterfly wings, for example, are arranged like roof tiles. They form a <a href="https://io9.gizmodo.com/5783709/the-colorful-story-of-diffraction-grating">diffraction grating</a> that produces the entire spectrum of light, much like a prism.</p>
+<p>In the case of peacock feathers, it's the regular, periodic nanostructures of the <a class="mw-redirect" title="Barbule" href="https://en.wikipedia.org/wiki/Barbule">barbules</a>—fiber-like components composed of ordered melanin rods coated in keratin—that put out the iridescent colors. Different colors correspond to different spacing of the barbules.</p><p><a href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>38</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-500x500.jpg" width="500" height="500" />
+<media:credit>Liu et al., 2026</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Why zombie-ant corpses linger longer</title>
+                <link>https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 17:05:07 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[Cordyceps]]></category>
+		<category><![CDATA[fungi]]></category>
+		<category><![CDATA[insects]]></category>
+		<category><![CDATA[zombie ants]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/</guid>
+
+                                    <description>
+                        <![CDATA[Infected ant cadavers lasted months longer than other infected arthropod remains.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The parasitic fungi in the <em>Cordyceps</em> genus have infiltrated popular culture via the zombie-apocalypse video game <a href="https://arstechnica.com/gaming/2013/06/the-last-of-us-review-me-you-and-the-infected/"><em>The Last of Us</em></a> (2013) and its <a href="https://arstechnica.com/gaming/2023/01/meet-the-real-zombifying-fungus-behind-the-fictional-last-of-us-outbreak/">TV adaptation</a>, in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species.</p>
+<p>As <a href="https://arstechnica.com/science/2019/07/study-zombie-ant-death-grip-comes-from-muscle-contractions-not-the-brain/">previously reported</a>, there are more than <a href="https://en.wikipedia.org/wiki/Cordyceps">400 different species</a> of <em>Cordyceps </em>fungi, each targeting a particular insect species—ants, dragonflies, cockroaches, aphids, or beetles. The spores attach to the appropriate target insect and germinate, spreading through the host’s body via long tendrils called mycelia. <em>Cordyceps </em>essentially turns its host into a zombie slave, compelling the ant to climb to the top of the nearest plant and clamp its tiny jaws in a death grip around a leaf or twig.</p>
+<p>The fungus then slowly devours the ant, sprouting through its head in a final indignity. The bulbous growths on the ends of the mycelia burst, releasing more spores into the air to infect more unsuspecting ants. It’s not a great way to go: The entire process can take four to 14 days. Prior research showed that the zombification might be due to the release of a special chemical that causes the muscles in the infected ants’ mandibles to contract forcefully for that death-grip bite.</p><p><a href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>40</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-500x500.jpg" width="500" height="500" />
+<media:credit>Phil Hoenle</media:credit><media:text>The fungus &lt;em&gt;Ophiocordyceps llyodii&lt;/em&gt; bursts out of an infected ant.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Big scientific publisher down for five days due to cybersecurity incident</title>
+                <link>https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 15:13:05 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[cybersecurity]]></category>
+		<category><![CDATA[hacking]]></category>
+		<category><![CDATA[infosec]]></category>
+		<category><![CDATA[Nature]]></category>
+		<category><![CDATA[Scientific publishing]]></category>
+		<category><![CDATA[security]]></category>
+		<category><![CDATA[Springer]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/</guid>
+
+                                    <description>
+                        <![CDATA[So far, no details on what's gone wrong, or schedule for restoring access.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there's no indication of when it might be restored.</p>
+<p>Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher's properties brings up a lightly branded "503 Service Unavailable" message from the site's Fastly content delivery network saying "Backend is unhealthy." (This is the CDN telling visitors that its connectivity health check to Springer-Nature's origin server or servers is failing, which is what would happen if the origin is offline.)</p>
+<img width="1067" height="454" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM.png" class="fullwidth full" alt="Screenshot of a web page with the following text: Service Unavailable This Springer Nature service is currently unavailable. This could be due to abnormal network traffic or problems with our systems. We are working to resolve the issue. Error details: 503 Backend is unhealthy Server: cache-iad-kiad7000085-IAD Please try again later and thank-you for your patience." decoding="async" loading="lazy" srcset="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM.png 1067w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-640x272.png 640w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-1024x436.png 1024w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-768x327.png 768w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-980x417.png 980w" sizes="auto, (max-width: 1067px) 100vw, 1067px">
+      Want to read some science over the holidays? You may be out of luck.
+    
+<p><a href="https://www.linkedin.com/messaging/">A statement</a> on the company's LinkedIn page is slightly more forthcoming. "Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident," it reads. "The team has proactively suspended some systems for security reasons while they investigate."</p><p><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>64</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-500x500.jpg" width="500" height="500" />
+<media:credit>Malte Mueller</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Pigeons in mo-cap gear show how attention spreads predator alerts</title>
+                <link>https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Federica Sgorbissa]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 14:00:34 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[attention]]></category>
+		<category><![CDATA[Behavioral science]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[flocks]]></category>
+		<category><![CDATA[predators]]></category>
+		<category><![CDATA[social contagion]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/</guid>
+
+                                    <description>
+                        <![CDATA[Awareness of predators seems to spread like a contagion through gaze networks.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>A flock of pigeons pecks at grain scattered on the floor of a large room. The scene would look downright bucolic if each bird weren't wearing a cluster of reflective markers on its head and back, as if it were about to play a small, feathery version of Gollum in<i> The Lord of the Rings</i>. At some point, the shadow of an approaching raptor looms on a monitor in one corner, and immediately afterward a plastic model raptor crosses the room, pulled by a motorized pulley. The birds scatter.</p>
+<p>The birds aren't movie actors, though—they're subjects in an experiment. Pigeons, like many other species, can pay attention to what others of their kind are watching, a form of collective intelligence that can help them get out of dangerous situations. A <a href="https://doi.org/10.1371/journal.pbio.3004106">new study</a> in PLOS Biology provides what may be the first quantitative, high-resolution evidence that pigeons use this behavior to figure out where a predator is. To get there, the researchers went back to data from experiments published a couple of years ago and analyzed them with a statistical method that tracks how information spreads through social networks.</p>
+<h2>Look before you leap</h2>
+<p>Escaping is costly. Every false alarm interrupts activities crucial for survival, such as feeding or courtship, and burns energy. One way to cut these false alarms is by following others' gazes to check whether a threat is real, allowing an animal to make better use of its resources.</p><p><a href="https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>13</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-500x500.jpg" width="500" height="500" />
+<media:credit>Golero</media:credit></media:content>
+            </item>
+                    <item>
+                <title>2026 was the year that AI changed security forever</title>
+                <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
+                                    <comments>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Dan Goodin]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Biz & IT]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[exploits]]></category>
+		<category><![CDATA[security]]></category>
+		<category><![CDATA[vulnerabilities]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
+
+                                    <description>
+                        <![CDATA[The good, the bad, and the hype of AI's role in today's security regimens.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels.</p>
+<p>Let’s unpack.</p>
+<h2>Muse: The poster child for AI insecurity</h2>
+<p>Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands <a href="https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/">complete control of the agent</a>.</p><p><a href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/">Read full article</a></p>
+<p><a href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>95</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-500x500.jpg" width="500" height="500" />
+<media:credit>Getty Images | Olemedia</media:credit></media:content>
+            </item>
+                    <item>
+                <title>TV Technica: Our picks for best 2026 shows</title>
+                <link>https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/</link>
+                                    <comments>https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 12:00:05 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Best of 2026]]></category>
+		<category><![CDATA[television]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/</guid>
+
+                                    <description>
+                        <![CDATA[Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p><em><strong>Editor’s note</strong>: Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for <strong>Daredevil: Born Again</strong>. We'll give you a heads-up when we get there.</em></p>
+<p>Streaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026. Prime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu. In fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding.</p>
+<p>It was frankly a challenge to keep this year's selection down to a manageable number, which meant a few gems—such as Netflix's <em>How to Get to Heaven from Belfast,</em> Peacock's <em>The 'Burbs</em>, and BritBox's <em>A Woman of Substance</em>—ended up getting edged out, albeit still worthy of honorable mention. Also missing from this year's list is perennial favorite <em>Only Murders in the Building</em>—not because the latest London-based season isn't as wonderful as the earlier seasons but because the episodes began airing too late in December for timely inclusion. Ditto for S2 of <em>Bad Monkey</em>. The abundance of high-quality programming this year certainly attests to a creatively rich TV environment, however uncertain the future might be.</p><p><a href="https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/">Read full article</a></p>
+<p><a href="https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>116</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson</media:credit></media:content>
+            </item>
+                    <item>
+                <title>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</title>
+                <link>https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Aakash Gautam, The Converstation]]>
+                </dc:creator>
+                <pubDate>Fri, 25 Dec 2026 11:00:28 +0000</pubDate>
+                		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[iFixit]]></category>
+		<category><![CDATA[right to repair]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/</guid>
+
+                                    <description>
+                        <![CDATA[This holiday season, give the gift of repairability.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm.</p>
+<p>In September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that <a href="https://support.google.com/googlenest/answer/9249296">its carbon monoxide sensor wears out</a>. To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement.</p>
+<p>So, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life.</p><p><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>263</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-500x500.jpg" width="500" height="500" />
+<media:credit>	iStock / Getty Images Plus</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs</title>
+                <link>https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Thu, 24 Dec 2026 18:44:38 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[animals]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[disney plus]]></category>
+		<category><![CDATA[documentaries]]></category>
+		<category><![CDATA[Hulu]]></category>
+		<category><![CDATA[National Geographic]]></category>
+		<category><![CDATA[science documentaries]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/</guid>
+
+                                    <description>
+                        <![CDATA[Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's <em>Underdogs</em>]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<div class="ars-video ars-video--horizontal"><div><div class="relative" allow="fullscreen" loading="lazy" src="https://www.youtube.com/embed/AiCSR-BFpL4?start=0&amp;wmode=transparent"></div></div></div>
+<p>One of the best animal documentaries last year was National Geographic's <a href="https://arstechnica.com/science/2025/06/delightfully-irreverent-underdogs-isnt-your-parents-nature-docuseries/"><em>Underdogs</em></a>. Narrated with hilarious irreverence by Ryan Reynolds—the anti-David Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory courtship rituals.” It was like <a href="https://arstechnica.com/gaming/2021/08/review-james-gunns-the-suicide-squad-is-like-the-boys-on-steroids/"><em>The Suicide Squad</em></a> or <a href="https://arstechnica.com/culture/2025/05/review-thunderbolts-is-a-refreshing-return-to-peak-marvel-form/"><em>Thunderbolts*</em></a>, except these creatures actually exist.</p>
+<p>Reynolds has teamed up again with National Geographic for a fun new docuseries, <em>Animal Oddballs.</em> It's not exactly a sequel to <em>Underdogs</em>, and it's shorter, with just three episodes. But it captures the same free spirit, striking the perfect balance between scientific revelation and accurate natural history, all delivered with Reynolds' trademark edgy comic tone. It's perfect fare for combatting that post-holiday malaise. "Of all the miracles we witnessed making <em>Animal Oddballs</em>, watching our whole family agree on what to watch might be the most impressive," Reynolds said in a statement. "It's literally the only time anyone listens to me."</p>
+<p>As before, the episodes organize the various oddball creatures according to themes: "Daringly Different," "Terrible Kids," and "Scrappy Eaters." The film crew spent over 700 days, across five continents, capturing the behavior of these very unusual creatures, employing underwater drones, motion-controlled robotics, and custom-built macro camera systems to do so.</p><p><a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>27</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-500x500-1797969494.jpg" width="500" height="500" />
+<media:credit>National Geographic/Jeff Hester</media:credit><media:text>An adult Mola mola swims off the coast of California</media:text></media:content>
+            </item>
+                    <item>
+                <title>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</title>
+                <link>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Thu, 24 Dec 2026 15:00:23 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[astronomy]]></category>
+		<category><![CDATA[exoplanets]]></category>
+		<category><![CDATA[planetary science]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/</guid>
+
+                                    <description>
+                        <![CDATA[Watching Earth from spacecraft to understand what living planets look like.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away. In the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot.</p>
+<p>Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s. It is meant to image Earth-like planets around nearby stars, so astronomers need to start to understand what a living, watery world looks like when all they can see is a single point of light.</p>
+<p>In a recent Nature study, a team led by Amy Simon, a planetary scientist at NASA's Goddard Space Flight Center, used the OSIRIS-APEX spacecraft to watch Earth when it appeared as a distant, partly lit crescent. Their spectra show sunlight glinting off Earth's oceans, a signature that could one day reveal liquid water on a planet light years away.</p><p><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>46</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg" type="image/jpeg" medium="image">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" width="500" height="500" />
+<media:credit>NASA</media:credit><media:text>Arrow indicates where you're readingg this.</media:text></media:content>
+            </item>
+                    <item>
+                <title>The best tech of 2026 wasn&#039;t the stuff companies wanted me to buy</title>
+                <link>https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Nick Indge]]>
+                </dc:creator>
+                <pubDate>Thu, 24 Dec 2026 13:00:41 +0000</pubDate>
+                		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[2026]]></category>
+		<category><![CDATA[grapheneos]]></category>
+		<category><![CDATA[M-Vave]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[TRMNL]]></category>
+		<category><![CDATA[XBox]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/</guid>
+
+                                    <description>
+                        <![CDATA[Cheap hardware, custom firmware, and the enduring joy of doing it yourself. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>It's easy to look back on this year in tech and be frustrated. Hobbyists and PC enthusiasts are being priced out of their own hobbies in a market that seems more concerned with meeting the <a href="https://arstechnica.com/information-technology/2026/10/memory-supplies-are-only-getting-tighter-micron-ceo-says/">demands of enterprise customers</a>. Most of the new products I see offer interesting capabilities, but often not at a price I'm willing to pay.</p>
+<p>Even when the price is right, that new functionality often feels like a novelty more than something that improves my life. <a href="https://arstechnica.com/reviews/2026/10/the-surface-laptop-ultra-delivers-on-most-of-microsofts-promises/">Microsoft's Surface Laptop Ultra</a> was an amazing piece of kit, but at $4,300 for the unit I tested, who can afford it? It's been sitting in my house for months, and I've never felt compelled to pull it out other than for additional article fodder. It's not that it's a bad product—far from it. It just doesn't offer enough advantages over my existing hardware.</p>
+<p>In 2026, the juice just isn't worth the financial squeeze.</p><p><a href="https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>144</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-500x500.jpg" width="500" height="500" />
+<media:credit>Nick Indge</media:credit></media:content>
+            </item>
+                    <item>
+                <title>We made some big predictions for 2026 in spaceflight. How did we do?</title>
+                <link>https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/</link>
+                                    <comments>https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Stephen Clark]]>
+                </dc:creator>
+                <pubDate>Thu, 24 Dec 2026 12:00:10 +0000</pubDate>
+                		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Space]]></category>
+		<category><![CDATA[2026]]></category>
+		<category><![CDATA[Commercial space]]></category>
+		<category><![CDATA[launch]]></category>
+		<category><![CDATA[moon]]></category>
+		<category><![CDATA[NASA]]></category>
+		<category><![CDATA[Year in review]]></category>
+		<category><![CDATA[year in space]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/</guid>
+
+                                    <description>
+                        <![CDATA[We're still waiting on 14 of the 20 things we thought might happen in 2026.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>There was plenty for space reporters to write about in 2026. For the first time in generations, humans traveled to the vicinity of the Moon. SpaceX successfully caught Starship returning from orbit, advancing rocketry to the cusp of full reusability.</p>
+<p>Two Chinese companies landed orbital-class rocket boosters, a feat only SpaceX and Blue Origin had accomplished before. Several important space science and exploration missions launched this year. NASA revamped its Artemis program, canceling an orbiting lunar space station and announcing plans for a Moon base near the lunar south pole.</p>
+<p>The weaponization of space was another storyline in 2026. There were setbacks, too. Blue Origin's New Glenn launch vehicle and United Launch Alliance's Vulcan rocket suffered failures. New rockets and missions we thought had a decent shot at launching in 2026 are still anchored to planet Earth.</p><p><a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>27</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-500x500.jpg" width="500" height="500" />
+<media:credit>NASA</media:credit><media:text>The moment of separation between the Orion spacecraft's crew and service modules just before reentry April 10, 2026, on NASA's Artemis II mission.</media:text></media:content>
+            </item>
+                    <item>
+                <title>In Memoriam: Our top 12 Clint Eastwood films</title>
+                <link>https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/</link>
+                                    <comments>https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Wed, 23 Dec 2026 23:10:59 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Clint Eastwood]]></category>
+		<category><![CDATA[entertainment]]></category>
+		<category><![CDATA[Obituaries]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/</guid>
+
+                                    <description>
+                        <![CDATA[Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Legendary actor/director <a href="https://en.wikipedia.org/wiki/Clint_Eastwood">Clint Eastwood</a> <a href="https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/">has died</a> at the <a href="https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/">age of 96</a> of natural causes. Per <a href="https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/">a statement</a> from Eastwood's spokesperson, "He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.”</p>
+<p>We'll leave it to other outlets to provide in-depth biographies of this iconic figure in American cinema—a man who shot to fame starring in spaghetti Westerns in the 1960s and carved out a niche for himself as an "antihero" cowboy. Tough-guy action movies were Eastwood's bread and butter, but he also showed a knack for comedy (<em>Every Which Way But Loose</em>) and even romantic drama (<em>The Bridges of Madison County</em>). As <a href="https://www.bbc.com/news/videos/cwzdd1z0ymv1o">a director</a>, his output proved even more diverse, including <em>Bird</em>, a wonderful 1988 biopic of jazz saxophonist Charlie "Bird" Parker (Eastwood was a lifelong jazz aficionado). Eastwood's undeniable masterpiece, as both actor and director, was 1992's <em>Unforgiven</em>.</p>
+<p>Eastwood continued working well into his 90s; his final directorial feature was 2024's <em>Juror #2</em>, starring Nicholas Hoult. Critics loved it but very few people saw it. Deadline Hollywood reviewer Pete Hammond wrote a <a href="https://deadline.com/2024/10/juror-2-review-riveting-courtroom-drama-could-be-clint-eastwoods-final-film-afi-fest-1236159610/">rave review</a> at the time and <a href="https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/">had this to say</a> about the film in light of the actor's passing:</p><p><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/">Read full article</a></p>
+<p><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>196</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg" type="image/jpeg" medium="image" width="1152" height="601">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg" width="500" height="500" />
+<media:credit>Warner Bros.</media:credit><media:text>Clint Eastwood in &lt;em&gt;Unforgiven&lt;/em&gt; (1992)</media:text></media:content>
+            </item>
+                    <item>
+                <title>Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</title>
+                <link>https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/</link>
+                                    <comments>https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Eric Berger]]>
+                </dc:creator>
+                <pubDate>Wed, 23 Dec 2026 21:00:50 +0000</pubDate>
+                		<category><![CDATA[Space]]></category>
+		<category><![CDATA[congress]]></category>
+		<category><![CDATA[space]]></category>
+		<category><![CDATA[spacex]]></category>
+		<category><![CDATA[starlink]]></category>
+		<category><![CDATA[starshield]]></category>
+		<category><![CDATA[Ukraine]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/</guid>
+
+                                    <description>
+                        <![CDATA[SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>With Democrats set to take control of Congress in less than two weeks, SpaceX sought Wednesday to head off a simmering controversy over its control of Starlink internet service in Ukraine by issuing a lengthy statement <a href="https://www.spacex.com/updates#ukraine">on its website</a>.</p>
+<p>"It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine," the company said at the beginning of the statement.</p>
+<p>SpaceX has developed the consumer Starlink service over the last decade, which provides high-speed Internet from low-Earth orbit to user terminals on Earth. For government customers, SpaceX has also developed Starshield, a suite of satellite services that includes a militarized version of Starlink communications. The US government has purchased Starshield services and extended access to Ukraine, although the terms governing that access have not been publicly disclosed.</p><p><a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>377</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-500x500-1763068267.jpg" width="500" height="500" />
+<media:credit>SpaceX</media:credit><media:text>Image of a Starshield satellite from SpaceX's website.</media:text></media:content>
+            </item>
+                    <item>
+                <title>One of the most intricate planetary missions ever stung by its own complexity</title>
+                <link>https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/</link>
+                                    <comments>https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Stephen Clark]]>
+                </dc:creator>
+                <pubDate>Wed, 23 Dec 2026 19:00:10 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Space]]></category>
+		<category><![CDATA[bepicolombo]]></category>
+		<category><![CDATA[european space agency]]></category>
+		<category><![CDATA[Mercury]]></category>
+		<category><![CDATA[planetary science]]></category>
+		<category><![CDATA[solar system]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/</guid>
+
+                                    <description>
+                        <![CDATA[BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The European Space Agency says its BepiColombo spacecraft failed to jettison a sunshield after arriving in orbit around Mercury last month, a snag that could curtail a subset of the $2 billion mission's planned science operations.</p>
+<p>Engineers are studying the problem, but they may not have any solid answers for at least several weeks. BepiColombo and Mercury are entering a period of solar conjunction, when the planet passes behind the Sun from the perspective of Earth. The proximity of Mercury and the Sun in the same slice of the sky will interrupt radio communications with the spacecraft.</p>
+<p>The BepiColombo mission consists of two science orbiters, one from Europe and one from Japan, that began their voyage from Earth to Mercury with a launch in October 2018. For most of the journey, the two science orbiters were stacked with a propulsion module that used high-efficiency ion engines to maintain its course toward Mercury. BepiColombo let go of the propulsion module in September, the first step in a <a href="https://arstechnica.com/space/2026/09/after-8-years-europes-bepicolombo-mission-is-on-final-approach-to-mercury/">choreographed controlled disassembly</a> of the stack after eight years in the harsh environment of space.</p><p><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>67</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-500x500.jpg" width="500" height="500" />
+<media:credit>ESA/Manuel Pedoussaut</media:credit><media:text>Technicians at the Guiana Space Center in Kourou, French Guiana, lower the BepiColombo sunshield onto the spacecraft stack before launch in October 2018.</media:text></media:content>
+            </item>
+                    <item>
+                <title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</title>
+                <link>https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</link>
+                                    <comments>https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Nate Anderson]]>
+                </dc:creator>
+                <pubDate>Wed, 23 Dec 2026 18:30:32 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[law]]></category>
+		<category><![CDATA[uk]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</guid>
+
+                                    <description>
+                        <![CDATA[Without good prompts, AI writes too many words too quickly.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like "putting treacle rather than oil into a machine."</p>
+<p>Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.</p>
+<p>Applications across Great Britain for "interim relief," which is complex and rarely granted, have increased from 20 a year to "dozens each week."</p><p><a href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>170</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-500x500-1798048689.jpg" width="500" height="500" />
+<media:credit>Getty Images</media:credit></media:content>
+            </item>
+            </channel>
+</rss>

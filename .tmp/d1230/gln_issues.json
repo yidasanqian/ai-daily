@@ -1,0 +1,2605 @@
+[
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/181",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/181/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/181/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/181/events",
+    "html_url": "https://github.com/constantterm/gln/issues/181",
+    "id": 7383326155,
+    "node_id": "I_kwDOWl7mOs8AAAABuBSdyw",
+    "number": 181,
+    "title": "[CHECK] [RAMANUJAN-SELBERG] Human-readable reconstruction of the Ramanujan–Selberg proof — findings and questions",
+    "user": {
+      "login": "sanket-nawghare",
+      "id": 233065714,
+      "node_id": "U_kgDODeRM8g",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233065714?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/sanket-nawghare",
+      "html_url": "https://github.com/sanket-nawghare",
+      "followers_url": "https://api.github.com/users/sanket-nawghare/followers",
+      "following_url": "https://api.github.com/users/sanket-nawghare/following{/other_user}",
+      "gists_url": "https://api.github.com/users/sanket-nawghare/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/sanket-nawghare/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/sanket-nawghare/subscriptions",
+      "organizations_url": "https://api.github.com/users/sanket-nawghare/orgs",
+      "repos_url": "https://api.github.com/users/sanket-nawghare/repos",
+      "events_url": "https://api.github.com/users/sanket-nawghare/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/sanket-nawghare/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T10:52:11Z",
+    "updated_at": "2026-12-30T10:52:11Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "Hi,\n\nI've been attempting to reconstruct the Lean proof of Results.ramanujan_selberg in conventional mathematical language to better understand the argument, its dependencies, and how the formalized statements correspond to their classical formulations.\n\nThe reconstruction was carried out with AI assistance, following a bottom-up approach from individual mathematical prerequisites to the final theorem.\n\nDuring this process, I came across a few findings that I would appreciate clarification on.\n1. Scope of the Selberg comparison\nThe rational comparison in Congruence.Rational requires \\(\\Gamma_0(N)\\)-equivariance with a Dirichlet character, whereas the classical Selberg conjecture includes arbitrary weight-zero Maass cusp eigenfunctions for \\(\\Gamma(N)\\).\n\nThe reconstruction includes an explicit example demonstrating the difference between these domains.\n\nHowever, further analysis suggests that the eigenvalue can be preserved through a change of level to \\(N^2\\) and character decomposition. The separate Main.Laplace statement also appears to provide a direct route to the principal-level bound.\n\nI would appreciate confirmation of the intended mathematical connection.\n2. Areas requiring further mathematical verification\nDuring the reconstruction, I also encountered several arguments that I have yet to independently establish in conventional mathematical form, particularly:\n- Exact automorphic transfers over arbitrary number fields.\n- Construction of the global Langlands datum and its local compatibility.\n- The Gaussian-model arguments establishing unramified bounds.\n- Correspondence between the modeled and classical cuspidal representations.\n- Passage from coefficient integrability on \\(\\mathrm{SL}_n\\) to temperedness on \\(\\mathrm{GL}_n\\).\n- The Artin and descent arguments underlying classical eigenform existence.\nI have documented these individually, including their mathematical formulations, relevant Lean declarations, and downstream dependencies.\nReconstruction and findings\nRepository: [GitHub repository](https://github.com/sanket-nawghare/check-constantterm-gln-ramanujan-selberg/tree/main)\nDiscrepancy register: [DESCREPANCIES.md](https://github.com/sanket-nawghare/check-constantterm-gln-ramanujan-selberg/blob/main/DESCREPANCIES.md)\n\nThis is an exploratory reconstruction and remains a work in progress. I am not claiming that the formal proof is incorrect. Some findings may simply reflect gaps in my reconstruction or understanding of the formalization.\n\nI would welcome any feedback, corrections, or pointers to mathematical references that could help resolve these questions and improve the human-readable reconstruction.\n\nThank you.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/181/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/181/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/180",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/180/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/180/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/180/events",
+    "html_url": "https://github.com/constantterm/gln/issues/180",
+    "id": 7382920260,
+    "node_id": "I_kwDOWl7mOs8AAAABuA5sRA",
+    "number": 180,
+    "title": "大家好，AGI实现之前的大狂欢~~ 必须留个“到此一游”",
+    "user": {
+      "login": "Git-David",
+      "id": 10288217,
+      "node_id": "MDQ6VXNlcjEwMjg4MjE3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10288217?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Git-David",
+      "html_url": "https://github.com/Git-David",
+      "followers_url": "https://api.github.com/users/Git-David/followers",
+      "following_url": "https://api.github.com/users/Git-David/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Git-David/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Git-David/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Git-David/subscriptions",
+      "organizations_url": "https://api.github.com/users/Git-David/orgs",
+      "repos_url": "https://api.github.com/users/Git-David/repos",
+      "events_url": "https://api.github.com/users/Git-David/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Git-David/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T10:29:41Z",
+    "updated_at": "2026-12-30T10:29:41Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "good job, AI~",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/180/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/180/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/179",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/179/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/179/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/179/events",
+    "html_url": "https://github.com/constantterm/gln/issues/179",
+    "id": 7382570912,
+    "node_id": "I_kwDOWl7mOs8AAAABuAkXoA",
+    "number": 179,
+    "title": "Independent statement-fidelity & Stage 2 kernel-graph audit (2e2c0bfdd88e) + standalone lean4export 3.1.0 DAG extractor",
+    "user": {
+      "login": "LostInIntrospection",
+      "id": 375497517,
+      "node_id": "U_kgDOFmGjLQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/375497517?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/LostInIntrospection",
+      "html_url": "https://github.com/LostInIntrospection",
+      "followers_url": "https://api.github.com/users/LostInIntrospection/followers",
+      "following_url": "https://api.github.com/users/LostInIntrospection/following{/other_user}",
+      "gists_url": "https://api.github.com/users/LostInIntrospection/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/LostInIntrospection/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/LostInIntrospection/subscriptions",
+      "organizations_url": "https://api.github.com/users/LostInIntrospection/orgs",
+      "repos_url": "https://api.github.com/users/LostInIntrospection/repos",
+      "events_url": "https://api.github.com/users/LostInIntrospection/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/LostInIntrospection/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T10:11:41Z",
+    "updated_at": "2026-12-30T10:11:41Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "# Independent Statement-Fidelity & Kernel-Graph Audit of `constantterm/gln@2e2c0bfdd88e`\n\n**Author:** [LostInIntrospection](https://github.com/LostInIntrospection)  \n**Target Commit:** `constantterm/gln@2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474`  \n**Verification Export:** MIT `Results-solution.ndjson.zst` (`lean4export 3.1.0`)  \n**Reproducibility Tool:** [`lean4export-dag`](https://github.com/LostInIntrospection/lean4export-dag) (standalone lossless 9-byte/node streaming NDJSON → Parquet/DuckDB extractor)\n\n> **Scope Disclaimer:** This is an independent technical audit of *statement fidelity* (checking verbatim `Challenge.lean` definitions against their classical mathematical counterparts for vacuous premises, hidden restrictions, or circular definitions) and *dependency-graph inspection* over MIT's `Results-solution.ndjson.zst` export. It complements—and does not replace—the standalone kernel and comparator checks tracked at [math.mit.edu/~drew/gln/](https://math.mit.edu/~drew/gln/). Statement-cone counts below reflect the Stage 2 export with `Challenge.lean` declarations tagged as `challenge`; `lean4export-dag` now also supports `--project-root` / `--challenge-file` for dynamic namespace discovery across all repository modules.\n\n---\n\n## 1. Export & Verification Integrity\n\n| Artifact | Measured Value | Verification |\n|---|---|---|\n| `Challenge.lean` (`37,779` lines) | LF SHA-256 `7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d` | Exact match to pinned manifest |\n| `comparator.json` | LF SHA-256 `ed38cb3f4b485b1110c11b77529d609d00f75b31283bc1e75ced2452e8e7b18e` | `3,858 / 3,858` targets present in Stage 2 export (`100.0%`) |\n| `names-Results.txt` | `3,891` declarations | `3,891 / 3,891` present in Stage 2 export (`100.0%`) |\n| `Results-solution.ndjson.zst` | `12,186,304,173 B` compressed / `99,741,333,546 B` uncompressed (`1,714,615,667` lines) | Both compressed (`257599ce1ff67123...`) and uncompressed (`c3072ccce91fe4e6...`) SHA-256 verified on the fly |\n| Lossless Kernel DAG (`lean4export-dag`) | `1,691,763,039` `ie` nodes (`0` misses), `2,375,809` decls, **`246,216,165` kernel edges** | `0` `unsafe` or `partial` declarations; `0` `_simp_*` leaks in statement cones |\n\n---\n\n## 2. Headline Theorem Audit Summary\n\nEvery audited `Results.*` theorem below was checked via **graph-only transitive axiom traversal** over the `246,216,165` Stage 2 kernel edges. All 15 audited headlines depend **strictly** on `[\"Classical.choice\", \"Quot.sound\", \"propext\"]` with `unsafe_or_partial = []` and `0` `_simp_*` leaks in their statement cones:\n\n| Headline Theorem / Core Definition | `Challenge.lean` Lines | Stmt Cone | Mathlib Leaves | Verdict | Notes |\n|---|---|---:|---:|---|---|\n| `Results.riemann_hypothesis_standard_and_pairs` | `L37634–L37637` | — | Mathlib `RiemannHypothesis` | **`faithful_to_classical`** | Links directly to canonical Mathlib `_root_.RiemannHypothesis` (`riemannZeta`, `Complex.re`), not the local `def RiemannHypothesis` at `L23778`. |\n| `Results.grandRiemann` | `L37736`, `L23636–L23639` | 968 | 2,039 | **`faithful_to_classical`** | Generalizes to arbitrary `GL_n` isobaric sums and Rankin–Selberg tensor families over arbitrary `[NumberField F]`. |\n| `Results.riemann_hypothesis_automorphic_and_sato_tate` | `L37664–L37670`, `L19544–L19572` | — | — | **`faithful_to_classical`** | `LocalFactors`/`IsSerreFactors` predicates (`Fld` `L1008`, `HasCharpolyOn` `L7685`, `IsWeilDeligne` `L9545`, `InverseLFactor₂` `L1241`) verified verbatim. |\n| `Results.words` → `LocalCorrespondence.LLC` → `IsLocalLanglandsData` | `L37621–L37625`, `L8232–L8292` | 1,372 | 3,275 | **`faithful_to_classical`** | Unconditionally proves `∃ a ε r, IsLocalLanglandsData a ε r` satisfying all 9 Harris–Taylor / Henniart axioms + Deligne `IsEps` + `HenniartUniqueness` + `CompletedLDataExist`. |\n| `Results.automorphic_to_galois` | `L37672–L37675`, `L23721–L23730` | 679 | 2,411 | **`faithful_to_classical`** | Arbitrary `[NumberField F]` & rank `r : ℕ`; attaches genuine `Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)` with Frobenius charpoly `Matches` and Fontaine $B_{\\mathrm{dR}}$ `IsDeRham`. |\n| `Results.galois_to_automorphic` | `L37661–L37662`, `L24287–L24288` | 357 | 1,352 | **`faithful_to_classical`** | `Model.Geometric` (`L23677–L23681`) requires strictly the 3 classical Fontaine–Mazur conditions (`continuous`, finite `ramified` set, `IsDeRham`) with zero hidden extra constraints. |\n| `Results.functoriality_all_representations` | `L37658–L37659`, `L34993–L35004` | 1,311 | 2,620 | **`faithful_to_classical`** | Proves `LGroupGaloisRepresentationsTheorem`, `Forms.{transfer, trick, lift}`, and `OtherForms` for arbitrary continuous unitary $L$-homomorphisms. |\n| `Results.ramanujan` / `Results.ramanujan_selberg` | `L37630–L37632`, `L37730`, `L23632` | 112 / 112 | 580 / 583 | **`faithful_to_classical`** | Enforces exact Satake parameter bound `‖z‖ = 1` and global temperedness at all finite, real, and complex places (`L19852–L19857`), not a weakened exponent bound. |\n| `Results.eigenvalueOneQuarter` / `Results.eigenvalue_one_quarter_implies_artin` | `L37738`, `L37647–L37648`, `L31131–L31134` | 568 / 132 | 1,732 / 652 | **`faithful_to_classical`** | Enforces Selberg's $\\lambda_1 \\ge 1/4$ bound and classical Maass eigenvalue-$1/4 \\implies$ Artin correspondence. |\n| `Results.base_change_induction_strong_artin` / `Results.artin_type_implies_artin` | `L37639–L37641`, `L37684`, `L23641–L23649` | 500 / 516 | 1,209 / 1,632 | **`faithful_to_classical`** | Arbitrary `[NumberField F]` base change, automorphic induction, and Strong Artin (`∀ n, ∀ r : Gal(AlgebraicClosure F/F) →* GL (Fin n) ℂ, Continuous r → ...`). |\n| `Results.points_are_zeros_definition` | `L37753` | 123 | 423 | **`faithful_to_stated_abstraction`** | Quantifies over abstract `[Field k] [Ground k]` + complex Hilbert space (`0` `NumberField` leaves expected by design). |\n| `Results.shtukas_definition` | `L37755` | 468 | 1,371 | **`non_standard_requires_expert_review`** | `AbelianMotives.Shtukas` relies on the custom `GaussianFoundations` axiomatization rather than classical Drinfeld shtukas; warrants specialist review of the equivalence to classical shtukas. |\n\n---\n\n## 3. Key Statement-Fidelity Verifications (Verbatim `Challenge.lean` Citations)\n\n### 3.1 Non-Vacuity of Existential Witnesses (`IsLocalLanglandsData` & `Datum.IsLanglands`)\nSeveral headline theorems quantify universally over `LocalCorrespondence.IsLocalLanglandsData a ε rec` or `LocalLanglandsTheory.Datum.IsLanglands`. Both are existentially proved inside `Challenge.lean` / `Results.*`:\n- **`Results.words` (`L37621`)** asserts `LocalCorrespondence.LLC` unconditionally, and **`LLC` (`L8289`)** asserts `∃ a ε r, IsLocalLanglandsData a ε r`.\n- **`MainClauses.ArithmeticGeometry.Field.SatoTate` (`L33271`)** asserts `LocalLanglandsTheory.LanglandsGroup`, which is **`def LanglandsGroup : Prop := ∃ D : Datum, D.IsLanglands` (`L9894`)**.\n- **Namespace note for automated scanners:** The `class Smith` declaration at `Challenge.lean:L11061` resolves in the kernel export to **`GaussianFoundations.Places.Smith`** (`107` distinct Stage 2 callers, `206` edges; `Smith.toOrders` has `18,370` edges), not `GaussianFoundations.Smith`.\n\n### 3.2 Non-Circular Borel–Jacquet Automorphy (`Challenge.lean:L8611–L8648`)\n`AutomorphicRepresentation.Rep` defines automorphic and cuspidal representations independently over $\\mathrm{GL}_n(\\mathbb{A}_F)$ (not circularly via Galois representations):\n```lean\nstructure SmFin (φ : AdelicFunction F n) : Prop where\n  level : IsOpen {k | rt (finiteAdelicInclusion k) φ = φ}\n  smooth : ∀ g, ∃ Φ : (Fin n → Fin n → InfiniteAdeleSpace F) → ℂ, ContDiffOn ℝ ∞ Φ {x | IsUnit (Matrix.of x).det} ∧\n    ∀ h, φ (g * jArch h) = Φ h.val\n  compactFinite : FiniteDimensional ℂ (Submodule.span ℂ {ψ | ∃ k ∈ UnitaryMatrices n (InfiniteAdeleSpace F), ψ = rt (jArch k) φ})\n\nstructure IsAut (φ : AdelicFunction F n) : Prop extends SmFin φ where\n  inv : ∀ (γ : GL (Fin n) F) g, φ (GeneralLinearGroup.map (algebraMap F (Ad F)) γ * g) = φ g\n  centreFinite : ∃ U : Submodule ℂ (AdelicFunction F n), FiniteDimensional ℂ U ∧ φ ∈ U ∧ AtInf fun _ _ j => ∀ u, ∀ ψ ∈ U, capelli j u ψ ∈ U\n  growth : ∀ g, ∃ (C : ℝ) (N : ℕ), ∀ h, ‖φ (g * jArch h)‖ ≤ C * height h ^ N\n\ndef HasVanishingConstantTerms (φ : AdelicFunction F n) : Prop := ∀ i, 0 < i → i < n → ∀ (μ : Measure (Blk n i → Ad F)) [μ.IsAddHaarMeasure]\n  (E : Set (Blk n i → Ad F)),\n  IsAddFundamentalDomain (AddSubgroup.pi Set.univ fun _ : Blk n i => AdeleRing.principalSubgroup (𝓞 F) F) E μ →\n  ∀ g, ∫ x in E, φ (uni x * g) ∂μ = 0\n\nstructure Rep where\n  V : Submodule ℂ (AdelicFunction F n)\n  W : Submodule ℂ (AdelicFunction F n)\n  aut : ∀ φ ∈ V, IsAut φ\n  irr : IrrSub W V\n\ndef Cuspidal : Prop := 0 < n ∧ π.W = ⊥ ∧ ∀ φ ∈ π.V, HasVanishingConstantTerms φ\n```\n\n### 3.3 Classical Fontaine–Mazur Conditions (`Challenge.lean:L23677–L23681`, `L2775–L2781`)\n`Model.Geometric` imposes strictly continuity, finite ramification, and Fontaine $B_{\\mathrm{dR}}$-admissibility (`IsDeRham`)—with zero hidden self-duality, oddness, regular Hodge–Tate weight, or potential automorphy assumptions:\n```lean\nstructure Geometric : Prop where\n  continuous : Continuous ρ\n  ramified : {𝔭 : Ideal (𝓞 F) | ∃ 𝔓 : Ideal (𝓞 (AlgebraicClosure F)), 𝔓.IsMaximal ∧ 𝔓.LiesOver 𝔭 ∧\n    ∃ g ∈ 𝔓.inertia Gal(AlgebraicClosure F/F), ρ g ≠ 1}.Finite\n  deRham : FontaineMazurTheory.IsDeRham ρ\n```\n\n### 3.4 Non-Degenerate Local Langlands Correspondence (`Challenge.lean:L8244–L8292`)\n`IsLocalLanglandsData a ε r := IsArt a ∧ IsEps a ε ∧ IsLocalLanglandsCorrespondence a ε r` enforces all 9 classical Harris–Taylor / Henniart axioms (`inj`, `surj`, `cc`, `tw`, `dual`, Rankin–Selberg `pair` $L$/$\\varepsilon$-factors, `sc`, `seg`, `lang`) plus Deligne's `IsEps` (`ne`, `add`, `ind`, `one`), `HenniartUniqueness`, and `Natural`.\n\n### 3.5 Exact Ramanujan Bound (`Challenge.lean:L23632`)\n```lean\ndef Ramanujan : Prop := ∀ n (π : Rep F n), π.Cuspidal → π.Unitary → π.Tempered ∧ (∀ φ, π.Rec rec φ → φ.Tempered) ∧ ∀ v a, π.HasSatakeParameters v a → ∀ z ∈ a, ‖z‖ = 1\n```\n\n---\n\n## 4. Remaining Unaudited Headline Theorems (`14 / 29`)\nThe following non-Langlands / niche `Results.*` headlines in `Challenge.lean` were not yet audited in depth: `section_conjecture_theorem`, `p_curvature_theorem`, `periodRings`, `arithmetic_representations_de_rham`, `weight_monodromy_theorem`, `hasse_weil_smooth_proper`, `weights_zero_one_iff_abelian_varieties`, `riemannForMotives`, `automorphyOfMotives`, `arthurForm`, `genericTempered`, `cusp_forms_are_covers`, `cusp_forms_equiv_irreducible_representations`, and `purity_and_riemann_hypothesis`.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/179/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/179/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/178",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/178/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/178/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/178/events",
+    "html_url": "https://github.com/constantterm/gln/issues/178",
+    "id": 7382300045,
+    "node_id": "I_kwDOWl7mOs8AAAABuAT1jQ",
+    "number": 178,
+    "title": "Slopped some absolute shtuka",
+    "user": {
+      "login": "DanielSolyom",
+      "id": 1955033,
+      "node_id": "MDQ6VXNlcjE5NTUwMzM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1955033?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DanielSolyom",
+      "html_url": "https://github.com/DanielSolyom",
+      "followers_url": "https://api.github.com/users/DanielSolyom/followers",
+      "following_url": "https://api.github.com/users/DanielSolyom/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DanielSolyom/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DanielSolyom/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DanielSolyom/subscriptions",
+      "organizations_url": "https://api.github.com/users/DanielSolyom/orgs",
+      "repos_url": "https://api.github.com/users/DanielSolyom/repos",
+      "events_url": "https://api.github.com/users/DanielSolyom/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DanielSolyom/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T09:57:07Z",
+    "updated_at": "2026-12-30T09:57:07Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "https://github.com/DanielSolyom/absolute-shtuka",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/178/reactions",
+      "total_count": 1,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 1,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/178/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/177",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/177/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/177/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/177/events",
+    "html_url": "https://github.com/constantterm/gln/issues/177",
+    "id": 7381894228,
+    "node_id": "I_kwDOWl7mOs8AAAABt_7EVA",
+    "number": 177,
+    "title": "Impressed and Horrified.",
+    "user": {
+      "login": "sewdough",
+      "id": 25140828,
+      "node_id": "MDQ6VXNlcjI1MTQwODI4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25140828?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/sewdough",
+      "html_url": "https://github.com/sewdough",
+      "followers_url": "https://api.github.com/users/sewdough/followers",
+      "following_url": "https://api.github.com/users/sewdough/following{/other_user}",
+      "gists_url": "https://api.github.com/users/sewdough/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/sewdough/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/sewdough/subscriptions",
+      "organizations_url": "https://api.github.com/users/sewdough/orgs",
+      "repos_url": "https://api.github.com/users/sewdough/repos",
+      "events_url": "https://api.github.com/users/sewdough/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/sewdough/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T09:35:14Z",
+    "updated_at": "2026-12-30T09:35:14Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "Goodbye 2026, Hello 2027.\n\n",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/177/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/177/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/176",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/176/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/176/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/176/events",
+    "html_url": "https://github.com/constantterm/gln/pull/176",
+    "id": 7381731587,
+    "node_id": "PR_kwDOWl7mOs8AAAABbe-Syg",
+    "number": 176,
+    "title": "Formalize exact graph heights and minimal morphism divisors for amplified octonion operators",
+    "user": {
+      "login": "brieuc-dlf",
+      "id": 217232884,
+      "node_id": "U_kgDODPK19A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/217232884?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/brieuc-dlf",
+      "html_url": "https://github.com/brieuc-dlf",
+      "followers_url": "https://api.github.com/users/brieuc-dlf/followers",
+      "following_url": "https://api.github.com/users/brieuc-dlf/following{/other_user}",
+      "gists_url": "https://api.github.com/users/brieuc-dlf/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/brieuc-dlf/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/brieuc-dlf/subscriptions",
+      "organizations_url": "https://api.github.com/users/brieuc-dlf/orgs",
+      "repos_url": "https://api.github.com/users/brieuc-dlf/repos",
+      "events_url": "https://api.github.com/users/brieuc-dlf/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/brieuc-dlf/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T09:26:52Z",
+    "updated_at": "2026-12-30T09:48:21Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/constantterm/gln/pulls/176",
+      "html_url": "https://github.com/constantterm/gln/pull/176",
+      "diff_url": "https://github.com/constantterm/gln/pull/176.diff",
+      "patch_url": "https://github.com/constantterm/gln/pull/176.patch",
+      "merged_at": null
+    },
+    "body": "This contribution constructs factorial-size rational matrix sequences associated with 23 specified octonion multiplication operators in the native FirstWorld ℚ L interface. It formalizes exact graph heights, an exact height for the amplified scalar reduced trace, and a necessary and sufficient morphism criterion modulo degree-null positive divisors.\n\nThe contribution contains 16 Lean modules and a standalone reproduction procedure. The verification receipt records compilation of these modules and their 23 unmodified upstream dependencies, with only the standard Lean axioms for the principal theorems. Exact finite-arithmetic checks and negative controls are included.\n\nThe results are conditional on the supplied FirstWorld model. The seven multiplicatively closed markings are checked separately; no native theorem is instantiated for them. No upstream definitions, challenge statements, or build configuration are changed. The default upstream build does not verify this contribution; the README provides the explicit reproduction command.\n\nThis work was developed with AI assistance and has not received independent human mathematical review. Feedback on the statements, proofs, and integration into the repository is welcome.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/176/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/176/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/175",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/175/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/175/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/175/events",
+    "html_url": "https://github.com/constantterm/gln/pull/175",
+    "id": 7381649091,
+    "node_id": "PR_kwDOWl7mOs8AAAABbe6BgQ",
+    "number": 175,
+    "title": "Add SlidingLegs: scaled legs, equality of the two densities, legs of the simple datum",
+    "user": {
+      "login": "willmcginnis",
+      "id": 40506393,
+      "node_id": "MDQ6VXNlcjQwNTA2Mzkz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/40506393?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/willmcginnis",
+      "html_url": "https://github.com/willmcginnis",
+      "followers_url": "https://api.github.com/users/willmcginnis/followers",
+      "following_url": "https://api.github.com/users/willmcginnis/following{/other_user}",
+      "gists_url": "https://api.github.com/users/willmcginnis/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/willmcginnis/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/willmcginnis/subscriptions",
+      "organizations_url": "https://api.github.com/users/willmcginnis/orgs",
+      "repos_url": "https://api.github.com/users/willmcginnis/repos",
+      "events_url": "https://api.github.com/users/willmcginnis/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/willmcginnis/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T09:22:34Z",
+    "updated_at": "2026-12-30T09:22:34Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/constantterm/gln/pulls/175",
+      "html_url": "https://github.com/constantterm/gln/pull/175",
+      "diff_url": "https://github.com/constantterm/gln/pull/175.diff",
+      "patch_url": "https://github.com/constantterm/gln/pull/175.patch",
+      "merged_at": null
+    },
+    "body": "This adds one file, `Results/Clauses/Shtukas/SlidingLegs.lean`, and changes no existing file. It imports the file from #174, so this branch carries that commit too.\n\nContents, in namespace `ShtukaScaffoldNotes` (\"scaffold\" = the `Results/Clauses/Shtukas` definitions):\n\n- `multiplesModel_slide_eq_scale`: `MultiplesModel` with legs at `exp ξ` and `exp ξ * density g` is the far model scaled by `ξ` (this pair of legs only).\n- `gap_frob_multiplesModel_slide`: the library's `Grand.FarPoint.gap_frob` restated for that model (same hypotheses, including `[Grand.Arith L]`).\n- `far_density_lentFrame_eq_density`: `Grand.Far.density (lentFrame g) = density g`.\n- `phiSimple_densityLeg_eq_farPoint_model`: the #174 identity with the scaffold's `density g` as upper leg, assuming `α ≠ 0` and `1 < density g`.\n- `legs_simple`: for `α ≠ 0` and `b < a`, the band function of `FramedDatum.simple g α b a` has legs exactly `{b, a}`.\n\nNot proved: anything about `Grand.Sht`, the rest of `IsSimple`, more than two legs, or a Frobenius twist on the scaffold side.\n\nChecked at 9924a353 with Lean 4.34.1: `lake build Results.Clauses.Shtukas.SlidingLegs` succeeds (ten `if_pos`/`if_neg` deprecation warnings), and `#print axioms` gives `propext`, `Classical.choice`, `Quot.sound` for every theorem.\n\nThe Lean and its comments were written by an AI model (Claude); I am submitting it after the checks above.\n",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/175/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/175/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/174",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/174/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/174/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/174/events",
+    "html_url": "https://github.com/constantterm/gln/pull/174",
+    "id": 7381648015,
+    "node_id": "PR_kwDOWl7mOs8AAAABbe5-BQ",
+    "number": 174,
+    "title": "Add FarModelIdentity: FarPoint.model as a MultiplesModel with legs 1 and density g",
+    "user": {
+      "login": "willmcginnis",
+      "id": 40506393,
+      "node_id": "MDQ6VXNlcjQwNTA2Mzkz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/40506393?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/willmcginnis",
+      "html_url": "https://github.com/willmcginnis",
+      "followers_url": "https://api.github.com/users/willmcginnis/followers",
+      "following_url": "https://api.github.com/users/willmcginnis/following{/other_user}",
+      "gists_url": "https://api.github.com/users/willmcginnis/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/willmcginnis/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/willmcginnis/subscriptions",
+      "organizations_url": "https://api.github.com/users/willmcginnis/orgs",
+      "repos_url": "https://api.github.com/users/willmcginnis/repos",
+      "events_url": "https://api.github.com/users/willmcginnis/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/willmcginnis/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T09:22:31Z",
+    "updated_at": "2026-12-30T09:22:31Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/constantterm/gln/pulls/174",
+      "html_url": "https://github.com/constantterm/gln/pull/174",
+      "diff_url": "https://github.com/constantterm/gln/pull/174.diff",
+      "patch_url": "https://github.com/constantterm/gln/pull/174.patch",
+      "merged_at": null
+    },
+    "body": "This adds one file, `Results/Clauses/Shtukas/FarModelIdentity.lean`, and changes no existing file.\n\nIt records that `Grand.FarPoint.model W x` equals `MainClauses.ShtukasOverIntegers.MultiplesModel W x.g x.α` with the two legs at `1` and `Grand.Far.density x.g`, and the same through `PhiSimple` for a lent frame. The second takes `α ≠ 0` and `1 < density (lentFrame g)` only because `PhiSimple` asks for them; that inequality fails at `g = 1`.\n\nBoth theorems are near-definitional: an unfolding and one `mul_comm`, and `PhiSimple` is `MultiplesModel` by `rfl`. Nothing here is a statement about `Grand.Sht`, and no converse is proved. Namespace: `ShtukaScaffoldNotes`.\n\nChecked at 9924a353 with Lean 4.34.1: `lake build Results.Clauses.Shtukas.FarModelIdentity` succeeds, and `#print axioms` gives `propext`, `Classical.choice`, `Quot.sound` for both.\n\nContext, not a consequence of this PR: in a dependency pass I ran over the kernel export posted at math.mit.edu/~drew/gln (sha256 `257599ce1ff67123c6f83d8e811325f8a4a8e78fc0b979e37ea6f631adcb9594`), 24 of the 29 `Results.*` theorems have `Grand.Sht` in their closure.\n\nThe Lean and its comments were written by an AI model (Claude); I am submitting it after the checks above.\n",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/174/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/174/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/173",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/173/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/173/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/173/events",
+    "html_url": "https://github.com/constantterm/gln/issues/173",
+    "id": 7381482438,
+    "node_id": "I_kwDOWl7mOs8AAAABt_h7xg",
+    "number": 173,
+    "title": "What is even happening in 2026 is really one of the weirdest years.",
+    "user": {
+      "login": "SOLO-ARC",
+      "id": 247124807,
+      "node_id": "U_kgDODrrTRw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/247124807?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/SOLO-ARC",
+      "html_url": "https://github.com/SOLO-ARC",
+      "followers_url": "https://api.github.com/users/SOLO-ARC/followers",
+      "following_url": "https://api.github.com/users/SOLO-ARC/following{/other_user}",
+      "gists_url": "https://api.github.com/users/SOLO-ARC/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/SOLO-ARC/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/SOLO-ARC/subscriptions",
+      "organizations_url": "https://api.github.com/users/SOLO-ARC/orgs",
+      "repos_url": "https://api.github.com/users/SOLO-ARC/repos",
+      "events_url": "https://api.github.com/users/SOLO-ARC/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/SOLO-ARC/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 4,
+    "created_at": "2026-12-30T09:13:57Z",
+    "updated_at": "2026-12-30T09:53:47Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "Well, at least I could leave a digital footprint here to know that I was here once.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/173/reactions",
+      "total_count": 2,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 2,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/173/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/172",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/172/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/172/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/172/events",
+    "html_url": "https://github.com/constantterm/gln/issues/172",
+    "id": 7380954979,
+    "node_id": "I_kwDOWl7mOs8AAAABt_BvYw",
+    "number": 172,
+    "title": "I don't know if i should be exited or horrified but im very confused either way",
+    "user": {
+      "login": "nemethbodie",
+      "id": 372026083,
+      "node_id": "U_kgDOFiyq4w",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372026083?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/nemethbodie",
+      "html_url": "https://github.com/nemethbodie",
+      "followers_url": "https://api.github.com/users/nemethbodie/followers",
+      "following_url": "https://api.github.com/users/nemethbodie/following{/other_user}",
+      "gists_url": "https://api.github.com/users/nemethbodie/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/nemethbodie/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/nemethbodie/subscriptions",
+      "organizations_url": "https://api.github.com/users/nemethbodie/orgs",
+      "repos_url": "https://api.github.com/users/nemethbodie/repos",
+      "events_url": "https://api.github.com/users/nemethbodie/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/nemethbodie/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T08:45:05Z",
+    "updated_at": "2026-12-30T08:45:05Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "\"David always said, believe the hype.\" - Pantheon",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/172/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/172/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/171",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/171/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/171/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/171/events",
+    "html_url": "https://github.com/constantterm/gln/issues/171",
+    "id": 7380688032,
+    "node_id": "I_kwDOWl7mOs8AAAABt-xcoA",
+    "number": 171,
+    "title": "This is unbelievable?!!!",
+    "user": {
+      "login": "x54445168-dotcom",
+      "id": 324767296,
+      "node_id": "U_kgDOE1uOQA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/324767296?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/x54445168-dotcom",
+      "html_url": "https://github.com/x54445168-dotcom",
+      "followers_url": "https://api.github.com/users/x54445168-dotcom/followers",
+      "following_url": "https://api.github.com/users/x54445168-dotcom/following{/other_user}",
+      "gists_url": "https://api.github.com/users/x54445168-dotcom/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/x54445168-dotcom/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/x54445168-dotcom/subscriptions",
+      "organizations_url": "https://api.github.com/users/x54445168-dotcom/orgs",
+      "repos_url": "https://api.github.com/users/x54445168-dotcom/repos",
+      "events_url": "https://api.github.com/users/x54445168-dotcom/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/x54445168-dotcom/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T08:29:27Z",
+    "updated_at": "2026-12-30T08:29:27Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/171/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/171/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/169",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/169/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/169/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/169/events",
+    "html_url": "https://github.com/constantterm/gln/issues/169",
+    "id": 7380532990,
+    "node_id": "I_kwDOWl7mOs8AAAABt-n-_g",
+    "number": 169,
+    "title": "Front-row photo for the end of 2026 — scoot over, make room!",
+    "user": {
+      "login": "Jcean",
+      "id": 35992116,
+      "node_id": "MDQ6VXNlcjM1OTkyMTE2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35992116?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Jcean",
+      "html_url": "https://github.com/Jcean",
+      "followers_url": "https://api.github.com/users/Jcean/followers",
+      "following_url": "https://api.github.com/users/Jcean/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Jcean/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Jcean/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Jcean/subscriptions",
+      "organizations_url": "https://api.github.com/users/Jcean/orgs",
+      "repos_url": "https://api.github.com/users/Jcean/repos",
+      "events_url": "https://api.github.com/users/Jcean/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Jcean/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T08:20:35Z",
+    "updated_at": "2026-12-30T08:20:35Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/169/reactions",
+      "total_count": 1,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 1,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/169/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/168",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/168/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/168/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/168/events",
+    "html_url": "https://github.com/constantterm/gln/issues/168",
+    "id": 7380368904,
+    "node_id": "I_kwDOWl7mOs8AAAABt-d-CA",
+    "number": 168,
+    "title": "合影哈哈哈哈，hi，后面的朋友们",
+    "user": {
+      "login": "mercury-cyy",
+      "id": 199737757,
+      "node_id": "U_kgDOC-fBnQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/199737757?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/mercury-cyy",
+      "html_url": "https://github.com/mercury-cyy",
+      "followers_url": "https://api.github.com/users/mercury-cyy/followers",
+      "following_url": "https://api.github.com/users/mercury-cyy/following{/other_user}",
+      "gists_url": "https://api.github.com/users/mercury-cyy/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/mercury-cyy/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/mercury-cyy/subscriptions",
+      "organizations_url": "https://api.github.com/users/mercury-cyy/orgs",
+      "repos_url": "https://api.github.com/users/mercury-cyy/repos",
+      "events_url": "https://api.github.com/users/mercury-cyy/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/mercury-cyy/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T08:10:59Z",
+    "updated_at": "2026-12-30T08:10:59Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/168/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/168/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/167",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/167/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/167/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/167/events",
+    "html_url": "https://github.com/constantterm/gln/issues/167",
+    "id": 7380284127,
+    "node_id": "I_kwDOWl7mOs8AAAABt-Yy3w",
+    "number": 167,
+    "title": "Where does the integral lattice enter in RepresentationHasShtuka?",
+    "user": {
+      "login": "jaradfor",
+      "id": 158866976,
+      "node_id": "U_kgDOCXgeIA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/158866976?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jaradfor",
+      "html_url": "https://github.com/jaradfor",
+      "followers_url": "https://api.github.com/users/jaradfor/followers",
+      "following_url": "https://api.github.com/users/jaradfor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jaradfor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jaradfor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jaradfor/subscriptions",
+      "organizations_url": "https://api.github.com/users/jaradfor/orgs",
+      "repos_url": "https://api.github.com/users/jaradfor/repos",
+      "events_url": "https://api.github.com/users/jaradfor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jaradfor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 2,
+    "created_at": "2026-12-30T08:06:09Z",
+    "updated_at": "2026-12-30T10:57:36Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "I’m trying to understand how much integral Frobenius data one can recover from RepresentationHasShtuka. Is there a step elsewhere in the construction that retains a chosen Galois-stable lattice in V?\n\nHere’s the example that led me to ask. Take the five roots of X⁵-X-1, and let L=ℤ₅⁵ be their permutation lattice. Write 1 for the diagonal vector and put\n\nL'=ℤ₅⊕ (L/ℤ₅1).\n\nThe equivariant map v↦(∑ vᵢ,[v]) becomes an isomorphism over ℚ₅. Both representations satisfy the hypotheses with θ=0. After this identification every Galois matrix agrees, so the generated ℤ₅-algebra, trace and conditions on Z agree as well.\n\nAt 5 a root satisfies α⁵=α+1, so Frobenius acts by a five-cycle. On reduction modulo 5 we get\n\n$$\n\\dim\\ker(F-1\\mid L/5L)=1,\\qquad\n\\dim\\ker(F-1\\mid L'/5L')=2.\n$$\n\nIndeed the regular block has length five. Quotienting by the diagonal leaves a block of length four, and the separate unit adds a fixed line.\n\nThis came up while comparing your construction with the finite étale example in Volume III, §22.1, p. 96 of my Absolute Shtukas. The distinction there is visible on the ground crystalline prism.\n\nhttps://zenodo.org/records/25625382\n\nMy reading is that the representation theorem by itself allows exactly the same witnesses for these two inputs. Is that the intended scope, or is there a further construction that distinguishes the two integral returns? I’d be grateful for a pointer.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/167/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/167/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/166",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/166/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/166/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/166/events",
+    "html_url": "https://github.com/constantterm/gln/issues/166",
+    "id": 7380093019,
+    "node_id": "I_kwDOWl7mOs8AAAABt-NIWw",
+    "number": 166,
+    "title": "rewrite to rocq",
+    "user": {
+      "login": "swamprsod",
+      "id": 160609079,
+      "node_id": "U_kgDOCZKzNw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/160609079?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/swamprsod",
+      "html_url": "https://github.com/swamprsod",
+      "followers_url": "https://api.github.com/users/swamprsod/followers",
+      "following_url": "https://api.github.com/users/swamprsod/following{/other_user}",
+      "gists_url": "https://api.github.com/users/swamprsod/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/swamprsod/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/swamprsod/subscriptions",
+      "organizations_url": "https://api.github.com/users/swamprsod/orgs",
+      "repos_url": "https://api.github.com/users/swamprsod/repos",
+      "events_url": "https://api.github.com/users/swamprsod/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/swamprsod/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T07:55:07Z",
+    "updated_at": "2026-12-30T07:55:07Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "i think this will be very useful ",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/166/reactions",
+      "total_count": 1,
+      "+1": 0,
+      "-1": 1,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/166/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/165",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/165/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/165/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/165/events",
+    "html_url": "https://github.com/constantterm/gln/issues/165",
+    "id": 7379756683,
+    "node_id": "I_kwDOWl7mOs8AAAABt94miw",
+    "number": 165,
+    "title": "save yourself",
+    "user": {
+      "login": "saqib40",
+      "id": 69750296,
+      "node_id": "MDQ6VXNlcjY5NzUwMjk2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/69750296?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/saqib40",
+      "html_url": "https://github.com/saqib40",
+      "followers_url": "https://api.github.com/users/saqib40/followers",
+      "following_url": "https://api.github.com/users/saqib40/following{/other_user}",
+      "gists_url": "https://api.github.com/users/saqib40/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/saqib40/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/saqib40/subscriptions",
+      "organizations_url": "https://api.github.com/users/saqib40/orgs",
+      "repos_url": "https://api.github.com/users/saqib40/repos",
+      "events_url": "https://api.github.com/users/saqib40/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/saqib40/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T07:35:01Z",
+    "updated_at": "2026-12-30T07:39:09Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "future is here\nif you were a mathematican in the past and this guy from anthropic took your job\nprobably shift to video editing, till someone else takes it too\nyou should probably checkout if you can't afford adobe subscription -> [bayaan](https://github.com/saqib40/bayaan) & [the kinda things you can do](https://saqib40.github.io/nayaab-ads/#viceland-inspired)",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/165/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/165/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/164",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/164/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/164/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/164/events",
+    "html_url": "https://github.com/constantterm/gln/issues/164",
+    "id": 7379657565,
+    "node_id": "I_kwDOWl7mOs8AAAABt9yjXQ",
+    "number": 164,
+    "title": "12/25/66—is that right? Oh wait, yeah, it is!",
+    "user": {
+      "login": "JustVelkhana",
+      "id": 129479479,
+      "node_id": "U_kgDOB7ezNw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129479479?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/JustVelkhana",
+      "html_url": "https://github.com/JustVelkhana",
+      "followers_url": "https://api.github.com/users/JustVelkhana/followers",
+      "following_url": "https://api.github.com/users/JustVelkhana/following{/other_user}",
+      "gists_url": "https://api.github.com/users/JustVelkhana/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/JustVelkhana/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/JustVelkhana/subscriptions",
+      "organizations_url": "https://api.github.com/users/JustVelkhana/orgs",
+      "repos_url": "https://api.github.com/users/JustVelkhana/repos",
+      "events_url": "https://api.github.com/users/JustVelkhana/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/JustVelkhana/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 1,
+    "created_at": "2026-12-30T07:29:26Z",
+    "updated_at": "2026-12-30T09:10:34Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "A few days of AI thinking is already worth 40 years of human thinking.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/164/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/164/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/163",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/163/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/163/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/163/events",
+    "html_url": "https://github.com/constantterm/gln/issues/163",
+    "id": 7379452610,
+    "node_id": "I_kwDOWl7mOs8AAAABt9mCwg",
+    "number": 163,
+    "title": "前排围观",
+    "user": {
+      "login": "Hydralune",
+      "id": 207574347,
+      "node_id": "U_kgDODF9VSw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/207574347?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Hydralune",
+      "html_url": "https://github.com/Hydralune",
+      "followers_url": "https://api.github.com/users/Hydralune/followers",
+      "following_url": "https://api.github.com/users/Hydralune/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Hydralune/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Hydralune/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Hydralune/subscriptions",
+      "organizations_url": "https://api.github.com/users/Hydralune/orgs",
+      "repos_url": "https://api.github.com/users/Hydralune/repos",
+      "events_url": "https://api.github.com/users/Hydralune/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Hydralune/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T07:17:35Z",
+    "updated_at": "2026-12-30T07:17:35Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/163/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/163/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/162",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/162/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/162/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/162/events",
+    "html_url": "https://github.com/constantterm/gln/issues/162",
+    "id": 7378949620,
+    "node_id": "I_kwDOWl7mOs8AAAABt9HV9A",
+    "number": 162,
+    "title": "Is it true to be solved?",
+    "user": {
+      "login": "neibc",
+      "id": 6834404,
+      "node_id": "MDQ6VXNlcjY4MzQ0MDQ=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6834404?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/neibc",
+      "html_url": "https://github.com/neibc",
+      "followers_url": "https://api.github.com/users/neibc/followers",
+      "following_url": "https://api.github.com/users/neibc/following{/other_user}",
+      "gists_url": "https://api.github.com/users/neibc/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/neibc/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/neibc/subscriptions",
+      "organizations_url": "https://api.github.com/users/neibc/orgs",
+      "repos_url": "https://api.github.com/users/neibc/repos",
+      "events_url": "https://api.github.com/users/neibc/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/neibc/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T06:46:26Z",
+    "updated_at": "2026-12-30T06:46:26Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "What an amazing..",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/162/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/162/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/161",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/161/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/161/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/161/events",
+    "html_url": "https://github.com/constantterm/gln/issues/161",
+    "id": 7378878976,
+    "node_id": "I_kwDOWl7mOs8AAAABt9DCAA",
+    "number": 161,
+    "title": "completely solved!?",
+    "user": {
+      "login": "henrymeihao",
+      "id": 81085935,
+      "node_id": "MDQ6VXNlcjgxMDg1OTM1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/81085935?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/henrymeihao",
+      "html_url": "https://github.com/henrymeihao",
+      "followers_url": "https://api.github.com/users/henrymeihao/followers",
+      "following_url": "https://api.github.com/users/henrymeihao/following{/other_user}",
+      "gists_url": "https://api.github.com/users/henrymeihao/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/henrymeihao/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/henrymeihao/subscriptions",
+      "organizations_url": "https://api.github.com/users/henrymeihao/orgs",
+      "repos_url": "https://api.github.com/users/henrymeihao/repos",
+      "events_url": "https://api.github.com/users/henrymeihao/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/henrymeihao/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T06:41:59Z",
+    "updated_at": "2026-12-30T06:41:59Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/161/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/161/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/160",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/160/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/160/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/160/events",
+    "html_url": "https://github.com/constantterm/gln/issues/160",
+    "id": 7378556243,
+    "node_id": "I_kwDOWl7mOs8AAAABt8vVUw",
+    "number": 160,
+    "title": "Levent?",
+    "user": {
+      "login": "V0idk",
+      "id": 17514799,
+      "node_id": "MDQ6VXNlcjE3NTE0Nzk5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17514799?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/V0idk",
+      "html_url": "https://github.com/V0idk",
+      "followers_url": "https://api.github.com/users/V0idk/followers",
+      "following_url": "https://api.github.com/users/V0idk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/V0idk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/V0idk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/V0idk/subscriptions",
+      "organizations_url": "https://api.github.com/users/V0idk/orgs",
+      "repos_url": "https://api.github.com/users/V0idk/repos",
+      "events_url": "https://api.github.com/users/V0idk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/V0idk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T06:20:43Z",
+    "updated_at": "2026-12-30T06:20:43Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/160/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/160/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/159",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/159/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/159/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/159/events",
+    "html_url": "https://github.com/constantterm/gln/issues/159",
+    "id": 7378375234,
+    "node_id": "I_kwDOWl7mOs8AAAABt8kSQg",
+    "number": 159,
+    "title": "Behold…",
+    "user": {
+      "login": "raana-dev",
+      "id": 189536070,
+      "node_id": "U_kgDOC0wXRg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/189536070?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/raana-dev",
+      "html_url": "https://github.com/raana-dev",
+      "followers_url": "https://api.github.com/users/raana-dev/followers",
+      "following_url": "https://api.github.com/users/raana-dev/following{/other_user}",
+      "gists_url": "https://api.github.com/users/raana-dev/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/raana-dev/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/raana-dev/subscriptions",
+      "organizations_url": "https://api.github.com/users/raana-dev/orgs",
+      "repos_url": "https://api.github.com/users/raana-dev/repos",
+      "events_url": "https://api.github.com/users/raana-dev/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/raana-dev/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T06:09:01Z",
+    "updated_at": "2026-12-30T06:09:01Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/159/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/159/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/158",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/158/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/158/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/158/events",
+    "html_url": "https://github.com/constantterm/gln/issues/158",
+    "id": 7378362355,
+    "node_id": "I_kwDOWl7mOs8AAAABt8jf8w",
+    "number": 158,
+    "title": "A human readable proof would have been great though",
+    "user": {
+      "login": "sanket-nawghare",
+      "id": 233065714,
+      "node_id": "U_kgDODeRM8g",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233065714?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/sanket-nawghare",
+      "html_url": "https://github.com/sanket-nawghare",
+      "followers_url": "https://api.github.com/users/sanket-nawghare/followers",
+      "following_url": "https://api.github.com/users/sanket-nawghare/following{/other_user}",
+      "gists_url": "https://api.github.com/users/sanket-nawghare/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/sanket-nawghare/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/sanket-nawghare/subscriptions",
+      "organizations_url": "https://api.github.com/users/sanket-nawghare/orgs",
+      "repos_url": "https://api.github.com/users/sanket-nawghare/repos",
+      "events_url": "https://api.github.com/users/sanket-nawghare/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/sanket-nawghare/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T06:08:08Z",
+    "updated_at": "2026-12-30T06:08:08Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/158/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/158/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/157",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/157/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/157/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/157/events",
+    "html_url": "https://github.com/constantterm/gln/issues/157",
+    "id": 7378180332,
+    "node_id": "I_kwDOWl7mOs8AAAABt8YY7A",
+    "number": 157,
+    "title": "这是一个伟大的时代",
+    "user": {
+      "login": "smallironman666",
+      "id": 80607005,
+      "node_id": "MDQ6VXNlcjgwNjA3MDA1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/80607005?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/smallironman666",
+      "html_url": "https://github.com/smallironman666",
+      "followers_url": "https://api.github.com/users/smallironman666/followers",
+      "following_url": "https://api.github.com/users/smallironman666/following{/other_user}",
+      "gists_url": "https://api.github.com/users/smallironman666/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/smallironman666/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/smallironman666/subscriptions",
+      "organizations_url": "https://api.github.com/users/smallironman666/orgs",
+      "repos_url": "https://api.github.com/users/smallironman666/repos",
+      "events_url": "https://api.github.com/users/smallironman666/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/smallironman666/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T05:56:12Z",
+    "updated_at": "2026-12-30T05:56:12Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/157/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/157/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/156",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/156/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/156/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/156/events",
+    "html_url": "https://github.com/constantterm/gln/issues/156",
+    "id": 7378120118,
+    "node_id": "I_kwDOWl7mOs8AAAABt8Uttg",
+    "number": 156,
+    "title": "What an end to the year",
+    "user": {
+      "login": "RaRaiRen",
+      "id": 248741121,
+      "node_id": "U_kgDODtN9AQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/248741121?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/RaRaiRen",
+      "html_url": "https://github.com/RaRaiRen",
+      "followers_url": "https://api.github.com/users/RaRaiRen/followers",
+      "following_url": "https://api.github.com/users/RaRaiRen/following{/other_user}",
+      "gists_url": "https://api.github.com/users/RaRaiRen/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/RaRaiRen/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/RaRaiRen/subscriptions",
+      "organizations_url": "https://api.github.com/users/RaRaiRen/orgs",
+      "repos_url": "https://api.github.com/users/RaRaiRen/repos",
+      "events_url": "https://api.github.com/users/RaRaiRen/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/RaRaiRen/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T05:52:06Z",
+    "updated_at": "2026-12-30T05:52:06Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/156/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/156/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/155",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/155/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/155/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/155/events",
+    "html_url": "https://github.com/constantterm/gln/issues/155",
+    "id": 7377959650,
+    "node_id": "I_kwDOWl7mOs8AAAABt8K64g",
+    "number": 155,
+    "title": "Statement-level notes on `Challenge.lean`: a check of the measure constant at line 947 (and of #137), and three places where a bridge statement would help readers",
+    "user": {
+      "login": "sethlei",
+      "id": 3127444,
+      "node_id": "MDQ6VXNlcjMxMjc0NDQ=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3127444?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/sethlei",
+      "html_url": "https://github.com/sethlei",
+      "followers_url": "https://api.github.com/users/sethlei/followers",
+      "following_url": "https://api.github.com/users/sethlei/following{/other_user}",
+      "gists_url": "https://api.github.com/users/sethlei/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/sethlei/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/sethlei/subscriptions",
+      "organizations_url": "https://api.github.com/users/sethlei/orgs",
+      "repos_url": "https://api.github.com/users/sethlei/repos",
+      "events_url": "https://api.github.com/users/sethlei/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/sethlei/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 1,
+    "created_at": "2026-12-30T05:41:12Z",
+    "updated_at": "2026-12-30T08:29:47Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "This is a note about what a few *statements* in `Challenge.lean` say, not about the proofs. Everything marked \"compiled\"\nwas checked offline against `Challenge.lean` alone (Lean 4.34.1, the pinned Mathlib `d13f23b`), with `#print axioms`\non each lemma. File read: `Challenge.lean` from a zip of `main` downloaded 2026-12-28, sha256 `7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d`.\nPrepared with AI assistance (Claude models did the reading and wrote the Lean); a human is accountable for this post.\n\n### 1. The measure constant at line 947 is the ψ-self-dual one (checked; sharing in case it is useful to other readers)\n\n`PsiJ` (lines 946-948) integrates over `x : Fin j → Fin m → Fv K v` with `selfDualVolume₂ ψ ^ (j * m)` times the Haar\nmeasure giving the unit polydisc volume 1. JPSS (Amer. J. Math. 105, 1983) define the integral at (2.4)(3), p. 387,\nwithout stating a scale for `dx`; their only convention for matrix spaces is the Fourier-self-dual measure (p. 378), and\nTheorem (2.7)(iii)(2), p. 391, asserts one ε for every `j`.\n\n- Compiled, standard axioms only: the scale enters `PsiJ` exactly as the power `j*m`; `P` and `Pd` in\n  `HasPairLAndEpsilonFactors` do not depend on it; rescaling by `a` multiplies ε by `a^((n−m−1−2j)·m)`; so at most one\n  scale gives a `j`-independent ε.\n- By hand (and independently by a second model family): if ψ is trivial on 𝔭^d and not on 𝔭^(d−1), the self-dual measure\n  has vol(𝒪) = q^(d/2) (transform 1_𝒪 twice: vol(𝒪)²·q^(−d) = 1); `selfDualVolume₂ ψ = (q^(−d))^(−1/2) = q^(d/2)`; and\n  tr(yx) splits into `j*m` copies of the pairing on F. So the file's measure is the self-dual one.\n- Not formalized by us: the Haar volume of ϖ^k·𝒪 in `adicCompletion` (not in this Mathlib). If the repository has a lemma\n  stating the identification, a pointer would be welcome.\n\nRelated to #137: `toGL M` is `Classical.epsilon fun g => g.val = M`, and we compiled\n`theorem toGL_val (M) (h : IsUnit M.det) : (toGL M).val = M` (standard axioms). Inside `blk`, for `m < n` and\n`0 ≤ j ≤ n − m − 1`, the matrix is block lower-triangular with diagonal blocks `h`, `1`, `1`, so its determinant is\n`det h` and `toGL` returns exactly that matrix. The concern in #137 is right about `toGL` in isolation and does not\nbite in the range where `PsiJ` is used.\n\n### 2. `IsRecs` and `LocalCorrespondence.LLC` are never connected in `Challenge.lean`\n\nThe two formulations share no declaration (different Weil groups, parameters as multisets vs. matrices up to\nisomorphism). `IsRecs` is a specification met by `rec' := Classical.epsilon IsRecs` and asserts no uniqueness; `LLC`\nasserts existence and uniqueness. `IsRec.pair` is an implication *from* the existence of the pair factors\n(`JPSSRankinSelbergLocalFactors`, line 1599, asserted separately), and covers generic pairs. Read against Wedhorn's\nsurvey (arXiv:math/0011210, §1.2.2) both match the published characterization clause by clause, so this is not a\ndefect. But since 22 of the 29 `Results` theorems have `IsRecs` under them, **a stated equivalence between the two\nformulations (or a uniqueness statement for `IsRecs`) in the challenge file would let a reader rely on the kernel for\nit instead of on mathematics outside the file.**\n\n### 3. No statement links the Riemann clauses to Mathlib's `RiemannHypothesis`\n\n`riemannZeta` does not occur in `Challenge.lean`. The following elaborates against the file (proof not attempted):\n\n```lean\nopen CharactersWithLocalConditions MainClauses.ArithmeticGeometry AutomorphicTensorProduct\nnoncomputable def triv1 : CF (⊥ : Fld) := normPower (⊥ : Fld) 0\ntheorem bridge_simplest : Riemann ({triv1} : Isob (⊥ : Fld)) 0 (poles {triv1}) → RiemannHypothesis := sorry\n```\n\nand `GrandRiemannCuspidal` specialises to its hypothesis in one line. The missing step is the Euler factor of the\ntrivial character at each prime through `rec'`. **A bridge theorem of this kind in the challenge would tie the headline\nto Mathlib's own definition.** (Related: #140.)\n\n### 4. For readers: definitions that depend on `sorry`'d Props\n\n`#print axioms MainClauses.ArithmeticGeometry.GrandRiemannCuspidal` shows `sorryAx`: the *definition* rests on Prop\nfacts that are `sorry` in the challenge (`instFactCharCusp`, `instNumberFieldSubtypeQbMemFldK`, `exists_over`,\n`isIrr_triv`). We assume these are among the comparator's `theorem_names` and proved in the solution; noting it because\na reader of the statement file alone will see `sorryAx` under the statements themselves.\n\nHappy to share the Lean test files and the clause-by-clause tables.\n",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/155/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/155/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/154",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/154/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/154/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/154/events",
+    "html_url": "https://github.com/constantterm/gln/issues/154",
+    "id": 7377646460,
+    "node_id": "I_kwDOWl7mOs8AAAABt73zfA",
+    "number": 154,
+    "title": "is it true",
+    "user": {
+      "login": "amanir123",
+      "id": 77793454,
+      "node_id": "MDQ6VXNlcjc3NzkzNDU0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77793454?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/amanir123",
+      "html_url": "https://github.com/amanir123",
+      "followers_url": "https://api.github.com/users/amanir123/followers",
+      "following_url": "https://api.github.com/users/amanir123/following{/other_user}",
+      "gists_url": "https://api.github.com/users/amanir123/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/amanir123/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/amanir123/subscriptions",
+      "organizations_url": "https://api.github.com/users/amanir123/orgs",
+      "repos_url": "https://api.github.com/users/amanir123/repos",
+      "events_url": "https://api.github.com/users/amanir123/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/amanir123/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T05:20:41Z",
+    "updated_at": "2026-12-30T05:20:41Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/154/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/154/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/153",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/153/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/153/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/153/events",
+    "html_url": "https://github.com/constantterm/gln/issues/153",
+    "id": 7377538179,
+    "node_id": "I_kwDOWl7mOs8AAAABt7xMgw",
+    "number": 153,
+    "title": "Is it true",
+    "user": {
+      "login": "amanir123",
+      "id": 77793454,
+      "node_id": "MDQ6VXNlcjc3NzkzNDU0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77793454?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/amanir123",
+      "html_url": "https://github.com/amanir123",
+      "followers_url": "https://api.github.com/users/amanir123/followers",
+      "following_url": "https://api.github.com/users/amanir123/following{/other_user}",
+      "gists_url": "https://api.github.com/users/amanir123/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/amanir123/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/amanir123/subscriptions",
+      "organizations_url": "https://api.github.com/users/amanir123/orgs",
+      "repos_url": "https://api.github.com/users/amanir123/repos",
+      "events_url": "https://api.github.com/users/amanir123/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/amanir123/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "closed",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T05:14:01Z",
+    "updated_at": "2026-12-30T05:14:13Z",
+    "closed_at": "2026-12-30T05:14:13Z",
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 5,
+      "name": "Done",
+      "category": "completed"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "I to am here",
+    "closed_by": {
+      "login": "amanir123",
+      "id": 77793454,
+      "node_id": "MDQ6VXNlcjc3NzkzNDU0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77793454?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/amanir123",
+      "html_url": "https://github.com/amanir123",
+      "followers_url": "https://api.github.com/users/amanir123/followers",
+      "following_url": "https://api.github.com/users/amanir123/following{/other_user}",
+      "gists_url": "https://api.github.com/users/amanir123/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/amanir123/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/amanir123/subscriptions",
+      "organizations_url": "https://api.github.com/users/amanir123/orgs",
+      "repos_url": "https://api.github.com/users/amanir123/repos",
+      "events_url": "https://api.github.com/users/amanir123/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/amanir123/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/153/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/153/timeline",
+    "performed_via_github_app": null,
+    "state_reason": "completed",
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/152",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/152/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/152/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/152/events",
+    "html_url": "https://github.com/constantterm/gln/issues/152",
+    "id": 7377145953,
+    "node_id": "I_kwDOWl7mOs8AAAABt7ZQYQ",
+    "number": 152,
+    "title": "I was also here before it began!",
+    "user": {
+      "login": "arbabmujtaba",
+      "id": 104991630,
+      "node_id": "U_kgDOBkILjg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/104991630?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arbabmujtaba",
+      "html_url": "https://github.com/arbabmujtaba",
+      "followers_url": "https://api.github.com/users/arbabmujtaba/followers",
+      "following_url": "https://api.github.com/users/arbabmujtaba/following{/other_user}",
+      "gists_url": "https://api.github.com/users/arbabmujtaba/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/arbabmujtaba/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/arbabmujtaba/subscriptions",
+      "organizations_url": "https://api.github.com/users/arbabmujtaba/orgs",
+      "repos_url": "https://api.github.com/users/arbabmujtaba/repos",
+      "events_url": "https://api.github.com/users/arbabmujtaba/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/arbabmujtaba/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T04:47:07Z",
+    "updated_at": "2026-12-30T04:47:07Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/152/reactions",
+      "total_count": 1,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 1,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/152/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  },
+  {
+    "url": "https://api.github.com/repos/constantterm/gln/issues/151",
+    "repository_url": "https://api.github.com/repos/constantterm/gln",
+    "labels_url": "https://api.github.com/repos/constantterm/gln/issues/151/labels{/name}",
+    "comments_url": "https://api.github.com/repos/constantterm/gln/issues/151/comments",
+    "events_url": "https://api.github.com/repos/constantterm/gln/issues/151/events",
+    "html_url": "https://github.com/constantterm/gln/issues/151",
+    "id": 7377138308,
+    "node_id": "I_kwDOWl7mOs8AAAABt7YyhA",
+    "number": 151,
+    "title": "request: solve p = np.",
+    "user": {
+      "login": "struggle387",
+      "id": 201286624,
+      "node_id": "U_kgDOC_9j4A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/201286624?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/struggle387",
+      "html_url": "https://github.com/struggle387",
+      "followers_url": "https://api.github.com/users/struggle387/followers",
+      "following_url": "https://api.github.com/users/struggle387/following{/other_user}",
+      "gists_url": "https://api.github.com/users/struggle387/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/struggle387/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/struggle387/subscriptions",
+      "organizations_url": "https://api.github.com/users/struggle387/orgs",
+      "repos_url": "https://api.github.com/users/struggle387/repos",
+      "events_url": "https://api.github.com/users/struggle387/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/struggle387/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-30T04:46:37Z",
+    "updated_at": "2026-12-30T04:46:37Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": null,
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/constantterm/gln/issues/151/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/constantterm/gln/issues/151/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  }
+]
