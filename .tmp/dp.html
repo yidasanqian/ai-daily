@@ -1,0 +1,2067 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <!-- Preconnect hints -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+    <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
+    <meta name="description" content="A free, OpenAI-compatible LLM API. Create a free account, get one API key, and access popular models like GPT (ChatGPT-style), Llama 3.3, Gemini, DeepSeek, Qwen and Mistral, routing across Groq, Cerebras, NVIDIA and more with automatic failover. No credit card.">
+    <title>Free LLM API: ChatGPT, Llama, Gemini &amp; DeepSeek Alternative</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="free LLM API, free AI API, free ChatGPT API, free GPT API, ChatGPT API alternative, free Gemini API, free Llama API, free DeepSeek API, free Qwen API, free Mistral API, OpenAI compatible API, free API key, free chat completions API, Groq, Cerebras, NVIDIA NIM">
+    <meta name="author" content="DreamPrompting">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://dreamprompting.com/">
+    
+    
+    
+    <link rel="alternate" hreflang="en" href="https://dreamprompting.com/?lang=en">
+    
+    <link rel="alternate" hreflang="ja" href="https://dreamprompting.com/?lang=ja">
+    
+    <link rel="alternate" hreflang="de" href="https://dreamprompting.com/?lang=de">
+    
+    <link rel="alternate" hreflang="fr" href="https://dreamprompting.com/?lang=fr">
+    
+    <link rel="alternate" hreflang="es" href="https://dreamprompting.com/?lang=es">
+    
+    <link rel="alternate" hreflang="ko" href="https://dreamprompting.com/?lang=ko">
+    
+    <link rel="alternate" hreflang="it" href="https://dreamprompting.com/?lang=it">
+    
+    <link rel="alternate" hreflang="pt" href="https://dreamprompting.com/?lang=pt">
+    
+    <link rel="alternate" hreflang="x-default" href="https://dreamprompting.com/">
+    
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dreamprompting.com/">
+    <meta property="og:title" content="Free LLM API: ChatGPT, Llama, Gemini &amp; DeepSeek Alternative">
+    <meta property="og:description" content="A free, OpenAI-compatible LLM API. Create a free account, get one API key, and access popular models like GPT (ChatGPT-style), Llama 3.3, Gemini, DeepSeek, Qwen and Mistral, routing across Groq, Cerebras, NVIDIA and more with automatic failover. No credit card.">
+    <meta property="og:image" content="https://dreamprompting.com/static/og-image.jpg">
+    <meta property="og:site_name" content="DreamPrompting">
+    <meta property="og:locale" content="en">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://dreamprompting.com/">
+    <meta name="twitter:title" content="Free LLM API: ChatGPT, Llama, Gemini &amp; DeepSeek Alternative">
+    <meta name="twitter:description" content="A free, OpenAI-compatible LLM API. Create a free account, get one API key, and access popular models like GPT (ChatGPT-style), Llama 3.3, Gemini, DeepSeek, Qwen and Mistral, routing across Groq, Cerebras, NVIDIA and more with automatic failover. No credit card.">
+    <meta name="twitter:image" content="https://dreamprompting.com/static/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg?v=1787052020">
+    <link rel="icon" type="image/x-icon" sizes="any" href="/favicon.ico?v=1787052020">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon.png?v=1787052020">
+
+    <!-- CSRF Token for AJAX requests -->
+    <meta name="csrf-token" content="IjU4NTI3ZjAzMDkxMzUxYjFjZGUyNjQ2MTg2ZWNlZGIwNDJhNmRmZGIi.azjVsw.OYmASqutBmdUppaiwOLj2Wmxgvk">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#ffffff">
+    <meta name="msapplication-TileColor" content="#ffffff">
+
+    <!-- Compiled stylesheet. This used to be the Tailwind Play CDN plus an
+         inline config, which meant every visitor downloaded a compiler and ran
+         it against the DOM before the page could paint. The same palette and
+         the same class names are now built ahead of time by
+         `npm run css` (see tailwind.config.js and static/css/input.css). -->
+    <link rel="stylesheet" href="/static/css/app.css?v=1797416812">
+
+    <!-- Structured Data / JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "DreamPrompting",
+      "url": "https://dreamprompting.com/",
+      "description": "A free, OpenAI-compatible LLM API gateway. One free key routes across the free tiers of many providers with automatic failover.",
+      "inLanguage": "en"
+    }
+    </script>
+    
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there a truly free LLM API?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. DreamPrompting offers a free, OpenAI-compatible LLM API. Create a free account with no credit card, get an API key, and it routes your request across the free tiers of many providers and returns a standard chat completion."}
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a free ChatGPT or GPT API alternative?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. The endpoint is OpenAI-compatible, so it is a drop-in free alternative to the ChatGPT / OpenAI API. Point the OpenAI SDK at our base URL and you can reach GPT-class and open models like Llama 3.3, Gemini, DeepSeek, Qwen and Mistral."}
+    },
+    {
+      "@type": "Question",
+      "name": "Which free LLM models are supported?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Popular models including Llama 3.3 70B, Google Gemini, DeepSeek, Qwen, Mistral, Cohere Command and GPT-OSS, served through providers such as Groq, Cerebras, NVIDIA NIM, OpenRouter, Google AI Studio and more."}
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DreamPrompting Free LLM API",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "description": "A free, OpenAI-compatible LLM API. Sign up for a free key, then one endpoint routes across many providers (Groq, Gemini, Llama, DeepSeek and more) with automatic failover.",
+  "url": "https://dreamprompting.com/",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}
+</script>
+
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0E1420;         /* terminal surface */
+    --ink-2: #151D2C;       /* terminal chrome */
+    --ink-line: #232E42;    /* terminal borders */
+    --phosphor: #FFB454;    /* the router's voice */
+    --ok: #3DDC97;
+    --err: #FF7B72;
+    --dim: #8B95A7;         /* muted text on ink */
+    --lit: #E8ECF3;         /* bright text on ink */
+  }
+  .font-display { font-family: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif; }
+  .font-plex    { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+  .term        { background: var(--ink); border: 1px solid var(--ink-line); }
+  .term-chrome { background: var(--ink-2); border-bottom: 1px solid var(--ink-line); }
+  .term pre, .term textarea, .term input, .term .term-body { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; }
+  .t-lit  { color: var(--lit); }
+  .t-dim  { color: var(--dim); }
+  .t-amber{ color: var(--phosphor); }
+  .t-ok   { color: var(--ok); }
+  .t-err  { color: var(--err); }
+
+  .cursor::after {
+    content: '▋'; color: var(--phosphor); margin-left: 1px;
+    animation: dp-blink 1s steps(1) infinite;
+  }
+  @keyframes dp-blink { 50% { opacity: 0; } }
+
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  }
+  .tab-btn[aria-selected="true"] { color: var(--phosphor); border-color: var(--phosphor); }
+  .tab-btn { border-bottom: 2px solid transparent; }
+  .tab-btn:focus-visible, .term button:focus-visible, .term select:focus-visible {
+    outline: 2px solid var(--phosphor); outline-offset: 2px;
+  }
+  #pg-input::placeholder { color: var(--dim); }
+  #qs-copy:hover { color: var(--phosphor); }
+  @media (prefers-reduced-motion: reduce) {
+    .cursor::after { animation: none; }
+  }
+
+  /* The hero used to be a dark stage lit by two radial glows, with the
+     headline sharing the frame with the console. That reads as a lot of
+     design before the visitor has read a word. It is now a plain white page
+     with one column: eyebrow, headline, one sentence, two buttons, and the
+     live console directly underneath as the thing you actually look at.
+
+     The console keeps its ink surface. A terminal that is not dark stops
+     reading as a terminal, and the accent then lives entirely inside it,
+     which is the point: one loud object on a quiet page. */
+  .hero-stage {
+    background: linear-gradient(165deg, #0B1017 0%, #0E1420 55%, #121A28 100%);
+  }
+
+  /* One soft weight, shared with the rest of the site, instead of a bespoke
+     phosphor halo plus a 90px drop shadow. */
+  .term-hero { box-shadow: var(--sh-lg); }
+
+  /* Primary is ink, not colour. The accent is reserved for links and focus. */
+  .btn-ink { background: rgb(var(--c-900)); color: rgb(var(--c-bg)); }
+  .btn-ink:hover { opacity: .88; }
+  .btn-line {
+    color: rgb(var(--c-900)); background: rgb(var(--c-bg));
+    border: 1px solid rgb(var(--c-300));
+  }
+  .btn-line:hover { border-color: rgb(var(--a-600)); color: rgb(var(--a-600)); }
+</style>
+
+  </head>
+  <body class="bg-gray-50 text-gray-900 min-h-screen flex flex-col antialiased">
+    <!-- Navigation -->
+    <nav class="bg-white sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-6">
+        <div class="flex items-center justify-between h-14">
+          <!-- Logo -->
+          <a href="/" class="flex items-center space-x-2 group shrink-0">
+            <div class="w-7 h-7 flex items-center justify-center">
+              <svg class="w-[22px] h-[22px] text-gray-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12H9"/><path d="M9 12C12.5 12 12.5 6 15.5 6"/><path d="M9 12h6.5"/><path d="M9 12c3.5 0 3.5 6 6.5 6"/><circle cx="18" cy="6" r="2" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="2" fill="currentColor" stroke="none"/><circle cx="18" cy="18" r="2" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <span class="font-semibold text-[17px] tracking-tight text-gray-900 hidden sm:block">DreamPrompting</span>
+          </a>
+
+          <!-- Center Nav (desktop) -->
+          <div class="hidden lg:flex items-center gap-0.5">
+
+            <a href="/chat" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium rounded-lg hover:bg-gray-100 transition">Playground</a>
+
+            <!-- Models -->
+            <div class="relative group/models">
+              <a href="/models" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium flex items-center gap-1.5 rounded-lg hover:bg-gray-100 transition">
+                Models
+                <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <div class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover/models:opacity-100 group-hover/models:visible transition-all duration-150 z-50">
+                <div class="bg-white rounded-xl shadow-lg border border-gray-200 w-52 py-1.5 overflow-hidden">
+                  <a href="/models" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">Available here</a>
+                  <a href="/all-models" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">All AI Models</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Docs -->
+            <div class="relative group/docs">
+              <a href="/api-docs" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium flex items-center gap-1.5 rounded-lg hover:bg-gray-100 transition">
+                Docs
+                <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <div class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover/docs:opacity-100 group-hover/docs:visible transition-all duration-150 z-50">
+                <div class="bg-white rounded-xl shadow-lg border border-gray-200 w-56 py-1.5 overflow-hidden">
+                  <div class="px-4 py-1.5 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Start here</div>
+                  <a href="/api-docs" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">API Docs</a>
+                  <a href="/docs/context" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">Conversation Context</a>
+                  <div class="border-t border-gray-100 my-1"></div>
+                  <div class="px-4 py-1.5 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Build with it</div>
+                  <a href="/for-agents" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">For AI Agents</a>
+                  <a href="/for-coding-agents" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">For Coding Agents</a>
+                  <a href="/dreamcode" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">dreamcode CLI</a>
+                  <a href="/for-mcp" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">For MCP</a>
+                  <a href="/skills" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition">Claude Skills</a>
+                </div>
+              </div>
+            </div>
+
+            <a href="/pricing" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium rounded-lg hover:bg-gray-100 transition">Pricing</a>
+            <!-- Tools Dropdown -->
+            <div class="relative group/tools">
+              <button class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium flex items-center gap-1.5 rounded-lg hover:bg-gray-100 transition">
+                Tools
+                <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover/tools:opacity-100 group-hover/tools:visible transition-all duration-150 z-50">
+                <div class="bg-white rounded-xl shadow-lg border border-gray-200 w-72 py-1.5 overflow-hidden">
+                  <div class="px-4 py-1.5 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Clean your code</div>
+                  <a href="/tools/watermark-remover" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">Watermark remover <span class="ml-1 align-middle text-[9px] font-bold uppercase tracking-wide bg-green-100 text-green-700 rounded px-1.5 py-0.5">New</span></span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">Strip hidden Unicode, bidi overrides and smuggled payloads</span>
+                    </span>
+                  </a>
+                  <div class="border-t border-gray-100 my-1"></div>
+                  <div class="px-4 py-1.5 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Write clearly</div>
+                  <a href="/tools/ste-checker" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">Simplified English checker <span class="ml-1 align-middle text-[9px] font-bold uppercase tracking-wide bg-green-100 text-green-700 rounded px-1.5 py-0.5">New</span></span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">Check text against ASD-STE100 and rewrite it with AI</span>
+                    </span>
+                  </a>
+                  <div class="border-t border-gray-100 my-1"></div>
+                  <div class="px-4 py-1.5 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Understand the cost</div>
+                  <a href="/tools/tokens" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">Token calculator</span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">What a request really costs, and why your language costs more</span>
+                    </span>
+                  </a>
+                  <a href="/tools/openai-api-cost-calculator" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">OpenAI API cost calculator <span class="ml-1 align-middle text-[9px] font-bold uppercase tracking-wide bg-green-100 text-green-700 rounded px-1.5 py-0.5">New</span></span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">Compare the monthly cost of every OpenAI model</span>
+                    </span>
+                  </a>
+                  <a href="/tools/text-compression-test" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">Text compression test <span class="ml-1 align-middle text-[9px] font-bold uppercase tracking-wide bg-green-100 text-green-700 rounded px-1.5 py-0.5">New</span></span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">gzip against a predictive model, and how tufazip does it</span>
+                    </span>
+                  </a>
+                  <div class="border-t border-gray-100 my-1"></div>
+                  <div class="px-4 py-1.5 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Explore maths</div>
+                  <a href="/math/collatz-conjecture" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">Collatz conjecture <span class="ml-1 align-middle text-[9px] font-bold uppercase tracking-wide bg-green-100 text-green-700 rounded px-1.5 py-0.5">New</span></span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">Type a number and see every step down to 1</span>
+                    </span>
+                  </a>
+                  <a href="/math/goldbach-conjecture" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">Goldbach conjecture <span class="ml-1 align-middle text-[9px] font-bold uppercase tracking-wide bg-green-100 text-green-700 rounded px-1.5 py-0.5">New</span></span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">Find every pair of primes that adds up to a number</span>
+                    </span>
+                  </a>
+                  <a href="/math" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span class="block font-medium">All maths demos</span>
+                  </a>
+                  <div class="border-t border-gray-100 my-1"></div>
+                  <div class="px-4 py-1.5 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Run models locally</div>
+                  <a href="/tools/vram-calculator" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">VRAM calculator</span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">How much VRAM a model needs, and what fits in mine</span>
+                    </span>
+                  </a>
+                  <a href="/tools/model-finder" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">Model finder</span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">Which open-weight model should I run</span>
+                    </span>
+                  </a>
+                  <a href="/tools/gpus" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition group/i">
+                    <span>
+                      <span class="block font-medium">GPU finder</span>
+                      <span class="block text-[11px] text-gray-400 group-hover/i:text-gray-500 leading-snug">Which GPUs can run this model</span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <a href="/blog" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium rounded-lg hover:bg-gray-100 transition">Blog</a>
+          </div>
+
+          <!-- Right side -->
+          <div class="flex items-center gap-1.5">
+            <!-- Language Selector -->
+            <div class="relative group/lang">
+              <button class="text-gray-600 hover:text-gray-900 px-2.5 py-2 rounded-lg hover:bg-gray-100 transition flex items-center gap-1" aria-label="Language">
+                <span class="text-xs font-medium uppercase tracking-wide">en</span>
+                <svg class="w-3 h-3 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="absolute right-0 top-full pt-1 opacity-0 invisible group-hover/lang:opacity-100 group-hover/lang:visible transition-all duration-150 z-50">
+                <div class="bg-white rounded-xl shadow-lg border border-gray-200 w-40 py-1.5 overflow-hidden">
+                  
+                  <a href="?lang=en" class="block px-4 py-2 text-sm text-blue-600 font-semibold bg-blue-50 transition">
+                    English
+                  </a>
+                  
+                  <a href="?lang=ja" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition">
+                    日本語
+                  </a>
+                  
+                  <a href="?lang=de" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition">
+                    Deutsch
+                  </a>
+                  
+                  <a href="?lang=fr" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition">
+                    Français
+                  </a>
+                  
+                  <a href="?lang=es" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition">
+                    Español
+                  </a>
+                  
+                  <a href="?lang=ko" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition">
+                    한국어
+                  </a>
+                  
+                  <a href="?lang=it" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition">
+                    Italiano
+                  </a>
+                  
+                  <a href="?lang=pt" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 transition">
+                    Português
+                  </a>
+                  
+                </div>
+              </div>
+            </div>
+
+            
+              <a href="/login" class="bg-gray-900 text-white hover:opacity-90 px-4 py-2 rounded-full text-sm font-medium transition whitespace-nowrap">
+                Get free API key
+              </a>
+            
+
+            <!-- Mobile menu button -->
+            <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="lg:hidden text-gray-600 hover:text-gray-900 p-2 rounded-lg hover:bg-gray-100 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-200">
+        <div class="px-4 py-3 space-y-1">
+
+          <a href="/chat" class="block px-3 py-2.5 rounded-lg bg-gray-900 text-white text-sm font-semibold text-center transition hover:opacity-90">Playground</a>
+
+          <div class="px-3 pt-4 pb-1 text-[11px] font-bold text-gray-500 uppercase tracking-wider">Models</div>
+          <a href="/models" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">Available here</a>
+          <a href="/all-models" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">All AI Models</a>
+
+          <div class="px-3 pt-4 pb-1 text-[11px] font-bold text-gray-500 uppercase tracking-wider">Docs</div>
+          <a href="/api-docs" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">API Docs</a>
+          <a href="/docs/context" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">Conversation Context</a>
+          <a href="/for-agents" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">For AI Agents</a>
+          <a href="/for-coding-agents" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">For Coding Agents</a>
+          <a href="/dreamcode" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">dreamcode CLI</a>
+          <a href="/for-mcp" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">For MCP</a>
+          <a href="/skills" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">Claude Skills</a>
+
+          <div class="px-3 pt-4 pb-1 text-[11px] font-bold text-gray-500 uppercase tracking-wider">Tools</div>
+          <div class="px-3 py-1 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Clean your code</div>
+          <a href="/tools/watermark-remover" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">Watermark remover <span class="ml-1 text-[9px] font-bold uppercase tracking-wide bg-green-100 text-green-700 rounded px-1.5 py-0.5">New</span></span>
+            <span class="block text-[11px] text-gray-400 leading-snug">Strip hidden Unicode, bidi overrides and smuggled payloads</span>
+          </a>
+          <div class="px-3 py-1 mt-1 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Write clearly</div>
+          <a href="/tools/ste-checker" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">Simplified English checker</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">Check text against ASD-STE100 and rewrite it with AI</span>
+          </a>
+          <div class="px-3 py-1 mt-1 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Understand the cost</div>
+          <a href="/tools/tokens" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">Token calculator</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">What a request really costs, and why your language costs more</span>
+          </a>
+          <a href="/tools/openai-api-cost-calculator" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">OpenAI API cost calculator</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">Compare the monthly cost of every OpenAI model</span>
+          </a>
+          <a href="/tools/text-compression-test" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">Text compression test</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">gzip against a predictive model, and how tufazip does it</span>
+          </a>
+          <div class="px-3 py-1 mt-1 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Explore maths</div>
+          <a href="/math/collatz-conjecture" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">Collatz conjecture</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">Type a number and see every step down to 1</span>
+          </a>
+          <a href="/math/goldbach-conjecture" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">Goldbach conjecture</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">Find every pair of primes that adds up to a number</span>
+          </a>
+          <a href="/math" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">All maths demos</span>
+          </a>
+          <div class="px-3 py-1 mt-1 text-[10px] font-semibold text-gray-400 uppercase tracking-wider">Run models locally</div>
+          <a href="/tools/vram-calculator" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">VRAM calculator</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">How much VRAM a model needs, and what fits in mine</span>
+          </a>
+          <a href="/tools/model-finder" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">Model finder</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">Which open-weight model should I run</span>
+          </a>
+          <a href="/tools/gpus" class="block px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+            <span class="block text-sm text-gray-700">GPU finder</span>
+            <span class="block text-[11px] text-gray-400 leading-snug">Which GPUs can run this model</span>
+          </a>
+
+          <div class="border-t border-gray-200 my-2"></div>
+          <a href="/pricing" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">Pricing</a>
+          <a href="/blog" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">Blog</a>
+          <a href="/about" class="block px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg text-sm transition">About</a>
+
+          <div class="border-t border-gray-200 my-2"></div>
+          
+          <a href="/login" class="block px-3 py-2.5 text-blue-700 hover:bg-blue-50 rounded-lg text-sm font-semibold transition">Get free API key</a>
+          
+        </div>
+      </div>
+    </nav>
+
+    <!-- Flash Messages -->
+    
+      
+    
+
+    <!-- Main Content -->
+    
+    <main class="flex-1 max-w-[1600px] mx-auto px-4 sm:px-2 lg:px-4 py-8 w-full">
+      
+
+
+
+<div class="-mx-4 sm:-mx-2 lg:-mx-4 -mt-8">
+
+<!-- ============================== HERO ============================== -->
+<!-- One dark stage. The headline sits in the light thrown by the live router
+     beside it, and the stage runs straight into the proof band below. -->
+<section class="bg-white">
+  <div class="max-w-3xl mx-auto px-4 pt-14 pb-10 sm:pt-20 sm:pb-12 text-center">
+    <p class="eyebrow text-gray-400 mb-5">Free LLM API &middot; OpenAI-compatible &middot; 28 providers</p>
+    <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.05] tracking-tight text-gray-900">
+      All the free LLMs.<br class="hidden sm:block"> One API.
+    </h1>
+    <p class="mt-5 text-base sm:text-lg leading-relaxed text-gray-600 max-w-xl mx-auto">
+      Take a free key and call Llama, Gemini, DeepSeek, Qwen and more through one OpenAI-compatible endpoint. When a provider is busy, the router fails over to the next one. Your request just answers.
+    </p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+      
+      <a href="/login" class="btn-ink inline-flex items-center justify-center h-11 px-7 text-sm font-semibold rounded-full transition">Get your free key</a>
+      
+      <a href="/api-docs" class="btn-line inline-flex items-center justify-center h-11 px-7 text-sm font-semibold rounded-full transition">Read the docs</a>
+      
+      <button type="button" id="copy-llm-prompt"
+              class="btn-line inline-flex items-center justify-center gap-2 h-11 px-7 text-sm font-semibold rounded-full transition">
+        <span id="copy-llm-prompt-label">Copy prompt for your LLM</span>
+      </button>
+    </div>
+    <p class="mt-4 text-sm text-gray-400">
+      Sign in with Google, copy your key, first request in under a minute. Or copy the prompt and let ChatGPT, Claude or Cursor wire it into your project for you.
+    </p>
+    
+    <p class="mt-3 text-sm font-semibold text-gray-700">Join 12,000+ users who already have a free key.</p>
+    
+  </div>
+
+  <div class="max-w-3xl mx-auto px-4 pb-14 sm:pb-16">
+    <!-- The router, live. Demo trace for visitors; a real terminal on your key when signed in. -->
+    <div class="term term-hero rounded-2xl overflow-hidden text-left">
+      <div class="term-chrome px-4 py-2.5 flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#FF5F57]"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-[#FEBC2E]"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-[#28C840]"></span>
+        <span class="font-plex text-[11px] t-dim ml-2 truncate">dreamprompting-router &middot; POST /api/v1/chat/completions</span>
+        
+        <span class="ml-auto font-plex text-[10px] t-amber border border-[color:var(--ink-line)] rounded px-1.5 py-0.5">demo</span>
+        
+      </div>
+
+      <div class="p-4 sm:p-5">
+        <pre id="trace" class="term-body text-[12.5px] sm:text-[13px] leading-relaxed whitespace-pre-wrap break-words min-h-[240px] m-0" aria-live="polite"></pre>
+
+        
+        <div class="mt-3 pt-3 border-t border-[color:var(--ink-line)] flex flex-wrap items-center justify-between gap-2">
+          <span class="font-plex text-[11px] t-dim">Simulated trace. Your requests run live.</span>
+          <a href="/login" class="font-plex text-[12px] font-semibold px-3 py-1.5 rounded bg-[color:var(--phosphor)] text-[color:var(--ink)] hover:opacity-90 transition">get a key &rarr;</a>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-[13px] text-gray-500">
+      <span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg> OpenAI-compatible</span>
+      <span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg> No credit card</span>
+      <span class="inline-flex items-center gap-1.5"><svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg> Automatic failover</span>
+    </div>
+  </div>
+
+  <script type="text/template" id="llm-prompt-text">Use the DreamPrompting free LLM API in this project.
+
+Base URL: https://dreamprompting.com/api/v1
+Auth header: Authorization: Bearer YOUR_API_KEY
+Get a free key at https://dreamprompting.com/login (Google sign-in, no credit card).
+
+The endpoint is OpenAI Chat Completions compatible, so point any OpenAI SDK at
+that base URL and change nothing else.
+
+Python:
+
+    from openai import OpenAI
+
+    client = OpenAI(
+        base_url="https://dreamprompting.com/api/v1",
+        api_key="YOUR_API_KEY",
+    )
+    r = client.chat.completions.create(
+        model="auto",
+        messages=[{"role": "user", "content": "Hello"}],
+    )
+    print(r.choices[0].message.content)
+
+curl:
+
+    curl https://dreamprompting.com/api/v1/chat/completions \
+      -H "Authorization: Bearer YOUR_API_KEY" \
+      -H "Content-Type: application/json" \
+      -d '{"model":"auto","messages":[{"role":"user","content":"Hello"}]}'
+
+Things worth knowing:
+
+- model "auto" picks a live provider and fails over when one is busy or rate
+  limited, so a single request does not die on one provider's bad minute.
+- Pin a model instead with "provider/model", for example
+  "groq/openai/gpt-oss-120b". The full list is at
+  https://dreamprompting.com/api/v1/models
+- Streaming works: pass "stream": true, or use the SDK's stream=True.
+- A named model answers, or you get a 503. Pass "allow_fallback": true to let
+  another model answer when the one you named is unavailable.
+- The model is told which model and provider it actually is, so asking "which
+  model are you" gives a true answer. Send "identify": false to drop that note.
+- Free tier is 100 requests per minute. There is no card and no trial clock.
+- Full documentation: https://dreamprompting.com/api-docs</script>
+</section>
+
+<!-- ============================ PROVIDER WALL ============================ -->
+<!-- A logo wall, and an honest one. The names below are the upstreams this key
+     actually reaches; the `live` flag comes from the same function the router
+     uses to build a plan, so the wall cannot advertise an integration that is
+     not wired up. Rendered as wordmarks rather than fetched brand assets: no
+     third-party image requests, nothing to go stale, and no trademark file
+     copied onto our origin. -->
+<section class="border-b border-gray-200 bg-white">
+  <div class="max-w-5xl mx-auto px-4 py-8">
+    <p class="text-center eyebrow text-gray-400">One key reaches all of these</p>
+    <div class="mt-5 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">Groq</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">Mistral</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">NVIDIA NIM</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">NVIDIA NIM Vision</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">Cohere</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">Google AI Studio</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">DreamPrompting GPU</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">OpenRouter</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">Cloudflare Workers AI</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">Cloudflare Workers AI Vision</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">Hugging Face</span>
+      
+      <span class="font-display text-[15px] sm:text-base font-semibold tracking-tight text-gray-400 hover:text-gray-900 transition-colors">ch.at</span>
+      
+    </div>
+    <p class="mt-5 text-center text-[12px] text-gray-400">
+      13 of 28 configured providers are serving traffic right now. The router moves between them per request.
+    </p>
+  </div>
+</section>
+
+<!-- ============================== PROOF BAND ============================== -->
+<section class="bg-gray-50 border-y border-gray-200">
+  <div class="max-w-5xl mx-auto px-4 py-10">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="font-display text-3xl md:text-4xl font-semibold tracking-tight text-gray-900">28</p>
+        <p class="mt-1.5 text-[13px] leading-snug text-gray-500">upstream providers behind one endpoint</p>
+      </div>
+      <div>
+        <p class="font-display text-3xl md:text-4xl font-semibold tracking-tight text-gray-900">13</p>
+        <p class="mt-1.5 text-[13px] leading-snug text-gray-500">providers live and serving right now</p>
+      </div>
+      <div>
+        
+        <p class="font-display text-3xl md:text-4xl font-semibold tracking-tight text-gray-900">1,137,925</p>
+        <p class="mt-1.5 text-[13px] leading-snug text-gray-500">requests served through the router</p>
+        
+      </div>
+      <div>
+        <p class="font-display text-3xl md:text-4xl font-semibold tracking-tight text-gray-900">$0</p>
+        <p class="mt-1.5 text-[13px] leading-snug text-gray-500">per request, per key, per month</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ BUILT WITH ============================ -->
+<!-- The applications actually running on the gateway. Every one holds a named
+     API key, and built_with_apps() drops any whose key has been revoked, so the
+     row cannot outlive the thing it claims. Marks are one uniform monochrome
+     set rather than each site's favicon: those are a designed SVG, a blue
+     camera, a serif letter and an emoji, and at this size the mix reads as a
+     broken page rather than as a wall of logos. -->
+
+<section class="border-b border-gray-200 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <p class="text-center eyebrow text-gray-400">Built with DreamPrompting</p>
+
+    
+    <div class="mt-6 flex flex-wrap justify-center gap-x-2 gap-y-2">
+      
+      <a href="https://medstatus.co.ke" target="_blank"
+         rel="noopener"
+         class="group flex items-center gap-2 px-2 py-2 rounded-xl text-gray-400 hover:text-gray-900 hover:bg-white transition-colors"
+         title="Verify and source medicines across Africa">
+        
+          <svg class="w-[22px] h-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="9" width="19" height="6" rx="3"/><path d="M12 9v6"/></svg>
+        
+        <span class="font-display text-[13.5px] font-semibold tracking-tight whitespace-nowrap">MedStatus</span>
+      </a>
+      
+      <a href="https://ytbvc.com" target="_blank"
+         rel="noopener"
+         class="group flex items-center gap-2 px-2 py-2 rounded-xl text-gray-400 hover:text-gray-900 hover:bg-white transition-colors"
+         title="YouTube earnings estimator">
+        
+          <svg class="w-[22px] h-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3.5"/><path d="M10.5 9.2l4.2 2.8-4.2 2.8z"/></svg>
+        
+        <span class="font-display text-[13.5px] font-semibold tracking-tight whitespace-nowrap">YTBVC</span>
+      </a>
+      
+      <a href="https://andika.co.ke" target="_blank"
+         rel="noopener"
+         class="group flex items-center gap-2 px-2 py-2 rounded-xl text-gray-400 hover:text-gray-900 hover:bg-white transition-colors"
+         title="AI content pipeline">
+        
+          <svg class="w-[22px] h-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l3.8-1L17 9.8a2.05 2.05 0 0 0-2.9-2.9L4.9 16.2z"/><path d="M13.9 8l2.9 2.9"/></svg>
+        
+        <span class="font-display text-[13.5px] font-semibold tracking-tight whitespace-nowrap">Andika</span>
+      </a>
+      
+      <a href="https://tutorbee.co.ke" target="_blank"
+         rel="noopener"
+         class="group flex items-center gap-2 px-2 py-2 rounded-xl text-gray-400 hover:text-gray-900 hover:bg-white transition-colors"
+         title="Find a tutor in Kenya">
+        
+          <svg class="w-[22px] h-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l7.6 4.4v8.8L12 20.4l-7.6-4.4V7.2z"/><path d="M12 8.6v6.8"/><path d="M9 10.4h6"/></svg>
+        
+        <span class="font-display text-[13.5px] font-semibold tracking-tight whitespace-nowrap">TutorBee</span>
+      </a>
+      
+      <a href="https://dashcamskenya.co.ke" target="_blank"
+         rel="noopener"
+         class="group flex items-center gap-2 px-2 py-2 rounded-xl text-gray-400 hover:text-gray-900 hover:bg-white transition-colors"
+         title="Dash cams, priced and compared">
+        
+          <svg class="w-[22px] h-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="3"/><circle cx="12" cy="12.5" r="3.2"/><path d="M17.8 10h.01"/></svg>
+        
+        <span class="font-display text-[13.5px] font-semibold tracking-tight whitespace-nowrap">Dashcams Kenya</span>
+      </a>
+      
+      <a href="https://totostory.co.ke" target="_blank"
+         rel="noopener"
+         class="group flex items-center gap-2 px-2 py-2 rounded-xl text-gray-400 hover:text-gray-900 hover:bg-white transition-colors"
+         title="Personalised baby books">
+        
+          <svg class="w-[22px] h-[22px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 5.4A2.4 2.4 0 0 1 5.9 3H11v16.4H5.9a2.4 2.4 0 0 0-2.4 2.4z"/>
+  <path d="M20.5 5.4A2.4 2.4 0 0 0 18.1 3H13v16.4h5.1a2.4 2.4 0 0 1 2.4 2.4z"/></svg>
+        
+        <span class="font-display text-[13.5px] font-semibold tracking-tight whitespace-nowrap">TotoStory</span>
+      </a>
+      
+    </div>
+
+    <p class="mt-6 text-center text-[12px] text-gray-400">
+      Products running on this API in production.
+    </p>
+    <p class="mt-3 text-center">
+      <a href="/showcase/apply"
+         class="inline-flex items-center gap-1.5 rounded-full border border-gray-300 bg-white px-3.5 py-1.5
+                text-[12.5px] font-semibold text-gray-700 hover:border-gray-900 hover:text-gray-900 transition-colors">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        Get your app featured
+      </a>
+    </p>
+  </div>
+</section>
+
+
+<div class="max-w-6xl mx-auto px-4 pt-6 pb-4">
+
+  
+
+
+  <!-- ============================ QUICKSTART ============================ -->
+  <section id="quickstart" class="mb-20">
+    <p class="eyebrow text-gray-400 mb-2">Quickstart</p>
+    <h2 class="font-display font-bold text-gray-900 text-3xl mb-3">Point your SDK here.</h2>
+    <p class="text-gray-600 mb-5 max-w-2xl">Anything that speaks the OpenAI Chat Completions API works. Set the
+      <code class="text-pink-600">base_url</code>, paste your key, done.
+      <a href="/account" class="text-blue-600 underline">Get a key &rarr;</a></p>
+
+    <div class="term rounded-xl overflow-hidden">
+      <div class="term-chrome px-4 pt-2 flex items-end gap-4" role="tablist" aria-label="Quickstart language">
+        <button class="tab-btn font-plex text-[12px] t-dim pb-2 px-1" role="tab" aria-selected="true" data-tab="curl">curl</button>
+        <button class="tab-btn font-plex text-[12px] t-dim pb-2 px-1" role="tab" aria-selected="false" data-tab="python">python</button>
+        <button class="tab-btn font-plex text-[12px] t-dim pb-2 px-1" role="tab" aria-selected="false" data-tab="js">javascript</button>
+        <button id="qs-copy" class="ml-auto font-plex text-[11px] t-dim pb-2 px-1 transition-colors">copy</button>
+      </div>
+
+      <div id="qs-curl" role="tabpanel" class="qs-panel">
+<pre class="p-4 sm:p-5 text-[12.5px] sm:text-[13px] leading-relaxed overflow-x-auto t-lit m-0"><code>curl https://dreamprompting.com/api/v1/chat/completions \
+  -H <span class="t-amber">"Authorization: Bearer YOUR_API_KEY"</span> \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": <span class="t-ok">"auto"</span>,
+    "messages": [{"role":"user","content":"Hello!"}]
+  }'</code></pre>
+      </div>
+      <div id="qs-python" role="tabpanel" class="qs-panel" hidden>
+<pre class="p-4 sm:p-5 text-[12.5px] sm:text-[13px] leading-relaxed overflow-x-auto t-lit m-0"><code>from openai import OpenAI
+
+client = OpenAI(
+    base_url=<span class="t-ok">"https://dreamprompting.com/api/v1"</span>,
+    api_key=<span class="t-amber">"YOUR_API_KEY"</span>,
+)
+r = client.chat.completions.create(
+    model="auto",
+    messages=[{"role": "user", "content": "Hi"}],
+)
+print(r.choices[0].message.content)</code></pre>
+      </div>
+      <div id="qs-js" role="tabpanel" class="qs-panel" hidden>
+<pre class="p-4 sm:p-5 text-[12.5px] sm:text-[13px] leading-relaxed overflow-x-auto t-lit m-0"><code>const r = await fetch("https://dreamprompting.com/api/v1/chat/completions", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    <span class="t-amber">"Authorization": "Bearer YOUR_API_KEY"</span>,
+  },
+  body: JSON.stringify({
+    model: <span class="t-ok">"auto"</span>,
+    messages: [{ role: "user", content: "Hi" }],
+  }),
+});
+const d = await r.json();
+console.log(d.choices[0].message.content);</code></pre>
+      </div>
+    </div>
+
+    <p class="mt-4 text-sm text-gray-500">Pin a model with <code class="text-pink-600">"model": "groq/openai/gpt-oss-120b"</code>, or use <code class="text-pink-600">"auto"</code> to let the router pick and fail over. Streaming works: pass <code class="text-pink-600">"stream": true</code> or the SDK's <code class="text-pink-600">stream=True</code>. List everything at <a class="text-blue-600 underline" href="/api/v1/models">/api/v1/models</a>.</p>
+  </section>
+
+  <!-- =========================== ROUTE TABLE =========================== -->
+  
+  
+  <section class="mb-20">
+    <p class="eyebrow text-gray-400 mb-2">Routing</p>
+    <h2 class="font-display font-bold text-gray-900 text-3xl mb-3">The route table</h2>
+    <p class="text-gray-600 mb-5 max-w-2xl">Requests try live providers in order and fail over on errors or rate limits.
+      Free tiers first, trial credits next, keyless ch.at as the always-on last resort.</p>
+
+    <div class="rounded-xl border border-gray-200 bg-white overflow-x-auto">
+      <table class="w-full text-sm min-w-[560px]">
+        <thead>
+          <tr class="text-left text-gray-400 border-b border-gray-100 font-plex text-[11px] uppercase tracking-wider">
+            <th class="px-4 py-3 font-medium">Provider</th>
+            <th class="px-4 py-3 font-medium">Status</th>
+            <th class="px-4 py-3 font-medium hidden sm:table-cell">Tier</th>
+            <th class="px-4 py-3 font-medium">Default models</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-50">
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Groq</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">openai/gpt-oss-120b · openai/gpt-oss-20b · qwen/qwen3.6-27b · groq/compound-mini</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Mistral (La Plateforme)</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">mistral-small-latest · open-mistral-nemo · mistral-large-latest</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">NVIDIA NIM</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">nvidia/nemotron-3-super-120b-a12b · nvidia/nemotron-3-nano-30b-a3b</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">NVIDIA NIM Vision</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">meta/llama-3.2-11b-vision-instruct</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Cohere</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">command-r-08-2024 · command-r-plus-08-2024 · command-a-03-2025</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Google AI Studio (Gemini)</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">gemini-3.1-flash-lite · gemini-2.5-flash</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">DreamPrompting GPU (self-hosted)</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">keyless</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">qwen3.5-4b · qwen3.5-4b-uncensored</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">OpenRouter (Ox Alpha preview)</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">stealth/ox-alpha</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">OpenRouter</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">nvidia/nemotron-3-ultra-550b-a55b:free · google/gemma-4-31b-it:free · nvidia/nemotron-3.5-lightning:free · google/gemma-4-26b-a4b-it:free</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Cloudflare Workers AI</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">@cf/meta/llama-3.3-70b-instruct-fp8-fast · @cf/ibm-granite/granite-4.0-h-micro · @cf/nvidia/nemotron-3-120b-a12b · @cf/openai/gpt-oss-120b</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Cloudflare Workers AI Vision</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">@cf/meta/llama-4-scout-17b-16e-instruct</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Hugging Face</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">meta-llama/Llama-3.3-70B-Instruct · Qwen/Qwen2.5-72B-Instruct</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">Mistral (Codestral)</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">free</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">codestral-latest</td>
+          </tr>
+          
+          <tr>
+            <td class="px-4 py-3 font-semibold text-gray-900 whitespace-nowrap">ch.at</td>
+            <td class="px-4 py-3 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-green-700 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>live</span></td>
+            <td class="px-4 py-3 hidden sm:table-cell text-gray-500 font-plex text-[12px]">keyless</td>
+            <td class="px-4 py-3 font-plex text-[12px] text-gray-500 truncate max-w-[280px]">ch.at</td>
+          </tr>
+          
+        </tbody>
+      </table>
+      <details class="border-t border-gray-100">
+        <summary class="px-4 py-3 text-sm text-gray-500 cursor-pointer hover:text-gray-700 select-none">
+          + 14 more providers being enabled
+        </summary>
+        <!-- Own scroll container: this table sets a 560px minimum width, and
+             unlike the one above it is not inside the outer overflow-x-auto
+             wrapper, so on a narrow screen it would widen the whole page. -->
+        <div class="overflow-x-auto">
+        <table class="w-full text-sm min-w-[560px]">
+          <tbody class="divide-y divide-gray-50">
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Cerebras</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">free</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">gpt-oss-120b · zai-glm-4.7 · gemma-4-31b</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">GitHub Models</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">free</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">openai/gpt-4o-mini · meta/Llama-3.3-70B-Instruct · deepseek/DeepSeek-V3-0324</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Vercel AI Gateway</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">free</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">openai/gpt-4o-mini · meta/llama-3.3-70b</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Scaleway</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">llama-3.3-70b-instruct · mistral-small-3.2-24b-instruct-2506</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">SambaNova Cloud</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">Meta-Llama-3.3-70B-Instruct · DeepSeek-V3.2 · gemma-4-31B-it</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Hyperbolic</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">meta-llama/Llama-3.3-70B-Instruct · deepseek-ai/DeepSeek-V3</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Fireworks</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">accounts/fireworks/models/llama-v3p3-70b-instruct</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Nebius</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">meta-llama/Llama-3.3-70B-Instruct · Qwen/Qwen2.5-72B-Instruct</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Novita</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">meta-llama/llama-3.3-70b-instruct · deepseek/deepseek_v3</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Together AI</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">meta-llama/Llama-3.3-70B-Instruct-Turbo</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">DeepInfra</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">meta-llama/Llama-3.3-70B-Instruct · Qwen/Qwen2.5-72B-Instruct</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Alibaba (Qwen)</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">qwen-plus · qwen2.5-72b-instruct</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">Upstage (Solar)</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">solar-pro2 · solar-mini</td>
+            </tr>
+            
+            <tr>
+              <td class="px-4 py-2.5 text-gray-700 whitespace-nowrap">AI21 (Jamba)</td>
+              <td class="px-4 py-2.5 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 text-amber-600 font-plex text-[12px]"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>soon</span></td>
+              <td class="px-4 py-2.5 hidden sm:table-cell text-gray-400 font-plex text-[12px]">trial</td>
+              <td class="px-4 py-2.5 font-plex text-[12px] text-gray-400 truncate max-w-[280px]">jamba-large · jamba-mini</td>
+            </tr>
+            
+          </tbody>
+        </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ======================= POPULAR MODELS (SEO) ======================= -->
+  <section class="mb-20">
+    <p class="eyebrow text-gray-400 mb-2">Models</p>
+    <h2 class="font-display font-bold text-gray-900 text-3xl mb-3">Popular models at $0</h2>
+    <p class="text-gray-600 max-w-3xl mb-6">
+      DreamPrompting is a free, OpenAI-compatible LLM API and a drop-in free alternative to the ChatGPT and OpenAI API. Because it speaks the standard chat completions format, you can call popular open and GPT-class models for free: chat, coding, summarization, extraction and content generation, all from one endpoint with one free key.
+    </p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      <div class="rounded-xl border border-gray-200 bg-white p-4">
+        <h3 class="font-semibold text-gray-900">Free ChatGPT / GPT alternative</h3>
+        <p class="text-sm text-gray-500 mt-1">GPT-class and GPT-OSS models through an OpenAI-compatible endpoint. Swap one base URL, keep your code.</p>
+        <p class="font-plex text-[11px] text-gray-400 mt-2 truncate">openai/gpt-oss-120b</p>
+      </div>
+      <div class="rounded-xl border border-gray-200 bg-white p-4">
+        <h3 class="font-semibold text-gray-900">Free Llama 3.3 API</h3>
+        <p class="text-sm text-gray-500 mt-1">Meta Llama 3.3 70B and Llama 3.1, served through NVIDIA NIM and Cloudflare Workers AI.</p>
+        <p class="font-plex text-[11px] text-gray-400 mt-2 truncate">nvidia/meta/llama-3.3-70b-instruct</p>
+      </div>
+      <div class="rounded-xl border border-gray-200 bg-white p-4">
+        <h3 class="font-semibold text-gray-900">Free Gemini API</h3>
+        <p class="text-sm text-gray-500 mt-1">Google Gemini Flash and Gemma through the free Google AI Studio tier, with thinking control.</p>
+        <p class="font-plex text-[11px] text-gray-400 mt-2 truncate">google/gemini-3.1-flash-lite</p>
+      </div>
+      <div class="rounded-xl border border-gray-200 bg-white p-4">
+        <h3 class="font-semibold text-gray-900">Free DeepSeek API</h3>
+        <p class="text-sm text-gray-500 mt-1">DeepSeek V3 and reasoning models for coding and complex tasks, at no cost.</p>
+        <p class="font-plex text-[11px] text-gray-400 mt-2 truncate">nvidia/deepseek-ai/deepseek-v4-pro</p>
+      </div>
+      <div class="rounded-xl border border-gray-200 bg-white p-4">
+        <h3 class="font-semibold text-gray-900">Free Qwen &amp; Mistral API</h3>
+        <p class="text-sm text-gray-500 mt-1">Qwen 2.5, Mistral and Codestral for multilingual chat and code generation.</p>
+        <p class="font-plex text-[11px] text-gray-400 mt-2 truncate">mistral-small-latest &middot; qwen2.5-72b</p>
+      </div>
+      <div class="rounded-xl border border-gray-200 bg-white p-4">
+        <h3 class="font-semibold text-gray-900">One key, automatic failover</h3>
+        <p class="text-sm text-gray-500 mt-1">If a provider is busy or rate-limited, the router moves to the next. Your app keeps working.</p>
+        <p class="font-plex text-[11px] text-gray-400 mt-2 truncate">"model": "auto"</p>
+      </div>
+    </div>
+    <p class="mt-4 text-sm text-gray-500">Browse and test everything on the <a href="/models" class="text-blue-600 underline">models page</a>, or see <a href="/all-models" class="text-blue-600 underline">every AI model ever released</a>.</p>
+  </section>
+
+  <!-- ===================== CLAUDE MARKING ANNOUNCEMENT ===================== -->
+  <!-- Runs above the tool because it is the live question people are arriving
+       with. It deliberately answers it straight, including the half that costs
+       us the click: the text watermark Anthropic describes is not something a
+       character scrubber can touch, and saying otherwise would sell a promise
+       the product cannot keep. -->
+  <section class="mb-12">
+    <div class="rounded-2xl border border-gray-200 bg-white overflow-hidden">
+      <div class="px-6 pt-6 pb-5 border-b border-gray-100">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="text-[10px] font-bold uppercase tracking-wider bg-gray-900 text-white rounded px-2 py-1">Announced</span>
+          <span class="text-xs text-gray-500">Anthropic, August 2026</span>
+        </div>
+        <h2 class="font-display font-bold text-gray-900 text-2xl sm:text-3xl mb-3">
+      Claude now marks its AI-generated content
+    </h2>
+        <p class="text-gray-600 mb-3">
+      Anthropic has started embedding an imperceptible watermark into text Claude generates, and attaching signed C2PA provenance metadata to files such as .svg, .png and .jpg. It applies everywhere Claude is used, including the API and Claude Code. Models launched in the EU on or after 2 August 2026 support it at launch, and existing models are described as in progress.
+    </p>
+        <p class="text-sm text-gray-500">
+          Source:
+          <a href="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content"
+             target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">
+            How Claude marks AI-generated content
+          </a>
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2">
+        <div class="p-6 border-b md:border-b-0 md:border-r border-gray-100">
+          <p class="text-xs font-bold uppercase tracking-wider text-green-700 mb-2">What our API does remove</p>
+          <ul class="text-sm text-gray-700 space-y-1.5 list-disc list-inside">
+            <li>Zero-width characters and joiners</li>
+            <li>Bidirectional overrides (CVE-2021-42574)</li>
+            <li>Unicode tag payloads, decoded back to ASCII</li>
+            <li>No-break and other exotic whitespace</li>
+            <li>Variation selectors, soft hyphens, BOMs</li>
+          </ul>
+          <p class="text-xs text-gray-500 mt-3">
+      Every removal reported by codepoint and line, on output from any model.
+    </p>
+        </div>
+        <div class="p-6 bg-amber-50">
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-800 mb-2">What it does not remove</p>
+          <p class="text-sm text-gray-700 mb-2">
+            <strong>Claude's text watermark.</strong> Anthropic does not publish the algorithm, but the behaviour it describes, surviving copy and paste while fading when text is heavily edited, paraphrased or translated, is characteristic of a token-level scheme rather than hidden characters.
+          </p>
+          <p class="text-sm text-gray-700 mb-2">
+      Nothing is inserted, so nothing can be deleted. Our scanner will report a file as clean and the mark will still be there. The same is true of C2PA metadata on images, which this tool does not touch at all.
+    </p>
+          <p class="text-sm text-gray-700">
+      We would rather tell you that here than take the signup.
+    </p>
+        </div>
+      </div>
+
+      <!-- The CTA has to pivot rather than push: the panel above just ruled out
+           the thing a visitor arrived wanting, so promising it again here would
+           undo the only reason they trust the page. What is left is still worth
+           a click, and it is the part we can actually show them. -->
+      <div class="px-6 py-5 border-t border-gray-100 bg-gray-50 flex flex-col sm:flex-row sm:items-center gap-4">
+        <div class="flex-1">
+          <p class="font-bold text-gray-900 mb-0.5">There is still plenty worth catching</p>
+          <p class="text-sm text-gray-600">
+      Paste a file and see the zero-width characters, bidirectional overrides and smuggled tag payloads that really are in it, each one reported by codepoint and line. Free, and it works on output from any model.
+    </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a href="/tools/watermark-remover"
+             class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2.5 rounded-lg shadow-sm transition whitespace-nowrap">
+            Scan your code free
+          </a>
+          <a href="/tools/watermark-remover/claude"
+             class="text-sm font-semibold text-blue-600 hover:underline whitespace-nowrap">
+            What this means for Claude code &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= WATERMARK REMOVER ========================= -->
+  <!-- Placed above the calculators because it is the only tool here that finds
+       a security problem rather than explaining a cost. The measured figure
+       leads: it is the opposite of the scare framing this category usually
+       gets, and it is ours. -->
+  <section class="mb-20">
+    <p class="eyebrow text-gray-400 mb-2">Free tool, sign in to scan</p>
+    <h2 class="font-display font-bold text-gray-900 text-3xl mb-3">See what is hiding in your code</h2>
+    <p class="text-gray-600 max-w-3xl mb-6">
+      Zero-width characters, bidirectional overrides that make source display in one order and compile in another, and Unicode tag characters carrying a payload that renders as nothing. Every removal is reported by codepoint and line, so you can check the change instead of trusting it.
+    </p>
+
+    <a href="/tools/watermark-remover" class="group block rounded-2xl overflow-hidden mb-4 hero-stage" style="border:1px solid var(--ink-line);">
+      <div class="p-6 sm:p-8 grid md:grid-cols-5 gap-6 items-center">
+        <div class="md:col-span-3">
+          <p class="eyebrow t-amber mb-2">Watermark remover</p>
+          <h3 class="font-display font-bold text-2xl sm:text-3xl t-lit group-hover:text-[color:var(--phosphor)] transition-colors">
+      Works with every model
+    </h3>
+          <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color:#AAB4C4;">
+      The scan reads characters, not providers, so ChatGPT, Claude, Gemini, Copilot and anything after them go through one pass with nothing to configure. Smuggled Unicode tag payloads are decoded back to readable ASCII rather than merely counted.
+    </p>
+          <span class="inline-block mt-4 font-plex text-[13px] font-semibold t-amber">Scan your code &rarr;</span>
+        </div>
+        <div class="md:col-span-2">
+          <div class="rounded-xl p-4" style="background:var(--ink-2);border:1px solid var(--ink-line);">
+            <p class="font-plex text-[11px] t-dim mb-2">We measured it, 2026-08-12</p>
+            <div class="flex items-baseline justify-between mb-1">
+              <span class="font-plex text-[11px] t-dim">code-generation calls</span>
+              <span class="font-display text-2xl font-extrabold t-lit">68</span>
+            </div>
+            <div class="flex items-baseline justify-between mb-1">
+              <span class="font-plex text-[11px] t-dim">model targets</span>
+              <span class="font-display text-2xl font-extrabold t-lit">17</span>
+            </div>
+            <div class="flex items-baseline justify-between">
+              <span class="font-plex text-[11px] t-dim">held a hidden character</span>
+              <span class="font-display text-2xl font-extrabold t-ok">0</span>
+            </div>
+            <p class="font-plex text-[11px] t-dim mt-3">
+      Raw model output is clean. The characters get added by the path your code travels, which is usually a browser.
+    </p>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <div class="flex flex-wrap gap-2">
+      
+      <a href="/tools/watermark-remover/chatgpt" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">ChatGPT</a>
+      
+      <a href="/tools/watermark-remover/claude" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">Claude</a>
+      
+      <a href="/tools/watermark-remover/gemini" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">Gemini</a>
+      
+      <a href="/tools/watermark-remover/grok" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">Grok</a>
+      
+      <a href="/tools/watermark-remover/github-copilot" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">GitHub Copilot</a>
+      
+      <a href="/tools/watermark-remover/cursor" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">Cursor</a>
+      
+      <a href="/tools/watermark-remover/deepseek" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">DeepSeek</a>
+      
+      <a href="/tools/watermark-remover/qwen" class="text-sm text-gray-700 bg-gray-100 hover:bg-blue-50 hover:text-blue-700 rounded-lg px-3 py-2 transition">Qwen</a>
+      
+      <a href="/tools/watermark-remover" class="text-sm font-semibold text-blue-600 hover:underline rounded-lg px-3 py-2">All guides &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ========================= TOOLS (featured) ========================= -->
+  <section class="mb-20">
+    <p class="eyebrow text-gray-400 mb-2">Free tools, no signup</p>
+    <h2 class="font-display font-bold text-gray-900 text-3xl mb-3">Work out the cost before you pay it</h2>
+    <p class="text-gray-600 max-w-3xl mb-6">
+      Four calculators built on real data, not rules of thumb: a live BPE tokenizer, plus architecture figures for 63 open-weight models and 34 cards. Nothing to install, no account needed.
+    </p>
+
+    <!-- Featured card. Carries the hero's ink treatment so the page keeps one
+         visual voice instead of resetting to plain cards. -->
+    <a href="/tools/tokens" class="group block rounded-2xl overflow-hidden mb-4 hero-stage" style="border:1px solid var(--ink-line);">
+      <div class="p-6 sm:p-8 grid md:grid-cols-5 gap-6 items-center">
+        <div class="md:col-span-3">
+          <p class="eyebrow t-amber mb-2">Token calculator</p>
+          <h3 class="font-display font-bold text-2xl sm:text-3xl t-lit group-hover:text-[color:var(--phosphor)] transition-colors">
+      What a request really costs
+    </h3>
+          <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color:#AAB4C4;">
+      Paste any text and watch it split into real tokens. See why output costs about five times input, why turn 20 of a conversation costs three times turn 1, and why the same sentence costs nearly double in Swahili.
+    </p>
+          <span class="inline-block mt-4 font-plex text-[13px] font-semibold t-amber">Tokenize something &rarr;</span>
+        </div>
+        
+        <div class="md:col-span-2">
+          <div class="rounded-xl p-4" style="background:var(--ink-2);border:1px solid var(--ink-line);">
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="font-plex text-[11px] t-dim">English</span>
+              <span class="font-display text-2xl font-extrabold t-ok">8</span>
+            </div>
+            <div class="h-1.5 rounded-full mb-4" style="background:var(--ok);width:53%;"></div>
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="font-plex text-[11px] t-dim">Swahili</span>
+              <span class="font-display text-2xl font-extrabold t-err">15</span>
+            </div>
+            <div class="h-1.5 rounded-full" style="background:var(--err);width:100%;"></div>
+            <p class="font-plex text-[11px] t-dim mt-3">Same sentence, same meaning. 1.9x the tokens.</p>
+          </div>
+        </div>
+        
+      </div>
+    </a>
+
+    <p class="eyebrow text-gray-400 mb-3">Or run it on your own GPU</p>
+    <div class="grid md:grid-cols-3 gap-4">
+      <a href="/tools/vram-calculator" class="group rounded-2xl border border-gray-200 bg-white p-6 hover:border-blue-400 hover:shadow-md transition flex flex-col">
+        <div class="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-gray-900 text-lg group-hover:text-blue-700">VRAM calculator</h3>
+        <p class="text-sm text-gray-600 mt-1.5 flex-1">
+      How much VRAM does this model need, and what fits in mine? Weights, KV cache and runtime overhead broken out, with a slider you drag to your card's capacity.
+    </p>
+        <span class="text-sm font-semibold text-blue-600 mt-4">Size a model &rarr;</span>
+      </a>
+
+      <a href="/tools/model-finder" class="group rounded-2xl border border-gray-200 bg-white p-6 hover:border-blue-400 hover:shadow-md transition flex flex-col">
+        <div class="w-11 h-11 rounded-xl bg-emerald-50 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-gray-900 text-lg group-hover:text-blue-700">Model finder</h3>
+        <p class="text-sm text-gray-600 mt-1.5 flex-1">
+          Which open-weight model should I run? Search 63 models by size, license, capability, context length and the memory they genuinely require.
+        </p>
+        <span class="text-sm font-semibold text-blue-600 mt-4">Find a model &rarr;</span>
+      </a>
+
+      <a href="/tools/gpus" class="group rounded-2xl border border-gray-200 bg-white p-6 hover:border-blue-400 hover:shadow-md transition flex flex-col">
+        <div class="w-11 h-11 rounded-xl bg-amber-50 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-gray-900 text-lg group-hover:text-blue-700">GPU finder</h3>
+        <p class="text-sm text-gray-600 mt-1.5 flex-1">
+          Which GPUs can run this model? Every one of 34 cards ranked by fit, with estimated tokens per second and rough price, from a free Colab T4 up to an 8x H100 node.
+        </p>
+        <span class="text-sm font-semibold text-blue-600 mt-4">Compare cards &rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================================ FAQ ================================ -->
+  <section class="mb-20 max-w-3xl">
+    <p class="eyebrow text-gray-400 mb-2">FAQ</p>
+    <h2 class="font-display font-bold text-gray-900 text-3xl mb-5">Questions</h2>
+    <div class="space-y-3">
+      <details class="rounded-xl border border-gray-200 bg-white p-4">
+        <summary class="font-semibold text-gray-900 cursor-pointer">Is there a truly free LLM API?</summary>
+        <p class="text-sm text-gray-600 mt-2">Yes. DreamPrompting is free to start with no credit card. Create a free account, get an API key, and it routes your request across the free tiers of many providers, returning a standard OpenAI-style chat completion.</p>
+      </details>
+      <details class="rounded-xl border border-gray-200 bg-white p-4">
+        <summary class="font-semibold text-gray-900 cursor-pointer">Can I use this as a free ChatGPT or GPT API alternative?</summary>
+        <p class="text-sm text-gray-600 mt-2">Yes. The endpoint is OpenAI-compatible, so it is a drop-in free alternative to the ChatGPT and OpenAI API. Point the OpenAI SDK at our base URL to reach GPT-class and open models like Llama 3.3, Gemini, DeepSeek, Qwen and Mistral.</p>
+      </details>
+      <details class="rounded-xl border border-gray-200 bg-white p-4">
+        <summary class="font-semibold text-gray-900 cursor-pointer">Which free LLM models are supported?</summary>
+        <p class="text-sm text-gray-600 mt-2">Popular models including Llama 3.3 70B, Google Gemini, DeepSeek, Qwen, Mistral, Cohere Command and GPT-OSS, served through Groq, Cerebras, NVIDIA NIM, OpenRouter, Google AI Studio and more.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============================== GUIDES ============================== -->
+  <section class="mb-16">
+    <div class="flex items-baseline justify-between mb-5">
+      <div>
+        <p class="eyebrow text-gray-400 mb-2">Guides</p>
+        <h2 class="font-display font-bold text-gray-900 text-3xl">Go deeper</h2>
+      </div>
+      <a href="/blog" class="text-sm text-blue-600 font-semibold hover:underline whitespace-nowrap">All guides &rarr;</a>
+    </div>
+    
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-3">
+      
+      <a href="/blog/our-own-gpu-qwen" class="group rounded-xl border border-blue-200 bg-blue-50/50 p-4 hover:border-blue-400 hover:shadow-sm transition">
+        <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">New</span>
+        <span class="block text-sm font-semibold text-gray-900 group-hover:text-blue-700 mt-1">We Put Our Own GPU Behind the Free API: Qwen3.5-4B on an RTX 3050</span>
+      </a>
+      
+      <a href="/blog/qwen-uncensored-api" class="group rounded-xl border border-blue-200 bg-blue-50/50 p-4 hover:border-blue-400 hover:shadow-sm transition">
+        <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">New</span>
+        <span class="block text-sm font-semibold text-gray-900 group-hover:text-blue-700 mt-1">An Uncensored Qwen API, With Rules: Qwen3.5-4B Uncensored</span>
+      </a>
+      
+      <a href="/blog/nsa-post-quantum-advisory" class="group rounded-xl border border-blue-200 bg-blue-50/50 p-4 hover:border-blue-400 hover:shadow-sm transition">
+        <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">New</span>
+        <span class="block text-sm font-semibold text-gray-900 group-hover:text-blue-700 mt-1">The NSA Post-Quantum Advisory: What It Means for AI API Traffic</span>
+      </a>
+      
+    </div>
+    
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      <a href="/blog/best-free-llm-api-2026" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">The Best Free LLM API in 2026</span></a>
+      <a href="/blog/free-chatgpt-api-alternative" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">Free ChatGPT API Alternative</span></a>
+      <a href="/blog/free-gemini-api" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">Use the Gemini API for Free</span></a>
+      <a href="/blog/free-llama-api" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">Free Llama 3.3 70B API</span></a>
+      <a href="/blog/free-llm-apis-compared-2026" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">24 Free LLM APIs Compared</span></a>
+      <a href="/blog/free-llm-api-python" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">Call a Free LLM API in Python</span></a>
+      <a href="/blog/free-llm-api-nodejs" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">Call a Free LLM API in Node.js</span></a>
+      <a href="/blog/free-llm-api-n8n" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">A Free LLM API for n8n Workflows</span></a>
+      <a href="/blog/openrouter-free-alternative" class="group rounded-xl border border-gray-200 bg-white p-4 hover:border-blue-300 hover:shadow-sm transition"><span class="text-sm font-semibold text-gray-900 group-hover:text-blue-700">An OpenRouter Free Alternative</span></a>
+    </div>
+  </section>
+
+
+</div>
+</div>
+
+<script>
+  // Copy the integration prompt. Uses the async clipboard API where it is
+  // available and falls back to a hidden textarea, because the modern one is
+  // unavailable on plain http, which is exactly how someone previewing a
+  // local build would hit this.
+  (function () {
+    var btn = document.getElementById('copy-llm-prompt');
+    var holder = document.getElementById('llm-prompt-text');
+    if (!btn || !holder) return;
+    var label = document.getElementById('copy-llm-prompt-label');
+    var original = label.textContent;
+    var timer = null;
+
+    function legacyCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function done(ok) {
+      label.textContent = ok ? 'Copied, now paste it' : 'Press Ctrl+C to copy';
+      clearTimeout(timer);
+      timer = setTimeout(function () { label.textContent = original; }, 2600);
+    }
+
+    btn.addEventListener('click', function () {
+      var text = holder.textContent.trim();
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); },
+                                                 function () { done(legacyCopy(text)); });
+      } else {
+        done(legacyCopy(text));
+      }
+    });
+  })();
+
+(function () {
+  'use strict';
+  var trace = document.getElementById('trace');
+  if (!trace) return;
+  var input = document.getElementById('pg-input');       // present only when signed in
+  var send = document.getElementById('pg-send');
+  var modelSel = document.getElementById('pg-model');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function line(cls) {
+    var s = document.createElement('span');
+    if (cls) s.className = cls;
+    trace.appendChild(s);
+    return s;
+  }
+  function nl() { trace.appendChild(document.createTextNode('\n')); }
+  function clearTrace() { trace.textContent = ''; }
+
+  /* ---------- Demo mode: an animated trace of the router ---------- */
+  var SCENARIOS = [
+    {
+      req: '$ POST /api/v1/chat/completions  { "model": "auto" }',
+      hops: [
+        { name: 'cerebras/gpt-oss-120b', pad: 12, status: '429 busy', ok: false },
+        { name: 'groq/openai/gpt-oss-120b', pad: 15, status: '200 OK · 318ms', ok: true }
+      ],
+      reply: 'Failover means the next provider answers when the first one is busy. Your request never notices.',
+      done: 'done · served by groq · cost $0.00'
+    },
+    {
+      req: '$ POST /api/v1/chat/completions  { "model": "google/gemini-3.1-flash-lite" }',
+      hops: [
+        { name: 'google/gemini-3.1-flash-lite', pad: 5, status: '200 OK · 402ms', ok: true }
+      ],
+      reply: 'Hello! One key, ' + 28 + ' providers, zero dollars.',
+      done: 'done · served by google · cost $0.00'
+    }
+  ];
+
+  function typeText(el, text, speed, cb) {
+    if (reduced) { el.textContent = text; cb && cb(); return; }
+    var i = 0;
+    (function tick() {
+      el.textContent = text.slice(0, ++i);
+      if (i < text.length) setTimeout(tick, speed);
+      else cb && cb();
+    })();
+  }
+
+  function playScenario(idx) {
+    if (!SCENARIOS[idx]) { setTimeout(function () { clearTrace(); playScenario(0); }, 3500); return; }
+    var sc = SCENARIOS[idx];
+    if (idx > 0) nl();
+    var reqEl = line('t-dim');
+    typeText(reqEl, sc.req, 9, function () {
+      nl();
+      playHops(sc, 0, function () {
+        var replyEl = line('t-lit');
+        replyEl.classList.add('cursor');
+        typeText(replyEl, '"' + sc.reply + '"', reduced ? 0 : 14, function () {
+          replyEl.classList.remove('cursor');
+          nl();
+          line('t-dim').textContent = sc.done;
+          nl();
+          setTimeout(function () { playScenario(idx + 1); }, reduced ? 0 : 2400);
+        });
+      });
+    });
+  }
+
+  function playHops(sc, h, cb) {
+    if (h >= sc.hops.length) { cb(); return; }
+    var hop = sc.hops[h];
+    var el = line('t-dim');
+    el.textContent = '→ ' + hop.name + ' ';
+    var dots = 0, maxDots = reduced ? 0 : 6;
+    (function dot() {
+      if (dots++ < maxDots) { el.textContent += '·'; setTimeout(dot, 90); return; }
+      var st = line(hop.ok ? 't-ok' : 't-err');
+      st.textContent = ' ' + hop.status;
+      nl();
+      setTimeout(function () { playHops(sc, h + 1, cb); }, reduced ? 0 : 350);
+    })();
+  }
+
+  /* ---------- Live mode: the real router on your key ---------- */
+  function runLive() {
+    var text = (input.value || '').trim();
+    if (!text) return;
+    input.value = '';
+    send.disabled = true;
+    clearTrace();
+    line('t-dim').textContent = '$ POST /api/v1/chat/completions  { "model": "' + modelSel.value + '" }';
+    nl();
+    var routing = line('t-dim');
+    routing.textContent = '→ routing';
+    var alive = true;
+    (function dot() { if (alive && routing.textContent.length < 24) { routing.textContent += ' ·'; setTimeout(dot, 250); } })();
+    var t0 = performance.now();
+
+    fetch('/api/v1/chat/completions', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: modelSel.value, messages: [{ role: 'user', content: text }] })
+    }).then(function (r) {
+      return r.json().then(function (d) { return { ok: r.ok, d: d, served: r.headers.get('X-Served-By') }; });
+    }).then(function (res) {
+      alive = false; send.disabled = false;
+      var ms = Math.round(performance.now() - t0);
+      if (!res.ok) {
+        routing.textContent = '→ request failed';
+        routing.className = 't-err';
+        nl();
+        line('t-err').textContent = (res.d.error && res.d.error.message) || 'Something went wrong. Try again.';
+        nl();
+        return;
+      }
+      var served = res.served || res.d.provider || '?';
+      routing.textContent = '→ ' + served + '/' + (res.d.model || 'model');
+      var st = line('t-ok'); st.textContent = '  200 OK · ' + ms + 'ms'; nl();
+      var msg = (res.d.choices && res.d.choices[0] && res.d.choices[0].message.content) || '(no content)';
+      line('t-lit').textContent = msg; nl();
+      line('t-dim').textContent = 'done · served by ' + served + ' · cost $0.00'; nl();
+    }).catch(function () {
+      alive = false; send.disabled = false;
+      routing.textContent = '→ network error'; routing.className = 't-err'; nl();
+    });
+  }
+
+  if (input && send) {
+    // Signed in: real terminal. Ready line + model list, no fake demo.
+    line('t-dim').textContent = '→ router ready · type a prompt below and press run';
+    nl();
+    fetch('/api/v1/models').then(function (r) { return r.json(); }).then(function (d) {
+      (d.data || []).forEach(function (m) {
+        if (m.id === 'auto') return;
+        var o = document.createElement('option');
+        o.value = m.id; o.textContent = m.id;
+        modelSel.appendChild(o);
+      });
+    }).catch(function () {});
+    send.addEventListener('click', runLive);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') runLive(); });
+  } else {
+    playScenario(0);
+  }
+
+  /* ---------- Quickstart tabs + copy ---------- */
+  var tabs = document.querySelectorAll('.tab-btn');
+  var activeTab = 'curl';
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      activeTab = t.dataset.tab;
+      tabs.forEach(function (x) { x.setAttribute('aria-selected', x === t ? 'true' : 'false'); });
+      document.querySelectorAll('.qs-panel').forEach(function (p) {
+        p.hidden = (p.id !== 'qs-' + activeTab);
+      });
+    });
+  });
+  var copyBtn = document.getElementById('qs-copy');
+  if (copyBtn) copyBtn.addEventListener('click', function () {
+    var panel = document.getElementById('qs-' + activeTab);
+    if (!panel) return;
+    navigator.clipboard.writeText(panel.textContent.trim()).then(function () {
+      copyBtn.textContent = 'copied';
+      setTimeout(function () { copyBtn.textContent = 'copy'; }, 1500);
+    });
+  });
+})();
+</script>
+
+    </main>
+
+    <!-- Footer -->
+    
+    <footer class="border-t border-gray-200 mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-6 py-10">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-8">
+          <div class="col-span-2 md:col-span-1">
+            <h3 class="font-semibold text-gray-900 mb-3 flex items-center gap-2">
+              <span class="w-5 h-5 flex items-center justify-center">
+                <svg class="w-[18px] h-[18px] text-gray-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12H9"/><path d="M9 12C12.5 12 12.5 6 15.5 6"/><path d="M9 12h6.5"/><path d="M9 12c3.5 0 3.5 6 6.5 6"/><circle cx="18" cy="6" r="2" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="2" fill="currentColor" stroke="none"/><circle cx="18" cy="18" r="2" fill="currentColor" stroke="none"/></svg>
+              </span>
+              DreamPrompting
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">A free, OpenAI-compatible LLM API. One key, many models, no cost to start.</p>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-3">Free LLM API</h3>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="/" class="hover:text-blue-600 transition">Overview</a></li>
+              <li><a href="/chat" class="hover:text-blue-600 transition">Chat</a></li>
+              <li><a href="/models" class="hover:text-blue-600 transition">Models</a></li>
+              <li><a href="/all-models" class="hover:text-blue-600 transition">All AI Models</a></li>
+              <li><a href="/api-docs" class="hover:text-blue-600 transition">API Docs</a></li>
+              <li><a href="/pricing" class="hover:text-blue-600 transition">Pricing</a></li>
+              <li><a href="/docs/context" class="hover:text-blue-600 transition">Conversation Context</a></li>
+              <li><a href="/account" class="hover:text-blue-600 transition font-medium">Get an API key</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-3">Developers</h3>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="/for-agents" class="hover:text-blue-600 transition">For AI Agents</a></li>
+              <li><a href="/for-coding-agents" class="hover:text-blue-600 transition">For Coding Agents</a></li>
+              <li><a href="/dreamcode" class="hover:text-blue-600 transition">dreamcode CLI</a></li>
+              <li><a href="/for-mcp" class="hover:text-blue-600 transition">For MCP</a></li>
+              <li><a href="/skills" class="hover:text-blue-600 transition">Claude Skills</a></li>
+              <li><a href="/post-quantum-audit" class="hover:text-blue-600 transition">Post-quantum audit</a></li>
+              <li><a href="/blog" class="hover:text-blue-600 transition">Blog</a></li>
+              <li><a href="/api-docs" class="hover:text-blue-600 transition">OpenAI-compatible API</a></li>
+              <li><a href="https://github.com/waracci/openai-shim" rel="noopener" class="hover:text-blue-600 transition">Router source (MIT)</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-3">Tools</h3>
+            <ul class="space-y-2.5 text-sm text-gray-600 mb-5">
+              <li>
+                <a href="/tools/watermark-remover" class="hover:text-blue-600 transition font-medium block">Watermark remover</a>
+                <span class="text-xs text-gray-400 leading-snug block">Strip hidden Unicode, bidi overrides and smuggled payloads</span>
+                <span class="text-xs text-gray-400 leading-snug block mt-1">
+                  <a href="/tools/watermark-remover/chatgpt" class="hover:text-blue-600">ChatGPT</a> &middot;
+                  <a href="/tools/watermark-remover/claude" class="hover:text-blue-600">Claude</a> &middot;
+                  <a href="/tools/watermark-remover/gemini" class="hover:text-blue-600">Gemini</a> &middot;
+                  <a href="/tools/watermark-remover/cursor" class="hover:text-blue-600">Cursor</a>
+                </span>
+              </li>
+              <li>
+                <a href="/tools/ste-checker" class="hover:text-blue-600 transition font-medium block">Simplified English checker</a>
+                <span class="text-xs text-gray-400 leading-snug block">Check text against ASD-STE100 and rewrite it with AI</span>
+              </li>
+              <li>
+                <a href="/tools/tokens" class="hover:text-blue-600 transition font-medium block">Token calculator</a>
+                <span class="text-xs text-gray-400 leading-snug block">What a request really costs, and why your language costs more</span>
+              </li>
+              <li>
+                <a href="/tools/openai-api-cost-calculator" class="hover:text-blue-600 transition font-medium block">OpenAI API cost calculator</a>
+                <span class="text-xs text-gray-400 leading-snug block">Compare the monthly cost of every OpenAI model</span>
+              </li>
+              <li>
+                <a href="/tools/text-compression-test" class="hover:text-blue-600 transition font-medium block">Text compression test</a>
+                <span class="text-xs text-gray-400 leading-snug block">gzip against a predictive model, and how tufazip does it</span>
+              </li>
+              <li>
+                <a href="/math/collatz-conjecture" class="hover:text-blue-600 transition font-medium block">Collatz conjecture</a>
+                <span class="text-xs text-gray-400 leading-snug block">Type a number and see every step down to 1</span>
+              </li>
+              <li>
+                <a href="/math/goldbach-conjecture" class="hover:text-blue-600 transition font-medium block">Goldbach conjecture</a>
+                <span class="text-xs text-gray-400 leading-snug block">Find every pair of primes that adds up to a number</span>
+              </li>
+              <li>
+                <a href="/math" class="hover:text-blue-600 transition font-medium block">All maths demos</a>
+              </li>
+              <li>
+                <a href="/tools/vram-calculator" class="hover:text-blue-600 transition font-medium block">VRAM calculator</a>
+                <span class="text-xs text-gray-400 leading-snug block">How much VRAM a model needs, and what fits in mine</span>
+              </li>
+              <li>
+                <a href="/tools/model-finder" class="hover:text-blue-600 transition font-medium block">Model finder</a>
+                <span class="text-xs text-gray-400 leading-snug block">Which open-weight model should I run</span>
+              </li>
+              <li>
+                <a href="/tools/gpus" class="hover:text-blue-600 transition font-medium block">GPU finder</a>
+                <span class="text-xs text-gray-400 leading-snug block">Which GPUs can run this model</span>
+              </li>
+            </ul>
+            <h3 class="text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-3">Prompting tools</h3>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="/tools/converter" class="hover:text-blue-600 transition">JSON / Prose Converter</a></li>
+              <li><a href="/tools/generate-json" class="hover:text-blue-600 transition">Generate JSON Prompt</a></li>
+              <li><a href="/tools/improve" class="hover:text-blue-600 transition">Improve Prompt</a></li>
+              <li><a href="/prompt-remix" class="hover:text-blue-600 transition">Prompt Remix Guide</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-3">Company</h3>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="/about" class="hover:text-blue-600 transition">About</a></li>
+              <li><a href="/terms" class="hover:text-blue-600 transition">Terms of Service</a></li>
+              <li><a href="/privacy" class="hover:text-blue-600 transition">Privacy Policy</a></li>
+              <li><a href="/sitemap.xml" class="hover:text-blue-600 transition">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p class="text-sm text-gray-500">&copy; 2026 DreamPrompting. All rights reserved.</p>
+          <div class="flex items-center gap-4 text-sm text-gray-500">
+            <a href="/about" class="hover:text-blue-600 transition">About</a>
+            <a href="/terms" class="hover:text-blue-600 transition">Terms</a>
+            <a href="/privacy" class="hover:text-blue-600 transition">Privacy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    
+    
+<!-- DeepSeek announcement modal. Self-contained: one style block, one script,
+     class names prefixed dpm-. No Tailwind classes, so no CSS rebuild is needed.
+     Shown once per browser (localStorage key dp_announce_deepseek_2026_11). -->
+<style>
+  .dpm-overlay, .dpm-overlay *, .dpm-overlay *::before, .dpm-overlay *::after { box-sizing: border-box; }
+  .dpm-overlay {
+    --dpm-ink: rgb(10 10 11);
+    --dpm-text: rgb(51 51 60);
+    --dpm-muted: rgb(110 110 121);
+    --dpm-faint: rgb(148 148 160);
+    --dpm-line: rgb(231 231 236);
+    --dpm-surface: rgb(246 246 248);
+    --dpm-accent: rgb(0 21 255);
+    --dpm-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --dpm-display: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --dpm-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    position: fixed; inset: 0; z-index: 1000;
+    display: flex; align-items: center; justify-content: center;
+    padding: 12px;
+    background: rgb(10 10 11 / .46);
+    -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+    font-family: var(--dpm-sans); font-size: 14px; line-height: 1.5; color: var(--dpm-text);
+    -webkit-font-smoothing: antialiased;
+    opacity: 0; transition: opacity .18s ease-out;
+  }
+  .dpm-overlay[hidden] { display: none; }
+  .dpm-overlay.dpm-in { opacity: 1; }
+
+  .dpm-card {
+    position: relative; isolation: isolate;
+    display: flex; flex-direction: column;
+    width: 100%; max-width: 500px; max-height: 100%;
+    background: #fff; border: 1px solid var(--dpm-line); border-radius: 18px;
+    box-shadow: 0 24px 64px -20px rgb(0 0 0 / .32), 0 2px 6px -2px rgb(0 0 0 / .08);
+    overflow: hidden;
+    transform: translateY(10px) scale(.975);
+    transition: transform .26s cubic-bezier(.22, 1, .36, 1);
+  }
+  .dpm-card:focus { outline: none; }
+  .dpm-in .dpm-card { transform: none; }
+
+  /* Color field. Three large, heavily blurred shapes in the site's own blue,
+     violet and pink. A white veil fades them out before the plan list, so the
+     lower half of the card stays plain white. */
+  .dpm-blobs { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+  .dpm-blob { position: absolute; border-radius: 50%; filter: blur(52px); will-change: transform; }
+  .dpm-blob-a {
+    width: 340px; height: 300px; left: -110px; top: -140px;
+    background: rgb(0 21 255 / .30);
+    animation: dpm-drift-a 28s ease-in-out infinite alternate;
+  }
+  .dpm-blob-b {
+    width: 320px; height: 280px; right: -120px; top: -110px;
+    background: rgb(124 85 240 / .30);
+    animation: dpm-drift-b 34s ease-in-out infinite alternate;
+  }
+  .dpm-blob-c {
+    width: 240px; height: 200px; left: 34%; top: 40px;
+    background: rgb(199 40 128 / .13);
+    animation: dpm-drift-c 40s ease-in-out infinite alternate;
+  }
+  .dpm-blobs::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(to bottom, rgb(255 255 255 / .30) 0, rgb(255 255 255 / .72) 150px, #fff 250px);
+  }
+  @keyframes dpm-drift-a { to { transform: translate3d(90px, 46px, 0) scale(1.14); } }
+  @keyframes dpm-drift-b { to { transform: translate3d(-100px, 56px, 0) scale(.9); } }
+  @keyframes dpm-drift-c { to { transform: translate3d(-70px, -34px, 0) scale(1.22); } }
+
+  .dpm-body { padding: 24px 24px 20px; overflow-y: auto; overscroll-behavior: contain; }
+
+  .dpm-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  .dpm-eyebrow {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-family: var(--dpm-mono); font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--dpm-ink);
+    padding: 4px 10px 4px 9px; border-radius: 999px;
+    background: rgb(255 255 255 / .7); border: 1px solid rgb(10 10 11 / .1);
+  }
+  .dpm-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--dpm-accent); }
+  .dpm-close {
+    appearance: none; border: 0; margin: -6px -8px -6px 0; padding: 0; cursor: pointer;
+    width: 34px; height: 34px; border-radius: 10px;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: transparent; color: var(--dpm-muted);
+    transition: background-color .15s, color .15s;
+  }
+  .dpm-close:hover { background: rgb(10 10 11 / .07); color: var(--dpm-ink); }
+
+  .dpm-title {
+    margin: 0 0 8px; font-family: var(--dpm-display);
+    font-size: 27px; line-height: 1.14; font-weight: 800; letter-spacing: -.022em; color: var(--dpm-ink);
+    text-wrap: balance;
+  }
+  .dpm-lead { margin: 0 0 16px; font-size: 14.5px; color: var(--dpm-text); }
+
+  .dpm-specs { list-style: none; margin: 0 0 18px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .dpm-specs li {
+    padding: 9px 10px; border-radius: 10px;
+    background: rgb(255 255 255 / .66); border: 1px solid rgb(10 10 11 / .08);
+  }
+  .dpm-specs b { display: block; font-family: var(--dpm-display); font-size: 17px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; color: var(--dpm-ink); }
+  .dpm-specs span { display: block; font-size: 11.5px; line-height: 1.3; color: var(--dpm-muted); }
+
+  .dpm-plans { list-style: none; margin: 0 0 14px; padding: 0; border: 1px solid var(--dpm-line); border-radius: 12px; background: #fff; }
+  .dpm-plans li { display: flex; align-items: baseline; gap: 12px; padding: 10px 14px; }
+  .dpm-plans li + li { border-top: 1px solid var(--dpm-line); }
+  .dpm-plan {
+    flex: 0 0 62px; font-family: var(--dpm-mono); font-size: 11px; font-weight: 600;
+    letter-spacing: .05em; text-transform: uppercase; color: var(--dpm-ink);
+  }
+  .dpm-what { flex: 1 1 auto; min-width: 0; font-size: 13.5px; color: var(--dpm-text); }
+  .dpm-price { flex: 0 0 auto; font-size: 12px; font-weight: 600; color: var(--dpm-ink); white-space: nowrap; }
+  .dpm-price-free { color: var(--dpm-muted); font-weight: 500; }
+
+  .dpm-code-label { margin: 0 0 6px; font-size: 12px; color: var(--dpm-muted); }
+  .dpm-code {
+    margin: 0 0 18px; padding: 11px 14px; border-radius: 10px;
+    background: var(--dpm-ink); color: rgb(238 238 243);
+    font-family: var(--dpm-mono); font-size: 12.5px; line-height: 1.5;
+    white-space: pre; overflow-x: auto;
+  }
+  .dpm-code code { font: inherit; background: none; padding: 0; color: inherit; }
+  .dpm-code .dpm-k { color: rgb(148 148 160); }
+  .dpm-code .dpm-v { color: rgb(168 177 255); }
+
+  .dpm-actions { display: flex; align-items: center; gap: 10px; }
+  .dpm-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    min-height: 42px; padding: 0 18px; border-radius: 10px;
+    font-family: var(--dpm-sans); font-size: 14px; font-weight: 600; line-height: 1; text-decoration: none; white-space: nowrap;
+    border: 1px solid transparent; cursor: pointer;
+    transition: background-color .15s, border-color .15s, transform .1s;
+  }
+  .dpm-btn:active { transform: scale(.98); }
+  .dpm-btn-primary { background: var(--dpm-ink); color: #fff; }
+  .dpm-btn-primary:hover { background: #000; }
+  .dpm-btn-primary svg { transition: transform .15s; }
+  .dpm-btn-primary:hover svg { transform: translateX(2px); }
+  .dpm-btn-ghost { background: #fff; color: var(--dpm-ink); border-color: rgb(212 212 220); }
+  .dpm-btn-ghost:hover { background: var(--dpm-surface); border-color: var(--dpm-faint); }
+  .dpm-help { margin: 0 0 0 auto; font-size: 12px; color: var(--dpm-faint); text-align: right; }
+  .dpm-help a { color: var(--dpm-muted); text-decoration: underline; text-underline-offset: 2px; border-radius: 3px; }
+  .dpm-help a:hover { color: var(--dpm-ink); }
+
+  .dpm-close:focus-visible, .dpm-btn:focus-visible, .dpm-help a:focus-visible, .dpm-code:focus-visible {
+    outline: 2px solid var(--dpm-accent); outline-offset: 2px;
+  }
+
+  @media (max-width: 480px) {
+    .dpm-body { padding: 20px 16px 16px; }
+    .dpm-title { font-size: 23px; }
+    .dpm-lead { font-size: 14px; margin-bottom: 14px; }
+    .dpm-specs { gap: 6px; margin-bottom: 14px; }
+    .dpm-specs li { padding: 8px; }
+    .dpm-specs b { font-size: 15.5px; }
+    .dpm-specs span { font-size: 11px; }
+    .dpm-plans li { flex-wrap: wrap; gap: 2px 10px; padding: 9px 12px; }
+    .dpm-plan { flex: 1 1 auto; }
+    .dpm-what { flex: 1 0 100%; order: 3; }
+    .dpm-code { font-size: 12px; padding: 10px 12px; margin-bottom: 14px; }
+    .dpm-actions { flex-wrap: wrap; }
+    .dpm-btn { flex: 1 1 0; padding: 0 12px; }
+    .dpm-help { flex: 1 0 100%; margin: 2px 0 0; text-align: center; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dpm-blob { animation: none; }
+    .dpm-overlay, .dpm-card, .dpm-btn, .dpm-btn-primary svg { transition: none; }
+    .dpm-card { transform: none; }
+  }
+</style>
+
+<div id="dpmOverlay" class="dpm-overlay" hidden>
+  <div id="dpmCard" class="dpm-card" role="dialog" aria-modal="true" aria-labelledby="dpmTitle" aria-describedby="dpmLead" tabindex="-1">
+    <div class="dpm-blobs" aria-hidden="true">
+      <span class="dpm-blob dpm-blob-a"></span>
+      <span class="dpm-blob dpm-blob-b"></span>
+      <span class="dpm-blob dpm-blob-c"></span>
+    </div>
+
+    <div class="dpm-body">
+      <div class="dpm-top">
+        <span class="dpm-eyebrow"><span class="dpm-dot"></span>New model</span>
+        <button id="dpmClose" type="button" class="dpm-close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <h2 id="dpmTitle" class="dpm-title">DeepSeek is now on DreamPrompting</h2>
+      <p id="dpmLead" class="dpm-lead">Call DeepSeek V4.1 Flash through the same API. It comes with Pro, or with your own DeepSeek key.</p>
+
+      <ul class="dpm-specs">
+        <li><b>1M</b><span>token context</span></li>
+        <li><b>Images</b><span>as input</span></li>
+        <li><b>Strong</b><span>at code and reasoning</span></li>
+      </ul>
+
+      <ul class="dpm-plans">
+        <li>
+          <span class="dpm-plan">Pro</span>
+          <span class="dpm-what">DeepSeek included. No daily quota.</span>
+          <span class="dpm-price">$9 for 30 days</span>
+        </li>
+        <li>
+          <span class="dpm-plan">Own key</span>
+          <span class="dpm-what">Add your DeepSeek key to your account.</span>
+          <span class="dpm-price dpm-price-free">Free</span>
+        </li>
+      </ul>
+
+      <p class="dpm-code-label">Change one line in your request:</p>
+      <pre class="dpm-code" tabindex="0" aria-label="Code sample"><code><span class="dpm-k">"model"</span>: <span class="dpm-v">"deepseek/deepseek-flash"</span></code></pre>
+
+      <div class="dpm-actions">
+        <a class="dpm-btn dpm-btn-primary" href="/pricing#pro">Get DeepSeek with Pro
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="dpm-btn dpm-btn-ghost" href="/account#byok">Use my own key</a>
+        <p class="dpm-help">Questions? <a href="/cdn-cgi/l/email-protection#7c14191010133c180e191d110c0e13110c0815121b521f1311"><span class="__cf_email__" data-cfemail="056d6069696a45617760646875776a6875716c6b622b666a68">[email&#160;protected]</span></a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  (function () {
+    var KEY = 'dp_announce_deepseek_2026_11';
+    var overlay = document.getElementById('dpmOverlay');
+    var card = document.getElementById('dpmCard');
+    if (!overlay || !card) return;
+
+    var isOpen = false, opener = null, prevOverflow = '', hideTimer = null;
+
+    function seen() {
+      try { return window.localStorage.getItem(KEY) !== null; }
+      // Storage is blocked. With no place to remember, do not show it at all.
+      catch (e) { return true; }
+    }
+    function remember() {
+      try { window.localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+    }
+    function focusables() {
+      return Array.prototype.slice.call(
+        card.querySelectorAll('a[href], button:not([disabled]), [tabindex="0"]'));
+    }
+
+    function open() {
+      if (isOpen) return;
+      isOpen = true;
+      window.clearTimeout(hideTimer);
+      opener = document.activeElement;
+      prevOverflow = document.body.style.overflow;
+      document.body.style.overflow = 'hidden';
+      overlay.hidden = false;
+      void overlay.offsetWidth;            // start the entry transition
+      overlay.classList.add('dpm-in');
+      card.focus({ preventScroll: true });
+      remember();
+    }
+    function close() {
+      if (!isOpen) return;
+      isOpen = false;
+      overlay.classList.remove('dpm-in');
+      document.body.style.overflow = prevOverflow;
+      hideTimer = window.setTimeout(function () { overlay.hidden = true; }, 190);
+      if (opener && opener.focus && document.contains(opener)) opener.focus();
+    }
+
+    document.getElementById('dpmClose').addEventListener('click', close);
+    overlay.addEventListener('mousedown', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (!isOpen) return;
+      if (e.key === 'Escape') { e.preventDefault(); close(); return; }
+      if (e.key !== 'Tab') return;
+      var f = focusables(); if (!f.length) return;
+      var first = f[0], last = f[f.length - 1], a = document.activeElement;
+      if (!card.contains(a) || a === card) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+      else if (e.shiftKey && a === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && a === last) { e.preventDefault(); first.focus(); }
+    });
+    // If focus leaves the dialog by another route, bring it back.
+    document.addEventListener('focusin', function (e) {
+      if (isOpen && !card.contains(e.target)) card.focus({ preventScroll: true });
+    });
+
+    // Hook for the preview page and for manual tests.
+    window.dpmDeepseek = { open: open, close: close, key: KEY };
+
+    // After first paint, as the current announcement does.
+    if (!seen()) window.setTimeout(open, 1200);
+  })();
+</script>
+    
+    
+
+    <!-- Analytics. Last on purpose: it measures the page, it does not render
+         it, so it loads after everything the visitor actually came for. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LCPQ16FFNB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LCPQ16FFNB');
+    </script>
+  </body>
+</html>

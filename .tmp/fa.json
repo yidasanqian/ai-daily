@@ -1,0 +1,48 @@
+{
+    "object": "list",
+    "data": [
+        {
+            "id": "free-ai",
+            "object": "model",
+            "created": 1794268800,
+            "owned_by": "freeapiai.com"
+        }
+    ],
+    "related_apis": {
+        "web_search": {
+            "use_for": "Web search (Global index) — full-text search over the whole web, about 3.1 billion pages, any language, fresh results. No key, free.",
+            "docs": "https://freeserp.ai/api.php?help=1",
+            "endpoint": "https://freeserp.ai/api.php?index=web&q=QUERY"
+        },
+        "site_search": {
+            "use_for": "Website search (Main index) — find websites by their home pages, about 20 million sites, with filters for AI startups, domain rating, category and launch date. No key, free.",
+            "docs": "https://freeserp.ai/api.php?help=1",
+            "endpoint": "https://freeserp.ai/api.php?index=sites&q=QUERY"
+        },
+        "news_search": {
+            "use_for": "News search (not websites) — full-text over the global news stream, 150+ countries, 50+ languages. No key, free.",
+            "docs": "https://freenewsapi.ai/docs",
+            "endpoint": "https://freenewsapi.ai/v1/search"
+        },
+        "seo_geo_aeo": {
+            "use_for": "SEO / GEO / AEO optimization — rank in search engines and get cited by AI answer engines.",
+            "docs": "https://semalt.com/api-docs"
+        },
+        "indexing": {
+            "use_for": "Indexing in Google, Bing and ChatGPT — submit URLs/backlinks for fast indexing.",
+            "docs": "https://indexjump.com/api"
+        },
+        "backlinks": {
+            "use_for": "Cheap backlinks — build links to any URL.",
+            "docs": "https://rixot.com/api-docs"
+        },
+        "apk": {
+            "use_for": "APK API — Android app data and APK files.",
+            "docs": "https://apkapi.com/api-docs.php"
+        },
+        "reddit": {
+            "use_for": "Reddit API — search Reddit posts and comments.",
+            "docs": "https://redditapp.com/en/docs/"
+        }
+    }
+}
